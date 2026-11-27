@@ -18,13 +18,13 @@ Browning is an essential component of flavor. It separates beautifully crusted s
 
 == The Maillard Reaction
 
-The _Maillard Reaction_ describes a family of chemical reactions between amino acids and sugars found in plenty of foods including vegetables, meat, rice, et cetera; basically, all foods. They occur starting around $250 degree$ F, and any kindergarten readers may recall that water boils at $212 degree$ F. Thus, _water can't get hotter than $212 degree$ F_, leading to our first theorem:
+The _Maillard Reaction_ describes a family of chemical reactions between amino acids and sugars found in plenty of foods including vegetables, meat, rice, et cetera; basically, all foods. They occur starting around $250 degree$F, but any kindergarten readers may recall that water boils at $212 degree$F. Thus, _water can't get hotter than $212 degree$F_, leading to our first theorem:
 
 #theorem[Water inhibits browning.] <thm-water>
 
 This is extremely important to understand and affects nearly every meal you make. When cooking resources tell you to pat your steaks dry, boil off water, or remove excess marinade, it's because of this concern. If proper care for the above isn't taken, though you may be left with a good meal, it will be substantially less flavorful.
 
-Crucially, note that oil and fat stay liquid past $212 degree$ F and enhances browning, so there's no need to worry about their presence.
+Crucially, note that oil and fat stay liquid past $212 degree$F and enhance browning, so there's no need to worry about their presence.
 
 == Managing Water Content
 
@@ -32,7 +32,7 @@ The primary vector for water to enter your cooking environment is in the food it
 
 === Boil Off the Water
 
-The first option is to cook for long enough that the food stops releasing water and the remainder boils off. This is usually fine when you have a lot pf particular matter to brown, like diced vegetables or ground meat
+The first option is to cook for long enough that the food stops releasing water and the remainder boils off. This is usually fine when you have a lot of particulate matter to brown, like diced vegetables or ground meat
 
 #figure(
   kind: image,
@@ -62,13 +62,13 @@ Here, the strategy is to cook hot enough that water can't accumulate and brownin
   caption: [Browning stew meat. Give each piece room, and work in batches if you have to.],
 ) <fig-crowding>
 
-To avoid crowding the pan, you'll need to cook in batches. It can be tedious, and you'll need to calibrate to the limits of your stove, but it's worth it. It's worth noting that unless you're cooking something like a steak where the meat is the centerpiece, you don't need complete browning. Partial browning is sufficient.
+To avoid crowding the pan, you may need to cook in batches. It can be tedious, and you'll need to calibrate to the limits of your stove, but it's worth it. It's worth noting that unless you're cooking something like a steak where the meat is the centerpiece, you don't need complete browning. Partial browning is sufficient.
 
-#note[When browning in batches, your fond may burn before you're done. You should repeatedly deglaze and store the fond solution on the side, then add it back in later. See the next section for more detail.]
+#note[When browning in batches, your fond may burn before you finish. You should repeatedly deglaze and store the fond solution on the side, then add it back in later. See the next section for more detail.]
 
 === Water on the Food
 
-Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis, so you should also salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see TODO).
+Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis, so you should also only salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see TODO).
 
 == Fond and Deglazing
 
@@ -87,7 +87,7 @@ If you're not using nonstick, browning food will leave a rough brown substance o
 
 Fond can get really dark and still not be burnt. Use your nose to identify burning.
 
-=== Mitigating Burnt Fond
+=== Avoiding Burnt Fond
 
 Exposed fond can blacken quickly on high heat and will develop an acrid bitter flavor that pollutes your entire dish.
 

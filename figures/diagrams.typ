@@ -119,3 +119,44 @@
     })),
   )
 }
+
+// Center temperature of a 1-inch steak over time, from a finite-difference
+// heat simulation: fridge-cold start, surface pinned near 212 F while wet,
+// then rising as the crust dries. Axes are qualitative; the window ends just
+// past medium so the plot shows the stretch where cooking speeds up.
+#let s-curve-data = ((0.0002, -0.0073),(0.0115, -0.0073),(0.0231, -0.0073),(0.0344, -0.0073),(0.0457, -0.0073),(0.0570, -0.0073),(0.0683, -0.0073),(0.0799, -0.0071),(0.0912, -0.0067),(0.1025, -0.0060),(0.1138, -0.0047),(0.1254, -0.0029),(0.1367, -0.0004),(0.1480, 0.0030),(0.1593, 0.0072),(0.1706, 0.0122),(0.1822, 0.0180),(0.1935, 0.0245),(0.2048, 0.0319),(0.2161, 0.0399),(0.2274, 0.0485),(0.2390, 0.0578),(0.2503, 0.0675),(0.2616, 0.0778),(0.2729, 0.0885),(0.2842, 0.0997),(0.2958, 0.1112),(0.3071, 0.1231),(0.3184, 0.1352),(0.3297, 0.1476),(0.3410, 0.1603),(0.3526, 0.1732),(0.3639, 0.1863),(0.3752, 0.1995),(0.3865, 0.2130),(0.3978, 0.2265),(0.4094, 0.2403),(0.4207, 0.2542),(0.4320, 0.2681),(0.4433, 0.2821),(0.4546, 0.2963),(0.4662, 0.3105),(0.4775, 0.3247),(0.4888, 0.3391),(0.5001, 0.3535),(0.5114, 0.3679),(0.5230, 0.3824),(0.5343, 0.3969),(0.5456, 0.4115),(0.5569, 0.4260),(0.5682, 0.4406),(0.5798, 0.4553),(0.5911, 0.4699),(0.6024, 0.4846),(0.6137, 0.4993),(0.6250, 0.5140),(0.6366, 0.5286),(0.6479, 0.5434),(0.6592, 0.5581),(0.6705, 0.5728),(0.6818, 0.5875),(0.6934, 0.6023),(0.7047, 0.6170),(0.7160, 0.6317),(0.7273, 0.6465),(0.7386, 0.6612),(0.7502, 0.6759),(0.7615, 0.6906),(0.7728, 0.7054),(0.7841, 0.7201),(0.7957, 0.7348),(0.8070, 0.7495),(0.8183, 0.7642),(0.8296, 0.7789),(0.8409, 0.7936),(0.8525, 0.8083),(0.8638, 0.8230),(0.8751, 0.8376),(0.8864, 0.8524),(0.8977, 0.8670),(0.9093, 0.8817),(0.9206, 0.8964),(0.9319, 0.9110),(0.9432, 0.9256),(0.9545, 0.9403),(0.9661, 0.9549),(0.9774, 0.9695),(0.9887, 0.9842),(1.0000, 0.9987),(1.0000, 0.9987))
+
+#let s-curve(width: 4.2in, height: 1.3in) = {
+  // Normalized: y = 0 at 40 F, y = 1 at 150 F.
+  let ny(f) = (f - 40) / (150 - 40)
+  let px(x) = x * width
+  let py(y) = height - y * height * 0.95
+  let pts = s-curve-data.map(((x, y)) => (px(x), py(calc.max(y, 0))))
+  let path = (curve.move(pts.first()),) + pts.slice(1).map(p => curve.line(p))
+  // Point on the curve where it first reaches level y.
+  let at(y) = {
+    let i = s-curve-data.position(((_, v)) => v >= y)
+    let (x0, y0) = s-curve-data.at(i - 1)
+    let (x1, y1) = s-curve-data.at(i)
+    let f = (y - y0) / (y1 - y0)
+    (px(x0 + f * (x1 - x0)), py(y))
+  }
+  let dot((x, y)) = place(dx: x - 2.5pt, dy: y - 2.5pt, circle(radius: 2.5pt, fill: rgb("#b23a48"), stroke: none))
+  let (xr, yr) = at(ny(120))
+  let (xm, ym) = at(ny(135))
+  let lead = 0.5pt + luma(110)
+
+  block(width: width + 30pt, height: height + 24pt, inset: (left: 30pt), {
+    place(line(start: (0pt, 0pt), end: (0pt, height), stroke: 0.7pt))
+    place(line(start: (0pt, height), end: (width, height), stroke: 0.7pt))
+    place(dx: width - 18pt, dy: height + 5pt, text(9pt)[time])
+    place(dx: -26pt, dy: height / 2 + 40pt, rotate(-90deg, origin: top + left, text(9pt)[center temperature]))
+    place(curve(stroke: 1.4pt + rgb("#5b3a1e"), ..path))
+    dot((xr, yr))
+    dot((xm, ym))
+    place(line(start: (xr + 2pt, yr + 2pt), end: (xr + 16pt, yr + 14pt), stroke: lead))
+    place(dx: xr + 18pt, dy: yr + 10pt, text(9pt)[rare])
+    place(line(start: (xm - 2pt, ym - 2pt), end: (xm - 16pt, ym - 14pt), stroke: lead))
+    place(dx: xm - 80pt, dy: ym - 22pt, box(width: 62pt, align(right, text(9pt)[medium rare])))
+  })
+}

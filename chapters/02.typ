@@ -18,3 +18,27 @@ A medium rare steak is nontrivial to achieve because we have two competing objec
 - To achieve a *well-done* steak, use *lower heat* (maybe medium). This will allow time for the center to cook before the outer crust burns.
 
 For intermediate donenesses, adjust the temperature as needed. Flipping regularly also makes heat flow more even and predictable, so it's strongly encouraged.
+
+#note[Thin steaks ($<= 2$ cm) require very high heat to get a crust while keeping the center medium rare, which may not be possible for a weak stove. Inversely, thick steaks ($>= 5$ cm) require more even heat than a pan can provide, so you're better off pan-roasting, reverse searing, or sous viding. (see TODO)].
+
+=== Carryover Cooking
+
+_Carryover cooking_ is the phenomenon whereby a food's center continues to cook and increase in temperature since the hotter surface is continuing to transfer heat to it. In a sense, the center doesn't immediately "know" that cooking has stopped.
+
+The upshot is that if you're aiming for a given target temperature, you'll need to cut the heat a few degrees earlier. For a 3-4 cm steak this might be, say, $5 degree$F below target. For something thick like a turkey breast, you might need to pull $10 degree$F below.
+
+=== Monitoring Internal Temperature
+
+For cooks of all levels, I strongly recommend getting an instant read thermometer. The offerings from Thermoworks can't be beat, and their support is excellent. If a food thermometer is unavailable, a few manual techniques can work:
+
+- Poke the meat before any cooking to get a baseline feel for squishiness. Rare feels mostly similar and medium rare is still squishy but bounces back, with firmess increases with doneness.
+- Steak will begin pushing out juices as it approaches medium rare. See the guidance on medium rare burgers in Appendix TODO.
+
+Internal temperature follows an S-curve with a steep gradient around the usual targets, so watch closely as you approach.
+
+#figure(
+  s-curve(),
+  caption: [Center temperature of a steak over time. The slow initial rise followed by a sharp climb may catch the chef of a would-be medium rare steak off guard.],
+) <fig-s-curve>
+
+Target temperature tables for typical meats can be found in Appendix TODO. Food safety guidance w.r.t. temperature can be found in Appendix TODO.
