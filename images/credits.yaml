@@ -113,8 +113,35 @@ used:
     status: ok
     notes: Original Flickr upload https://www.flickr.com/photos/techfun/4235466741/. Share-alike, so don't edit the image itself.
 
+  - file: steak-gradient.jpg
+    figure: fig-steak-gradient
+    position: ""
+    title: "Rib eye steak for me - cooked rare"
+    author: Ryosuke Hosoi (rhosoi)
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/94637630@N00/64995384
+    modified: cropped
+    status: ok
+
 # Vetted alternatives, not currently in the document.
 candidates:
+  - file: candidates/steak-gradient-tenderloin.jpg
+    for: fig-steak-gradient
+    title: "Overcooked medium rare - Beef Tenderloin - Guillaume at Bennelong"
+    author: Alpha (avlxyz)
+    license: CC BY-SA 2.0
+    url: https://www.flickr.com/photos/10559879@N00/3646087239
+    notes: Previous choice; clear grey band but less rare.
+
+  - title: "Medium rare filet mignon"
+    for: fig-steak-gradient
+    author: sarahstierch
+    license: CC0 1.0
+    url: https://www.flickr.com/photos/7633518@N08/54231250483
+    notes: Runner-up rare option; sharp, no attribution required.
+
   - file: candidates/beef-crowded-saucyglo.jpg
     for: fig-crowding (right)
     title: "Browning the beef & lamb for Irish Stew"

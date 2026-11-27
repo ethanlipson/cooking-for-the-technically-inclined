@@ -72,3 +72,50 @@
   align(center, text(9pt, a-label)),
   align(center, text(9pt, b-label)),
 )
+
+// Steak cross-sections: how cooking speed shapes the doneness gradient.
+#let crust-brown = rgb("#5b3a1e")
+#let grey-band = rgb("#a39088")
+#let pink-meat = rgb("#e29a9a")
+#let rare-center = rgb("#d77f84")
+
+#let steak-section(stops, label, width: 2.7in, height: 0.95in) = {
+  let fill = gradient.linear(..stops, dir: ttb)
+  align(center, stack(
+    spacing: 7pt,
+    rect(width: width, height: height, radius: 12pt, fill: fill, stroke: 0.8pt + crust-brown),
+    text(9pt, label),
+  ))
+}
+
+#let steak-gradient() = {
+  // Stops run top surface -> center -> bottom surface (symmetric).
+  let hard = (
+    (crust-brown, 0%), (crust-brown, 5%), (grey-band, 7.5%), (grey-band, 20%),
+    (pink-meat, 31%), (rare-center, 50%), (pink-meat, 69%),
+    (grey-band, 80%), (grey-band, 92.5%), (crust-brown, 95%), (crust-brown, 100%),
+  )
+  let gentle = (
+    (crust-brown, 0%), (crust-brown, 4%), (grey-band, 5.5%), (pink-meat, 9%),
+    (rare-center, 50%),
+    (pink-meat, 91%), (grey-band, 94.5%), (crust-brown, 96%), (crust-brown, 100%),
+  )
+  let swatch(c, name) = box[#box(width: 9pt, height: 9pt, fill: c, radius: 1.5pt, baseline: 1pt) #h(3pt) #name]
+
+  stack(
+    spacing: 10pt,
+    grid(
+      columns: (1fr, 1fr),
+      column-gutter: 0.3in,
+      steak-section(hard, [*High heat the whole time.* Thick grey band, \ pink only in the middle.]),
+      steak-section(gentle, [*Gentle heat, then a quick sear.* \ Pink nearly edge to edge.]),
+    ),
+    align(center, text(8.5pt, {
+      swatch(crust-brown, [crust])
+      h(14pt)
+      swatch(grey-band, [overcooked (grey)])
+      h(14pt)
+      swatch(pink-meat, [on target (medium-rare)])
+    })),
+  )
+}
