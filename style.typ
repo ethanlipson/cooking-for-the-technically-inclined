@@ -4,6 +4,31 @@
 //   typst compile main.typ --input draft=false
 #let draft = sys.inputs.at("draft", default: "true") == "true"
 
+// Theorem-like blocks share one counter, numbered by chapter: 2.1, 2.2, ...
+// Optional name; add a label to cite with @.
+//   #theorem[Water inhibits browning.] <thm-water>
+//   #corollary(name: [Crowding])[Crowded pans don't brown.] <cor-crowding>
+#let thm-counter = counter(figure.where(kind: "theorem"))
+
+#let thm-show(it) = block(width: 100%, above: 1.2em, below: 1.2em)[
+  #set align(left)
+  #set par(justify: true)
+  *#it.supplement #it.counter.display(it.numbering)*#if it.caption != none [ (#it.caption.body)]*.*
+  #emph(it.body)
+]
+
+#let thm-numbering(n) = numbering("1.1", counter(heading).get().first(), n)
+
+#let theorem(name: none, body) = figure(
+  kind: "theorem", supplement: [Theorem], numbering: thm-numbering,
+  caption: name, body,
+)
+
+#let corollary(name: none, body) = figure(
+  kind: "theorem", supplement: [Corollary], numbering: thm-numbering,
+  caption: name, body,
+)
+
 #let doc(body) = {
   set document(title: "Cooking, for the Technically Inclined")
   set page(paper: "us-letter", margin: (x: 1.1in, y: 1in), numbering: "1")
@@ -12,6 +37,11 @@
   set heading(numbering: "1.1")
   show heading.where(level: 1): set block(above: 2em, below: 1em)
   show heading.where(level: 2): set block(above: 1.4em, below: 0.8em)
+
+  // Restart theorem numbering at each chapter.
+  show heading.where(level: 1): it => { thm-counter.update(0); it }
+  show figure.where(kind: "theorem"): thm-show
+
   body
 }
 
