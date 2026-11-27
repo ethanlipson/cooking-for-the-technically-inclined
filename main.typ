@@ -6,14 +6,6 @@
   #v(0.5em)
 ]
 
-#[
-  #set text(size: 9.5pt)
-  #set par(leading: 0.5em)
-  #show outline.entry.where(level: 1): set block(above: 0.7em)
-  #show outline.entry.where(level: 1): strong
-  #outline(title: "Contents", depth: 2, indent: auto)
-]
-#pagebreak()
 
 #include "chapters/00-read-first.typ"
 #include "chapters/01-heat.typ"
