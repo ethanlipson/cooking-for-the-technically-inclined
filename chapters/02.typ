@@ -19,7 +19,7 @@ A medium rare steak is nontrivial to achieve because we have two competing objec
 
 For intermediate donenesses, adjust the temperature as needed. Flipping regularly also makes heat flow more even and predictable, so it's strongly encouraged.
 
-#note[Thin steaks ($<= 2$ cm) require very high heat to get a crust while keeping the center medium rare, which may not be possible for a weak stove. Inversely, thick steaks ($>= 5$ cm) require more even heat than a pan can provide, so you're better off pan-roasting, reverse searing, or sous viding. (see TODO)].
+#note[Thin steaks ($<= 2$ cm) require very high heat to get a crust while keeping the center medium rare, which may not be possible for a weak stove. Inversely, thick steaks ($>= 5$ cm) require more even heat than a pan can provide, so you're better off pan-roasting, reverse searing, or sous viding (see TODO).]
 
 === Carryover Cooking
 
@@ -41,4 +41,14 @@ Internal temperature follows an S-curve with a steep gradient around the usual t
   caption: [Center temperature of a steak over time. The slow initial rise followed by a sharp climb may catch the chef of a would-be medium rare steak off guard.],
 ) <fig-s-curve>
 
-Target temperature tables for typical meats can be found in Appendix TODO. Food safety guidance w.r.t. temperature can be found in Appendix TODO.
+Target temperature tables for typical meats can be found in Appendix TODO. Food safety guidance around temperature can be found in Appendix TODO.
+
+== Proteins and Toughness
+
+Muscle proteins tighten when cooked, squeezing out water as mentioned in @sec-water. This is the main concern of doneness: overcooking a steak squeezes out all the water, leading to a dry meal.
+
+=== Collagen
+
+Collagen is the protein responsible for making cheap cuts of meat tough (specific cuts can be found in Appendix TODO). Starting around $180-200 degree$F, collagen begins denaturing into gelatin, which is not at all tough and instead gives a glossy appearance and sticky, lip-smacking texture to sauces.
+
+Collagen takes hours to turn into gelatin, so steak cuts are chosen to have relatively little present. Cuts with lots of collagen are called _stewing cuts_.

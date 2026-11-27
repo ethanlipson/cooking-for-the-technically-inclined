@@ -26,7 +26,7 @@ This is extremely important to understand and affects nearly every meal you make
 
 Crucially, note that oil and fat stay liquid past $212 degree$F and enhance browning, so there's no need to worry about their presence.
 
-== Managing Water Content
+== Managing Water Content <sec-water>
 
 The primary vector for water to enter your cooking environment is in the food itself: most foods are mostly water, with steak at \~75% and onions at \~89%. Cells will contract and expel water once heated, slowing browning. Broadly, we have two solutions:
 
@@ -45,7 +45,7 @@ The first option is to cook for long enough that the food stops releasing water 
   caption: [Ground beef before and after the water is evaporated. It only starts browning once the water is gone.],
 ) <fig-ground-beef>
 
-=== Don't Let the Water Accumulate
+=== Don't Let Water Accumulate
 
 Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be tricker but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed, leading to our next theorem:
 
