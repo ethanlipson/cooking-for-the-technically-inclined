@@ -1,5 +1,11 @@
 # Image attribution: the single source of truth.
-# The "Image credits" page in main.typ is generated from `used`.
+# Not yet shown in the document. To add a credits page later, append to main.typ:
+#
+#   #heading(numbering: none, outlined: false)[Image credits]
+#   #for e in yaml("images/credits.yaml").used [
+#     - #ref(label(e.figure)), #e.position: "#e.title" by #e.author, #e.license, via #e.source.
+#   ]
+#
 # Every file in images/ (and images/candidates/) must have an entry here;
 # run scripts/check-credits.sh to verify.
 #
