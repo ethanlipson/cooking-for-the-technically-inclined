@@ -8,15 +8,17 @@ Browning is an essential component of flavor. It separates beautifully crusted s
 #figure(
   kind: image,
   photo-pair(
-    "../images/steak-grey.jpg", [Grey],
-    "../images/steak-seared.jpg", [Browned],
+    "../images/steak-grey.jpg",
+    [Grey],
+    "../images/steak-seared.jpg",
+    [Browned],
   ),
   caption: [Two steaks: one with no crust to speak of, one deeply browned.],
 ) <fig-steaks>
 
 == The Maillard Reaction
 
-The _Maillard Reaction_ describes a family of chemical reactions on amino acids found in plenty of foods including vegetables, meat, rice, et cetera; basically, all foods. It only occurs starting around $250 degree$ F, and any kindergarten readers may recall that water boils at $212 degree$ F, leading to our first "theorem" so to speak:
+The _Maillard Reaction_ describes a family of chemical reactions between amino acids and sugars found in plenty of foods including vegetables, meat, rice, et cetera; basically, all foods. They occur starting around $250 degree$ F, and any kindergarten readers may recall that water boils at $212 degree$ F. Thus, _water can't get hotter than $212 degree$ F_, leading to our first theorem:
 
 #theorem[Water inhibits browning.] <thm-water>
 
@@ -28,30 +30,68 @@ Crucially, note that oil and fat stay liquid past $212 degree$ F and enhances br
 
 The primary vector for water to enter your cooking environment is in the food itself: most foods are mostly water, with steak at \~75% and onions at \~89%. Cells will contract and expel water once heated, slowing browning. Broadly, we have two solutions:
 
-=== Cook for long enough that the expelled water boils off, allowing browning to resume
+=== Boil Off the Water
 
-The first option is usually fine when you have a lot pf particular matter to brown, like diced vegetables or ground meat
+The first option is to cook for long enough that the food stops releasing water and the remainder boils off. This is usually fine when you have a lot pf particular matter to brown, like diced vegetables or ground meat
 
 #figure(
   kind: image,
   photo-pair(
-    "../images/ground-beef-wet.jpg", [Still wet: grey],
-    "../images/ground-beef-browning.jpg", [Water mostly gone: browning],
+    "../images/ground-beef-wet.jpg",
+    [Still wet: grey],
+    "../images/ground-beef-browning.jpg",
+    [Water mostly gone: browning],
   ),
-  caption: [Ground beef at two stages. It releases a lot of water, and browning only starts once that water is gone.],
+  caption: [Ground beef before and after the water is evaporated. It only starts browning once the water is gone.],
 ) <fig-ground-beef>
 
-=== Cook with enough heat that water cannot accumulate enough to halt browning
+=== Don't Let the Water Accumulate
 
-This can be tricker but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed, leading to our next theorem:
+Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be tricker but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed, leading to our next theorem:
 
-#theorem[Don't Crowd the Pan.] <thm-crowding>
+#corollary[Don't Crowd the Pan.] <thm-crowding>
 
 #figure(
   kind: image,
   photo-pair(
-    "../images/beef-spaced.jpg", [Spaced: the surface stays dry and browns],
-    "../images/beef-crowded-cftm.png", [Crowded: grey meat steaming in its own juices],
+    "../images/beef-spaced.jpg",
+    [Spaced: the surface stays dry and browns],
+    "../images/beef-crowded-cftm.png",
+    [Crowded: grey meat steaming/boiling in its own juices],
   ),
   caption: [Browning stew meat. Give each piece room, and work in batches if you have to.],
 ) <fig-crowding>
+
+To avoid crowding the pan, you'll need to cook in batches. It can be tedious, and you'll need to calibrate to the limits of your stove, but it's worth it. It's worth noting that unless you're cooking something like a steak where the meat is the centerpiece, you don't need complete browning. Partial browning is sufficient.
+
+#note[When browning in batches, your fond may burn before you're done. You should repeatedly deglaze and store the fond solution on the side, then add it back in later. See the next section for more detail.]
+
+=== Water on the Food
+
+Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis, so you should also salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see TODO).
+
+== Fond and Deglazing
+
+If you're not using nonstick, browning food will leave a rough brown substance on the base of your pan called _fond_, which is just concentrated browned flavor. Instead of washing it off, you generally want to preserve it to flavor your dish.
+
+#figure(
+  kind: image,
+  photo-pair(
+    "../images/fond.jpg",
+    [Fond left behind after browning],
+    "../images/deglazing.jpg",
+    [Deglazing: liquid lifts the fond off the pan],
+  ),
+  caption: [Fond, and what to do with it.],
+) <fig-fond> You can _deglaze_ fond by adding some water-based liquid, e.g. wine, stock, fruit juice, or water itself. You can also scrape the bottom of the pan to release and dissolve it, but if the water will be there for a while like in a stew, this is unnecessary.
+
+Fond can get really dark and still not be burnt. Use your nose to identify burning.
+
+=== Mitigating Burnt Fond
+
+Exposed fond can blacken quickly on high heat and will develop an acrid bitter flavor that pollutes your entire dish.
+
+- Browning can be slowed by covering the patch with whatever you're searing, since the food is cool relative to the burner.
+- If your fond is going to burn but you want more browning, you can deglaze and store the solution to the side for later use.
+- If some fond has already burnt but the rest is ok, you can wield a wet paper towel ball between tongs and rub it on the patch.
+- Consider physically moving the pan so that at-risk areas are away from the burner.

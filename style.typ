@@ -74,3 +74,19 @@
     text(fill: luma(70), size: 9.5pt)[*TODO* #body],
   )
 }
+
+// A side note: tinted box with a "Note" label.
+//   #note[When browning in batches, ...]
+//   #note(title: [Tip])[...]
+#let note(title: [Note], body) = block(
+  width: 100%,
+  fill: luma(245),
+  stroke: (left: 2.5pt + luma(150)),
+  inset: (x: 12pt, y: 9pt),
+  above: 1.2em,
+  below: 1.2em,
+)[
+  #text(weight: "bold", size: 9.5pt, upper(title))
+  #v(-0.4em)
+  #body
+]

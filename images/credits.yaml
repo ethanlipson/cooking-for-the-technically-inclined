@@ -87,6 +87,32 @@ used:
     status: needs-permission
     notes: Not openly licensed. Ask the channel before publishing; fallback is candidates/beef-crowded-saucyglo.jpg.
 
+  - file: fond.jpg
+    figure: fig-fond
+    position: left
+    title: "Pan is ready for deglazing (I used red wine)"
+    author: TheGirlsNY
+    license: CC BY-SA 2.0
+    license_url: https://creativecommons.org/licenses/by-sa/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/55768440@N00/6297086227
+    modified: none
+    status: ok
+    notes: Share-alike, so don't edit the image itself.
+
+  - file: deglazing.jpg
+    figure: fig-fond
+    position: right
+    title: "Deglaze-01"
+    author: techfun
+    license: CC BY-SA 2.0
+    license_url: https://creativecommons.org/licenses/by-sa/2.0/
+    source: Wikimedia Commons (from Flickr)
+    url: https://commons.wikimedia.org/wiki/File:Deglaze-01.jpg
+    modified: none
+    status: ok
+    notes: Original Flickr upload https://www.flickr.com/photos/techfun/4235466741/. Share-alike, so don't edit the image itself.
+
 # Vetted alternatives, not currently in the document.
 candidates:
   - file: candidates/beef-crowded-saucyglo.jpg
