@@ -1,0 +1,116 @@
+# Image attribution: the single source of truth.
+# The "Image credits" page in main.typ is generated from `used`.
+# Every file in images/ (and images/candidates/) must have an entry here;
+# run scripts/check-credits.sh to verify.
+#
+# status: ok | needs-permission
+# modified: what we changed (licenses like CC BY require saying so)
+
+used:
+  - file: steak-grey.jpg
+    figure: fig-steaks
+    position: left
+    title: "2019.07.20 Sous Vide Steak, Washington, DC USA"
+    author: Ted Eytan
+    license: CC BY-SA 2.0
+    license_url: https://creativecommons.org/licenses/by-sa/2.0/
+    source: Wikimedia Commons
+    url: https://commons.wikimedia.org/wiki/File:2019.07.20_Sous_Vide_Steak,_Washington,_DC_USA_201_16021_(48338048351).jpg
+    modified: none (resized for layout only)
+    status: ok
+    notes: Commons page shows BY-SA 2.0 in the license box and 4.0 in metadata; using 2.0. Share-alike, so don't edit the image itself.
+
+  - file: steak-seared.jpg
+    figure: fig-steaks
+    position: right
+    title: "Crowd Cow seared steak in a cast iron pan"
+    author: sousvideguy
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/140547216@N04/40685050720/
+    modified: cropped to remove watermark
+    status: ok
+
+  - file: ground-beef-wet.jpg
+    figure: fig-ground-beef
+    position: left
+    title: "Kroger Ground Beef Cooking"
+    author: Julie Magro (aMichiganMom)
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/11172002@N05/4010375734
+    modified: none
+    status: ok
+
+  - file: ground-beef-browning.jpg
+    figure: fig-ground-beef
+    position: right
+    title: "Organic Prairie Grass-Fed Ground Beef Cooking"
+    author: Julie Magro (aMichiganMom)
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/11172002@N05/4010362132
+    modified: none
+    status: ok
+
+  - file: beef-spaced.jpg
+    figure: fig-crowding
+    position: left
+    title: "Browning The Beef"
+    author: eatallthethings
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/58802489@N03/5391003180
+    modified: none
+    status: ok
+
+  - file: beef-crowded-cftm.png
+    figure: fig-crowding
+    position: right
+    title: "Video still"
+    author: Cookingforthemissus
+    license: All rights reserved
+    license_url: ""
+    source: YouTube
+    url: ""  # TODO: add the video URL
+    modified: screenshot
+    status: needs-permission
+    notes: Not openly licensed. Ask the channel before publishing; fallback is candidates/beef-crowded-saucyglo.jpg.
+
+# Vetted alternatives, not currently in the document.
+candidates:
+  - file: candidates/beef-crowded-saucyglo.jpg
+    for: fig-crowding (right)
+    title: "Browning the beef & lamb for Irish Stew"
+    author: SaucyGlo
+    license: CC BY 2.0
+    url: https://www.flickr.com/photos/67238971@N04/6918062099
+    notes: Licensed fallback for the crowded pan; clear pooled liquid.
+
+  # Not downloaded; URLs kept for reference.
+  - title: "Browning the beef & lamb for Irish Stew (later in same batch)"
+    author: SaucyGlo
+    license: CC BY 2.0
+    url: https://www.flickr.com/photos/67238971@N04/6918061151
+  - title: "Searing of a Steak"
+    author: Flo2323
+    license: CC0 1.0
+    url: https://commons.wikimedia.org/wiki/File:Searing_of_a_Steak.jpg
+  - title: "2019-10-04 – 45 Day Dry Aged Reverse Seared Bone In Rib Eye"
+    author: Cayobo
+    license: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:2019-10-04_%E2%80%93_45_Day_Dry_Aged_Reverse_Seared_Bone_In_Rib_Eye.jpg
+  - title: "Boiled cow meat"
+    author: Sir Ibee
+    license: CC0 1.0
+    url: https://commons.wikimedia.org/wiki/File:Boiled_cow_meat.jpg
+    notes: Grey meat in liquid; low resolution (693x726).
+  - title: "Searing meats"
+    author: lmnop88a
+    license: CC BY 2.0
+    url: https://www.flickr.com/photos/lmnop88a/872319163
+    notes: URL unverified; found via Openverse.

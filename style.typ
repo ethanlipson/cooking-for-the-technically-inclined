@@ -39,7 +39,16 @@
   show heading.where(level: 2): set block(above: 1.4em, below: 0.8em)
 
   // Restart theorem numbering at each chapter.
-  show heading.where(level: 1): it => { thm-counter.update(0); it }
+  show heading.where(level: 1): it => {
+    thm-counter.update(0)
+    counter(figure.where(kind: image)).update(0)
+    it
+  }
+
+  // Figures: numbered by chapter (Figure 2.1), small captions.
+  set figure(numbering: n => numbering("1.1", counter(heading).get().first(), n))
+  show figure.caption: set text(size: 9.5pt)
+  show figure.where(kind: image): set block(above: 1.4em, below: 1.4em)
   show figure.where(kind: "theorem"): thm-show
 
   body

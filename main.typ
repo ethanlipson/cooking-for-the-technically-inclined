@@ -30,3 +30,14 @@
 #include "appendices/a.typ"
 #include "appendices/b.typ"
 #include "appendices/c.typ"
+
+// Image credits, generated from images/credits.yaml.
+#heading(numbering: none, outlined: false)[Image credits]
+#[
+  #set text(size: 9pt)
+  #for e in yaml("images/credits.yaml").used [
+    - #ref(label(e.figure))#if e.at("position", default: none) != none [, #e.position]:
+      "#e.title" by #e.author, #e.license, via #e.source#if e.at("modified", default: "none") not in ("none", "none (resized for layout only)", "screenshot") [; #e.modified].
+      #if draft and e.status != "ok" { text(fill: red)[*[#upper(e.status)]*] }
+  ]
+]

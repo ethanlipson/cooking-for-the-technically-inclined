@@ -1,8 +1,18 @@
 #import "../style.typ": *
+#import "../figures/diagrams.typ": *
 
 = Browning and Water
 
 Browning is an essential component of flavor. It separates beautifully crusted steaks from sad grey ones. Indeed, many recipes begin with the step of browning vegetables and possibly meat.
+
+#figure(
+  kind: image,
+  photo-pair(
+    "../images/steak-grey.jpg", [Grey],
+    "../images/steak-seared.jpg", [Browned],
+  ),
+  caption: [Two steaks: one with no crust to speak of, one deeply browned.],
+) <fig-steaks>
 
 == The Maillard Reaction
 
@@ -22,8 +32,26 @@ The primary vector for water to enter your cooking environment is in the food it
 
 The first option is usually fine when you have a lot pf particular matter to brown, like diced vegetables or ground meat
 
+#figure(
+  kind: image,
+  photo-pair(
+    "../images/ground-beef-wet.jpg", [Still wet: grey],
+    "../images/ground-beef-browning.jpg", [Water mostly gone: browning],
+  ),
+  caption: [Ground beef at two stages. It releases a lot of water, and browning only starts once that water is gone.],
+) <fig-ground-beef>
+
 === Cook with enough heat that water cannot accumulate enough to halt browning
 
 This can be tricker but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed, leading to our next theorem:
 
 #theorem[Don't Crowd the Pan.] <thm-crowding>
+
+#figure(
+  kind: image,
+  photo-pair(
+    "../images/beef-spaced.jpg", [Spaced: the surface stays dry and browns],
+    "../images/beef-crowded-cftm.png", [Crowded: grey meat steaming in its own juices],
+  ),
+  caption: [Browning stew meat. Give each piece room, and work in batches if you have to.],
+) <fig-crowding>
