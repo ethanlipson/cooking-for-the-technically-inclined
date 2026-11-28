@@ -1,2 +1,92 @@
 #import "../style.typ": *
+#import "../figures/diagrams.typ": *
 
+= Techniques
+
+Now that you understand the basics, it's time to cover all the ways we can actually apply heat to food.
+
+== Searing and Sautéing
+
+Both of these use medium to high heat with the goal of developing browned flavor. Searing is when you have a few large pieces and want to get a thorough crust. Sautéing is when you brown many smaller pieces of food and stir regularly.
+
+#figure(
+  image("../images/chicken-thighs-pan.jpg", width: 40%),
+  caption: [Crispy-skin chicken thigh achievde by searing one side.],
+) <fig-chicken-thighs>
+
+== Roasting
+
+Roasting keeps the oven at a high temperature, typically $375 - 450 degree$F depending on thickness and desired doneness. For a large bird like a turkey, you would want $375 degree$F so the inside can cook thoroughly before the outside is overcooked. For Brussels sprouts or sliced carrots, $425 degree$F might make more sense.
+
+=== Pan Roasting and Reverse Searing
+
+Pan roasting is a hybrid technique for achieving a crust on thick pieces of meat while still evenly cooking the interior. You begin by searing for a few minutes to develop the crust, then finish in the oven at roasting temperatures. Reverse searing is the same but backwards: develop uniform doneness in the oven, then quickly finish the crust by searing.
+
+#figure(
+  image("../images/tenderloin-crust.jpg", width: 40%),
+  caption: [Reverse seared tenderloin. Notice the uniform doneness.],
+) <fig-pan-roast>
+
+=== Broiling
+
+The broiler is the top heating element of your oven. It can get hotter than the rest ($550-600 degree$F) and heats from the top down, so you can get a crunchy browned top on food like lasagna. It also works for browning lots of meat if you can't be bothered to sear in batches.
+
+#figure(
+  image("../images/mac-and-cheese-broiled.jpg", width: 40%),
+  caption: [TODO caption.],
+) <fig-mac-and-cheese>
+
+== Braising and Stewing
+
+These are the "low and slow" techniques used to soften tough cuts of meat as discussed in @sec-collagen. They're dead simple to pull off with basically no timing required, but they can take 4+ hours. The meat is usually seared or broiled first to develop flavor, but this is optional if you can't be bothered. Recall @thm-water:
+
+#figure(
+  image("../images/beef-stew.jpg", width: 40%),
+  caption: [TODO caption.],
+) <fig-stew>
+
+=== Pressure Cooking
+
+The idea with pressure cooking is that by sealing in steam from boiling water, we can increase the pressure and thus temperature by Gay-Lussac's law. Reaction rate increases with temperature via the Arrhenius equation, so even a modest increase in temperature can really speed up braising. For instance, a 15 psi pressure cooker can speed up braising, stock making, or bean cooking by 4x!
+
+== Boiling
+
+Boiling is really the classic cooking method, but it doesn't get the respect it deserves. Dumping a bunch of vegetables in boiling water can make a delicious soup, and it's a lost art.
+
+#figure(
+  image("../images/vegetable-soup.jpg", width: 35%),
+  caption: [TODO caption.],
+) <fig-vegetable-soup>
+
+=== Boiling vs. Simmering
+
+You need to take your heat down to simmer water, but this doesn't mean it's much coooler. Simmering water is usually around $200-205 degree$F, whereas boiling water is at $212 degree$F. The extra power goes towards converting water into steam, which doesn't affect your cooking at all; in fact, it can hurt it if you don't want to lose water over a several-hours cook, which is why long-cooked stews advise simmering over boiling.
+
+Pasta boxes instruct you to boil rather than simmer since the introduction of the pasta cools the water somewhat, and you want to get back up to temperature quickly.
+
+=== Steaming
+
+Boiling can leech flavor and nutrients from vegetables, so these days I prefer steaming. It keeps vegetables crisp and brightly colored, so there's really no downside. You can get one of those adjustable steamer baskets (link TODO), but I've been fine without one.
+
+#figure(
+  image("../images/steamed-broccoli.jpg", width: 40%),
+  caption: [TODO caption.],
+) <fig-steamed-broccoli>
+
+== Frying
+
+A classic for a reason, frying works because oil can get way hotter than the temperatures required for Maillard browning.
+
+- Pan frying and shallow frying use a small amount of oil before dropping in the food, leveraging displacement to bring the oil up the side. This saves oil and space, but can drop oil temperature and slow frying. That's not only inconvenient, but will lead to oilier, soggier food.
+- Deep frying takes the opposite approach by using so much oil that the temperature is stable in the face of new food. The large volume of oil also allows convection created by bubbles to constantly circulate new, hot oil around the food's surface.
+
+I generally advise against deep frying at home for convenience reasons. Adam Ragusea has a great video on it here (TODO).
+
+#figure(
+  image("../images/chicken-shallow-fry.jpg", width: 40%),
+  caption: [TODO caption.],
+) <fig-shallow-fry>
+
+== Pan Sauces and Emulsions
+
+== Sous Vide

@@ -3,7 +3,7 @@
 
 = Heat and Its Effects
 
-== Heat Flow
+== Heat Flow <sec-heat-flow>
 
 When you apply heat to any food, it travels from surface to core. Depending on the scale and temperature, this can create a visible _temperature gradient_:
 
@@ -47,7 +47,7 @@ Target temperature tables for typical meats can be found in Appendix TODO. Food 
 
 Muscle proteins tighten when cooked, squeezing out water as mentioned in @sec-water. This is the main concern of doneness: overcooking a steak squeezes out all the water, leading to a dry meal.
 
-=== Collagen
+=== Collagen <sec-collagen>
 
 Collagen is the protein responsible for making cheap cuts of meat tough (specific cuts can be found in Appendix TODO). Starting around $180-200 degree$F, collagen begins denaturing into gelatin, which is not at all tough and instead gives a glossy appearance and sticky, lip-smacking texture to sauces.
 

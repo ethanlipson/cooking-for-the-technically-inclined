@@ -138,6 +138,94 @@ used:
     status: ok
     notes: Share-alike, so don't edit the image itself.
 
+  - file: chicken-thighs-pan.jpg
+    figure: fig-chicken-thighs
+    position: ""
+    title: "skillet chicken: browned thighs"
+    author: thomas pix
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/89804841@N00/350042799
+    modified: none
+    status: ok
+    notes: Low resolution (800x600).
+
+  - file: tenderloin-crust.jpg
+    figure: fig-pan-roast
+    position: ""
+    title: "Christmas roast was this gorgeous beef tenderloin, done low and slow at 225° with the @seriouseats reverse sear."
+    author: ryan.merkley
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/58522581@N07/31731229882
+    modified: none
+    status: ok
+    notes: Reverse seared, per the photographer.
+
+  - file: mac-and-cheese-broiled.jpg
+    figure: fig-mac-and-cheese
+    position: ""
+    title: "Lighter Mac & Cheese"
+    author: Kendall's Entertaining Life
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/33414993@N04/3551549745
+    modified: none
+    status: ok
+
+  - file: beef-stew.jpg
+    figure: fig-stew
+    position: ""
+    title: "Beef stew with small potato dumplings and carrots"
+    author: vauvau
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/98193606@N00/4311612078
+    modified: none
+    status: ok
+
+  - file: vegetable-soup.jpg
+    figure: fig-vegetable-soup
+    position: ""
+    title: "Vegetable soup"
+    author: the author (own photo)
+    license: own work
+    license_url: ""
+    source: own photo (IMG_0018.HEIC, AirDropped)
+    url: ""
+    modified: converted from HEIC, resized, metadata stripped
+    status: ok
+
+  - file: steamed-broccoli.jpg
+    figure: fig-steamed-broccoli
+    position: ""
+    title: "Blackened Cajun Salmon (6 oz. blackened and grilled salmon fillet with garlic mashed potatoes and steamed broccoli) at the Applebee's in Fair Lakes, Fairfax County, Virginia"
+    author: Famartin
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    source: Wikimedia Commons
+    url: https://commons.wikimedia.org/wiki/File:2022-01-29_20_53_20_Blackened_Cajun_Salmon_(6_oz._blackened_and_grilled_salmon_fillet_with_garlic_mashed_potatoes_and_steamed_broccoli)_at_the_Applebee%27s_in_Fair_Lakes,_Fairfax_County,_Virginia.jpg
+    modified: none (downscaled 1920px Commons rendition)
+    status: ok
+    notes: Share-alike, so don't edit the image itself.
+
+  - file: chicken-shallow-fry.jpg
+    figure: fig-shallow-fry
+    position: ""
+    title: "Fried Chicken"
+    author: wlayton
+    license: CC BY-SA 2.0
+    license_url: https://creativecommons.org/licenses/by-sa/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/34917178@N08/4832231977
+    modified: none
+    status: ok
+    notes: Share-alike, so don't edit the image itself.
+
 # Vetted alternatives, not currently in the document.
 candidates:
   - file: candidates/steak-gradient-tenderloin.jpg
@@ -186,3 +274,15 @@ candidates:
     license: CC BY 2.0
     url: https://www.flickr.com/photos/lmnop88a/872319163
     notes: URL unverified; found via Openverse.
+  - file: candidates/tenderloin-peppercorn.jpg
+    title: "Roast Tenderloin of Beef"
+    author: cajsa.lilliehook
+    license: CC BY-SA 2.0
+    url: https://www.flickr.com/photos/14514578@N08/8310241034
+    notes: Whole peppercorn-crusted roast, one end sliced; bright pink knife.
+  - file: candidates/tenderloin-pan-raw.jpg
+    title: "Fillet of Beef cooking"
+    author: mr. gold
+    license: CC BY 2.0
+    url: https://www.flickr.com/photos/30738849@N00/229939909
+    notes: Whole raw fillet going into a steaming pan; no crust yet.
