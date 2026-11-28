@@ -1,7 +1,7 @@
 #import "../style.typ": *
 #import "../figures/diagrams.typ": *
 
-= Heat and its Effects
+= Heat and Its Effects
 
 == Heat Flow
 

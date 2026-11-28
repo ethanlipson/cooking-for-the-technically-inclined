@@ -125,6 +125,19 @@ used:
     modified: cropped
     status: ok
 
+  - file: cucumbers-brine.jpg
+    figure: fig-cucumbers-brine
+    position: ""
+    title: "Cucumbers soaking in their own brine"
+    author: David Davies
+    license: CC BY-SA 2.0
+    license_url: https://creativecommons.org/licenses/by-sa/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/44124390461@N01/4782587131
+    modified: none
+    status: ok
+    notes: Share-alike, so don't edit the image itself.
+
 # Vetted alternatives, not currently in the document.
 candidates:
   - file: candidates/steak-gradient-tenderloin.jpg

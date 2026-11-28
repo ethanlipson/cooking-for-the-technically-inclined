@@ -42,12 +42,15 @@
   show heading.where(level: 1): it => {
     thm-counter.update(0)
     counter(figure.where(kind: image)).update(0)
+    counter(figure.where(kind: table)).update(0)
     it
   }
 
   // Figures: numbered by chapter (Figure 2.1), small captions.
   set figure(numbering: n => numbering("1.1", counter(heading).get().first(), n))
   show figure.caption: set text(size: 9.5pt)
+  show table: set par(justify: false)
+  show table: set text(hyphenate: false)
   show figure.where(kind: image): set block(above: 1.4em, below: 1.4em)
   show figure.where(kind: "theorem"): thm-show
 
