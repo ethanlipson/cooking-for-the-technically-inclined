@@ -66,6 +66,19 @@ To avoid crowding the pan, you may need to cook in batches. It can be tedious, a
 
 #note[When browning in batches, your fond may burn before you finish. You should repeatedly deglaze and store the fond solution on the side, then add it back in later. See the next section for more detail.]
 
+=== Preheat the Pan
+
+Preheating for a couple minutes ensures your food starts getting a good sear right away, even on a strong stove. It can boil off enough extra water and create enough extra browning to make a substantial difference. For weak stoves, it's absolutely necessary for getting a good crust.
+
+#note[
+  The equilibrium temperature for an empty pan on heat is way higher than that of one with food in it. Don't preheat your pan for too long.
+
+  #figure(
+    pan-temp(),
+    caption: [TODO caption.],
+  ) <fig-pan-temp>
+]
+
 === Water on the Food
 
 Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis, so you should also only salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see TODO).

@@ -22,7 +22,6 @@
 #include "chapters/04.typ"
 #include "chapters/05.typ"
 #include "chapters/06.typ"
-#include "chapters/07.typ"
 
 // Appendices: lettered.
 #counter(heading).update(0)

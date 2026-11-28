@@ -160,3 +160,49 @@
     place(dx: xm - 80pt, dy: ym - 22pt, box(width: 62pt, align(right, text(9pt)[medium rare])))
   })
 }
+
+// Pan temperature over time: preheat toward the empty-pan equilibrium,
+// then food goes in, the temperature dips and recovers to a lower plateau.
+// Normalized units; no numbers shown.
+#let pan-temp(width: 4.2in, height: 1.1in) = {
+  let t1 = 0.24        // food added, well before the empty pan levels off
+  let hi = 1.0         // empty-pan equilibrium
+  let lo = 0.40        // equilibrium with food
+  let tau = 0.28       // preheat time constant
+  let T1 = hi * (1 - calc.exp(-t1 / tau))
+  let a = 0.025        // fast initial drop
+  let c = 0.11         // recovery
+  let D = 0.30         // depth of the dip below the plateau
+  let T(t) = if t <= t1 { hi * (1 - calc.exp(-t / tau)) } else {
+    let s = t - t1
+    lo + (T1 - lo) * calc.exp(-s / a) - D * (calc.exp(-s / c) - calc.exp(-s / a))
+  }
+  let px(x) = x * width
+  let py(y) = height - y * height * 0.92
+  let n = 240
+  let pts = range(n + 1).map(i => { let t = i / n; (px(t), py(T(t))) })
+  let path = (curve.move(pts.first()),) + pts.slice(1).map(p => curve.line(p))
+
+  block(width: width + 30pt, height: height + 22pt, inset: (left: 30pt), {
+    place(line(start: (0pt, 0pt), end: (0pt, height), stroke: 0.7pt))
+    place(line(start: (0pt, height), end: (width, height), stroke: 0.7pt))
+    // Where the pan would have gone with no food.
+    let ghost = range(n + 1).map(i => t1 + (1 - t1) * i / n).map(t => (px(t), py(hi * (1 - calc.exp(-t / tau)))))
+    let gpath = (curve.move(ghost.first()),) + ghost.slice(1).map(p => curve.line(p))
+    place(curve(stroke: (paint: rgb("#5b3a1e"), thickness: 1.1pt, dash: "dashed"), ..gpath))
+    place(dx: width - 70pt, dy: py(hi * (1 - calc.exp(-1.0 / tau))) - 13pt, box(width: 70pt, align(right, text(8.5pt)[without food])))
+    place(dx: width - 70pt, dy: py(T(1.0)) - 13pt, box(width: 70pt, align(right, text(8.5pt)[with food])))
+    // Oil smoke point, on the no-food curve.
+    let smoke = 0.8
+    let ts = -tau * calc.ln(1 - smoke / hi)
+    place(dx: px(ts) - 2.5pt, dy: py(smoke) - 2.5pt, circle(radius: 2.5pt, fill: rgb("#b23a48"), stroke: none))
+    place(dx: px(ts) - 34pt, dy: py(smoke) - 15pt, box(width: 60pt, align(center, text(8.5pt)[oil smokes])))
+    // Food added: a dot at the kink, labelled.
+    place(dx: px(t1) - 2.5pt, dy: py(T1) - 2.5pt, circle(radius: 2.5pt, fill: rgb("#b23a48"), stroke: none))
+    place(dx: px(t1) - 70pt, dy: py(T1) - 12pt, box(width: 64pt, align(right, text(8.5pt)[food added])))
+    place(curve(stroke: 1.4pt + rgb("#5b3a1e"), ..path))
+    // Axis labels.
+    place(dx: width - 18pt, dy: height + 5pt, text(9pt)[time])
+    place(dx: -26pt, dy: height / 2 + 40pt, rotate(-90deg, origin: top + left, text(9pt)[pan temperature]))
+  })
+}
