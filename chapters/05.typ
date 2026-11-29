@@ -81,4 +81,14 @@ As tired as I am of hearing "you eat with your eyes first", it really is true. G
 
 == Sauces
 
+=== Pan sauces
+
+=== Thickening
+
+There are a few options for thickening sauces
+
+- *Reduction*. Just boil out most of the water. If you don't have any other substantial thickeners in your sauce, this gives you a _glaze_. It's commonly used with the strained liquid from a braise. Note that glazes can't support fat, so you'll need to defat first (footnote TODO).
+
+=== Emulsions
+
 == Finishing
