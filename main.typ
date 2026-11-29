@@ -26,6 +26,8 @@
 // Appendices: lettered.
 #counter(heading).update(0)
 #set heading(numbering: "A.1", supplement: [Appendix])
-#include "appendices/a.typ"
-#include "appendices/b.typ"
-#include "appendices/c.typ"
+#include "appendices/equipment.typ"
+#include "appendices/food-safety.typ"
+#include "appendices/flavorings.typ"
+#include "appendices/cuts.typ"
+#include "appendices/pan-sauces.typ"

@@ -32,7 +32,7 @@ The upshot is that if you're aiming for a given target temperature, you'll need 
 For cooks of all levels, I strongly recommend getting an instant read thermometer. The offerings from Thermoworks can't be beat, and their support is excellent. If a food thermometer is unavailable, a few manual techniques can work:
 
 - Poke the meat before any cooking to get a baseline feel for squishiness. Rare feels mostly similar and medium rare is still squishy but bounces back, with firmess increases with doneness.
-- Steak will begin pushing out juices as it approaches medium rare. See the guidance on medium rare burgers in Appendix TODO.
+- Steak will begin pushing out juices as it approaches medium rare. See the guidance on medium rare burgers in @app-food-safety.
 
 Internal temperature follows an S-curve with a steep gradient around the usual targets, so watch closely as you approach.
 
@@ -41,7 +41,7 @@ Internal temperature follows an S-curve with a steep gradient around the usual t
   caption: [Center temperature of a steak over time. The slow initial rise followed by a sharp climb may catch the chef of a would-be medium rare steak off guard.],
 ) <fig-s-curve>
 
-Target temperature tables for typical meats can be found in Appendix TODO. Food safety guidance around temperature can be found in Appendix TODO.
+Target temperature tables for typical meats can be found in @app-food-safety. Food safety guidance around temperature can be found in @app-food-safety.
 
 == Proteins and Toughness
 
@@ -49,7 +49,7 @@ Muscle proteins tighten when cooked, squeezing out water as mentioned in @sec-wa
 
 === Collagen <sec-collagen>
 
-Collagen is the protein responsible for making cheap cuts of meat tough (specific cuts can be found in Appendix TODO). Starting around $180-200 degree$F, collagen begins denaturing into gelatin, which is not at all tough and instead gives a glossy appearance and sticky, lip-smacking texture to sauces.
+Collagen is the protein responsible for making cheap cuts of meat tough (specific cuts can be found in @app-cuts). Starting around $180-200 degree$F, collagen begins denaturing into gelatin, which is not at all tough and instead gives a glossy appearance and sticky, lip-smacking texture to sauces.
 
 Collagen takes hours to turn into gelatin, so steak cuts are chosen to have relatively little present. Cuts with lots of collagen are called _stewing cuts_.
 

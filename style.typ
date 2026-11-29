@@ -17,7 +17,14 @@
   #emph(it.body)
 ]
 
-#let thm-numbering(n) = numbering("1.1", counter(heading).get().first(), n)
+// Numbers like 2.1 in chapters and B.1 in appendices, following the chapter heading's style.
+#let chapter-numbering(n) = {
+  let chapters = query(heading.where(level: 1).before(here()))
+  let pattern = if chapters.len() > 0 and chapters.last().numbering != none { chapters.last().numbering } else { "1.1" }
+  numbering(pattern, counter(heading).get().first(), n)
+}
+
+#let thm-numbering(n) = chapter-numbering(n)
 
 #let theorem(name: none, body) = figure(
   kind: "theorem", supplement: [Theorem], numbering: thm-numbering,
@@ -47,7 +54,7 @@
   }
 
   // Figures: numbered by chapter (Figure 2.1), small captions.
-  set figure(numbering: n => numbering("1.1", counter(heading).get().first(), n))
+  set figure(numbering: chapter-numbering)
   show figure.caption: set text(size: 9.5pt)
   show table: set par(justify: false)
   show table: set text(hyphenate: false)
@@ -93,3 +100,11 @@
   #v(-0.4em)
   #body
 ]
+
+// A small note spanning a table row, placed right after the row it explains.
+//   [Tenderloin], [Tender], ..., row-note(4)[Pan roast since it's so large.],
+#let row-note(cols, body) = table.cell(
+  colspan: cols,
+  inset: (x: 6pt, top: 0pt, bottom: 5pt),
+  text(size: 8.5pt, style: "italic", fill: luma(90), body),
+)

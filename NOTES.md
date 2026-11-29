@@ -9,96 +9,49 @@ Working notes for discussion. Nothing here is final.
 - "Technical" means abstractions first; a little math where it helps.
 - Teaches principles, unlike recipes, which are compiled output with the source thrown away.
 
-## Overall structure
+## Current structure
 
-1. **The model** (about 8 pages): the few ideas that explain most of what happens in a pan.
-2. **Techniques** (about 8 pages): applications of the model, not separate topics.
-3. **Getting started** (about 3 pages): a sequence of first dishes, each teaching one concept.
-4. **Reference** (about 5 pages): equipment, storage and safety, tables. Lookup material, so it goes at the back.
+As of 2026-11-29. The book is about 18 pages before the appendices.
 
-## Skimmability
+1. **Why You Should Read This** (`00.typ`)
+2. **Browning and Water** (`01.typ`): Maillard reaction, managing water content (boil it off, don't let it accumulate, preheat, dry the food), fond and deglazing.
+3. **Heat and Its Effects** (`02.typ`): heat flow, carryover, monitoring internal temperature; proteins and toughness, collagen, tenderness and grain (slicing, velveting, mallets).
+4. **Salt, Flavor, and Spices** (`03.typ`): salt, the other controls (acid, fat, sweetness, umami, herbs and spices), flavoring by iteration.
+5. **Heating Techniques** (`04.typ`): searing and sautéing, roasting (pan roasting, broiling), braising and stewing (pressure cooking), boiling (simmering, steaming), frying.
+6. **Construction of a Dish** (`05.typ`): common structures, balance and contrast, sauces (pan sauces, thickening, emulsions), finishing.
+7. **Sample Recipes** (`06.typ`): post-service pasta, Swedish meatballs, mac and cheese, coq au vin, beef and broccoli, vegetable soup. Not literal recipes, just meant to inspire; italic notes call out the lesson in each.
 
-- Open every section with its main claim in one bold sentence (`#claim[...]`). The claims alone should make sense on their own.
-- Prefer tables and diagrams to prose (the temperature table, a temperature-gradient diagram).
-- End every technique with "how it fails" (`#fails[...]`).
-- Cross-reference by section number ("see §2") so ideas are explained once.
+### Appendices (headings only so far)
+- A. Equipment (`appendices/equipment.typ`)
+- B. Food Safety (`appendices/food-safety.typ`): target temperature tables, medium-rare burgers.
+- C. Flavorings by Cuisine (`appendices/flavorings.typ`): acids, fats, herbs and spices per cuisine.
+- D. Cuts of Meat (`appendices/cuts.typ`): tables of cuts by tenderness, fattiness, and best methods.
+- E. Pan Sauces (`appendices/pan-sauces.typ`)
 
-## Chapter notes
+## Still to do
 
-### Read this first (about 1 page)
-- Why recipes don't teach cooking: they're compiled output with the source thrown away.
-- What this text is and isn't (no baking).
-- How to read it: the bold claims alone give you the gist.
-- **The claims, in brief:** about ten bolded one-line claims, one per idea; the whole treatise in miniature. Settle these first; they're the plan for everything after.
+- Chapter 7 intro: say these aren't literal recipes, just inspiration.
+- Write the five appendices; nothing cites Equipment yet (the steamer basket link in chapter 5 could).
+- Captions: most figures still say "TODO caption."
+- Missing links: Adam Ragusea deep-frying video, steamer basket (ch. 5); pan-sauce "see TODO" in Common Structures and the glaze defatting footnote (ch. 6).
+- Typos: "amd" (ch. 3), "voltatile" (ch. 4), "achievde", "coooler" (ch. 5), "liek", "moecule", "incporate" (ch. 6).
+- Velveting amount: ch. 3 says 1/4 tsp per lb, the beef and broccoli recipe uses 1/2 tsp per lb.
+- Possible cross-references from the recipe notes to the sections they draw on (e.g. `@sec-tenderness-and-grain`, `@sec-thickening`).
 
-### 1. Heat moves inward (about 2 pages)
-- **Conduction, convection, radiation:** brief. Why the outside of food cooks well before the middle.
-- **Thickness controls time:** time grows with thickness squared (math in a side note). Why gentle heat cooks more evenly.
-- **Carryover and resting.**
+## Ideas from the original plan not yet used
 
-### 2. Water is the thermostat (about 2.3 pages)
-- **The 100 °C ceiling:** wet food stays near 100 °C. Browning needs a dry surface. Explains crowded pans, patting meat dry, crisp fried food, why braises don't burn.
-- **Getting past the ceiling: fat.** Oil isn't capped at 100 °C; sets up frying and searing in §5.
-- **Moving the ceiling: pressure and altitude.**
-  - About 1 bar above atmospheric → boiling point about 120 °C.
-  - Collagen-limited braises go from about 3 h to 30–45 min; dried beans go from hours to minutes.
-  - Sealed, so little moisture escapes: clearer stocks, no reduction during cooking.
-  - Some browning becomes possible at 120 °C. Example (from memory): pressure-cooked caramelized carrot soup in *Modernist Cuisine at Home*, with a little baking soda; pH as a second variable.
-  - Reverse case: high altitude lowers the boiling point and slows simmering. Shows the model predicts things.
-
-### 3. What heat does to food (about 2 pages)
-- **Proteins:** they tighten and squeeze out water (eggs, fish, meat).
-- **Collagen and gelatin:** needs time *and* temperature.
-- **Starches:** gelatinization, starch absorbing water.
-- **Sugars and browning:** caramelization vs. Maillard reactions; thresholds.
-- **The temperature table:** temperature vs. what happens. Probably the most-referenced page.
-
-### 4. Flavor as a control system (about 2 pages)
-- **The controls:** salt, acid, fat, sweetness, bitterness, savory (umami).
-- **When to add what:** salt penetrates slowly, so add it early. Acid and fresh herbs work instantly, so add them at the end.
-- **The feedback loop:** taste, adjust one thing, taste again. How to tell what a dish is missing.
-
-### 5. The techniques (about 6 pages)
-Each gets about half a page: what it's for, how it applies the model (cite §1–§4), and how it fails.
-- **Searing and sautéing:** high heat, dry surface.
-- **Roasting:** hot air; the surface dries over time.
-- **Braising and stewing:** wet, slow, collagen. One line: a pressure cooker is a braise with a higher ceiling (see §2).
-- **Boiling, simmering, poaching:** heat set by the water.
-- **Frying:** oil gets past the water ceiling.
-- **Emulsions and pan sauces:** fat and water held together; deglazing to recover the browned bits.
-- **Sous vide (optional):** the "control the final temperature directly" case.
-
-### 6. How a dish is put together (about 2 pages)
-- **Dishes as patterns:** a base, a main ingredient, a sauce, a finish. Reading a recipe as one instance of a pattern, and changing it.
-- **Scheduling:** what can wait and what can't, like a dependency graph.
-
-### 7. A first sequence (about 3 pages)
-For each dish: what to notice, what failure looks like, what to vary next time.
-- **Eggs:** proteins (§3).
-- **Seared chicken thigh with a pan sauce:** searing, browning, emulsions.
-- **Roast vegetables:** water and browning (§2).
-- **A braise:** collagen, time.
-- **Rice or pasta:** starch.
-- **Vinaigrette:** emulsion, acid.
-
-### Appendix A. Equipment (about 1.5 pages)
-- **What you need:** an instant-read thermometer goes first, as the best debugging tool. Then essentials vs. nice-to-have (pressure cooker in the second group).
-- **Pan materials:** heat capacity and conductivity, using §1's language.
-
-### Appendix B. Storage and safety (about 2 pages, short and blunt)
-- **The real risk model:** danger zone; risk is growth rate × time, not a hard cutoff.
-- **Fridge, freezer, leftovers.**
-- **Cross-contamination.**
-- **Canning (optional):** low-acid foods need pressure canning; boiling water can't reach spore-killing temperatures (§2).
-
-### Appendix C. Tables (about 1.5 pages)
-- Target internal temperatures.
-- Salt: dry brine as % of weight.
-- Ratios: vinaigrette, rice-to-water, etc.
+- Time grows with thickness squared (math in a side note).
+- Pressure and altitude move the boiling point; altitude slows simmering.
+- Starch gelatinization; caramelization vs. Maillard; a temperature-vs-what-happens table.
+- Sous vide.
+- Scheduling a meal like a dependency graph.
+- Storage, leftovers, cross-contamination, canning (could go in Food Safety).
+- Pan materials, heat capacity and conductivity (could go in Equipment).
+- Tables: dry brine as % of weight, ratios (vinaigrette, rice-to-water).
+- `#claim` and `#fails` exist in `style.typ` but no chapter uses them.
 
 ## Open questions
 
-- **Is chapter 6 worth the space?** It's the most novel part and the hardest to write well. It may be what makes the treatise feel new.
 - **Baking:** leave it out, or give it one line ("a different discipline that needs precision; see *Ratio*")? Doing it properly would take half the page budget.
 - **How much math:** maybe one or two places (time scales with thickness squared; salt as % of weight), as rules of thumb with the math in a side note.
 - **Before writing:** skim Nosrat's *Salt, Fat, Acid, Heat* table of contents and Potter's *Cooking for Geeks* to pin down how this differs.
