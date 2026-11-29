@@ -42,27 +42,17 @@ For vegetables, even a little salt will draw out moisture and make them go limp,
 
 See Appendix TODO for per-cuisine examples of each entry.
 
-=== Acid
+/ Acid: Acid is criminally underutilized by home cooks. Dishes that taste flat often just need a hit of acid. The best options depend on cuisine, but the most commonly used options are vinegars and citrus. I emphasize that your goal isn't necessarily to add acid until the food literally tastes sour; just add it a few drops at a time until the food feels more "alive".
 
-Acid is criminally underutilized by home cooks. Dishes that taste flat often just need a hit of acid. The best options depend on cuisine, but the most commonly used options are vinegars and citrus. I emphasize that your goal isn't necessarily to add acid until the food literally tastes sour; just add it a few drops at a time until the food feels more "alive".
+  Some acidic solutions come with voltatile aromas that you may need to cook off for a minute, like balsamic vinegar.
 
-Some acidic solutions come with voltatile aromas that you may need to cook off for a minute, like balsamic vinegar.
+/ Fat: Fat is responsible for making dishes feel more rich and hearty. Many fats carry flavors of their own (see Appendix TODO), but they can also serve as a vehicle for fat-soluble flavors. Blooming spices and herbs in oil for just a minute or two can impart their flavor into the oil, and sometimes release flavors that would otherwise be imperceptible.
 
-=== Fat
+/ Sweetness: This one is pretty easy to control by just adding sugar. A nutritionally insignificant amount can go a long way, like just a tablespoon in a big pot of tomato sauce. Sweetness can also neutralize bitterness.
 
-Fat is responsible for making dishes feel more rich and hearty. Many fats carry flavors of their own (see Appendix TODO), but they can also serve as a vehicle for fat-soluble flavors. Blooming spices and herbs in oil for just a minute or two can impart their flavor into the oil, and sometimes release flavors that would otherwise be imperceptible.
+/ Umami: Unlike the other tastes, it's hard to isolate umami. Having tried pure MSG, it mostly just tasted salty and slightly sour. But it does have an undeniable effect of making dishes more "meaty" (I use quotes because I struggle to describe it in simpler terms).
 
-=== Sweetness
-
-This one is pretty easy to control by just adding sugar. A nutritionally insignificant amount can go a long way, like just a tablespoon in a big pot of tomato sauce. Sweetness can also neutralize bitterness.
-
-=== Umami
-
-Unlike the other tastes, it's hard to isolate umami. Having tried pure MSG, it mostly just tasted salty and slightly sour. But it does have an undeniable effect of making dishes more "meaty" (I use quotes because I struggle to describe it in simpler terms).
-
-=== Herbs and Spices
-
-Herbs and spices can entirely change the profile of a dish. In the words of Adam Ragusea, if you can't travel, cook! Spices will take you there. See Appendix TODO for details.
+/ Herbs and Spices: Herbs and spices can entirely change the profile of a dish. In the words of Adam Ragusea, if you can't travel, cook! Spices will take you there. See Appendix TODO for details.
 
 == Flavoring by Iteration
 
