@@ -21,17 +21,6 @@ Form into roughly 30g balls on a baking sheet, then brown in a $450 degree$F ove
 
 _We use high heat when roasting since the balls are small, so we don't have much time to brown the outside before the inside is cooked_.
 
-#figure(
-  kind: image,
-  photo-row(
-    height: 2in,
-    width: 2.02in,
-    ("../images/post-service-pasta.jpg", [Post-service pasta]),
-    ("../images/swedish-meatballs.jpg", [Swedish meatballs]),
-  ),
-  caption: [TODO caption.],
-) <fig-recipes-1>
-
 == Silky Mac and Cheese
 
 Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 1tsp sodium citrate, and about 1 cup of whatever grated cheeses you want (gruyère, smoked gouda, sharp cheddar, and pecorino are all great options) into a saucepan over medium-low heat. Stir constantly so the cheese doesn't split, and it should emulsify. Toss in the finished pasta.
@@ -39,6 +28,17 @@ Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 1tsp
 _Once combined, the sodium citrate stops the cheese from splitting. You can buy it on Amazon for super cheap, and it's also found in Kraft Singles._
 
 To achieve a crispy top, you can either toast some breadcrumbs in butter or put the mac and cheese under the broiler.
+
+#figure(
+  kind: image,
+  photo-row(
+    height: 2in,
+    ("../images/post-service-pasta.jpg", [Post-service pasta]),
+    ("../images/swedish-meatballs.jpg", [Swedish meatballs]),
+    ("../images/mac-and-cheese-citrate.jpg", [Mac and cheese]),
+  ),
+  caption: [TODO caption.],
+) <fig-recipes-1>
 
 == Coq au Vin, Simplified
 
@@ -62,13 +62,21 @@ _Oyster sauce and shaoxing wine are critical for achieving the classic Chinese-A
 
 _When sautéing the beef, let it sit for the first minute so it can develop some crust. Brown in batches to get more browning._
 
+== Vegetable Soup
+
+French an onion and medium-dice a carrot, then boil it in a quart of water for maybe 20 minutes. Cut an heirloom tomato or a handful of cherry tomatoes into large chunks, then throw them in for an additional 10 minutes. Pour in a few glugs of white wine (maybe 1 cup), then cut up a leafy green like chard and throw it in. Finish with salt and some fresh herb, and if the white wine didn't contribute enough acidity, some fresh lemon juice too. Serve with olive oil at the table.
+
+_This is an extremely broad recipe archetype. Everything can be changed. The only important constant is the presence of some form of onion, since they create a delicious broth._
+
+_We add the wine late since acid slows down the softening of vegetables._
+
 #figure(
   kind: image,
   photo-row(
     height: 2in,
-    ("../images/mac-and-cheese-citrate.jpg", [Mac and cheese]),
     ("../images/coq-au-vin.jpg", [Coq au vin]),
     ("../images/beef-and-broccoli.jpg", [Beef and broccoli]),
+    ("../images/vegetable-soup.jpg", [Vegetable soup]),
   ),
   caption: [TODO caption.],
 ) <fig-recipes-2>
