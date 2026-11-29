@@ -379,7 +379,7 @@ candidates:
 
   - file: swedish-meatballs.jpg
     figure: fig-recipes-1
-    position: right
+    position: middle
     title: "Swedish meatballs"
     author: Ethan Lipson
     license: All rights reserved
@@ -388,8 +388,8 @@ candidates:
     status: ok
 
   - file: mac-and-cheese-citrate.jpg
-    figure: fig-recipes-2
-    position: left
+    figure: fig-recipes-1
+    position: right
     title: "Mac and cheese"
     author: Ethan Lipson
     license: All rights reserved
@@ -399,7 +399,7 @@ candidates:
 
   - file: coq-au-vin.jpg
     figure: fig-recipes-2
-    position: middle
+    position: left
     title: "Coq au vin"
     author: Ethan Lipson
     license: All rights reserved
@@ -409,10 +409,22 @@ candidates:
 
   - file: beef-and-broccoli.jpg
     figure: fig-recipes-2
-    position: right
+    position: middle
     title: "Beef and broccoli"
     author: Ethan Lipson
     license: All rights reserved
     source: Author's own photo
+    modified: converted from HEIC, resized, metadata stripped
+    status: ok
+
+  - file: vegetable-soup.jpg
+    figure: fig-recipes-2
+    position: right
+    title: "Vegetable soup"
+    author: the author (own photo)
+    license: own work
+    license_url: ""
+    source: own photo (IMG_0018.HEIC, AirDropped)
+    url: ""
     modified: converted from HEIC, resized, metadata stripped
     status: ok
