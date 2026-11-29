@@ -11,18 +11,14 @@ To be absolutely clear, I'm not declaring any of these structures as boring or d
 
 Here, I present the most typical dish structures. You should understand each component individually so that you can mix and match as you like.
 
-=== Protein, Vegetable, and Starch
+/ Protein, Vegetable, and Starch: This one is by far the most common. It's what allows recipe substacks to churn out articles twice a week. It consists of
+  - Some piece(s) of meat or fish, almost always seared, possibly pan roasted
+  - Vegetables, usually either roasted, steamed, or sauteéd
+  - Starch, liek rice, potatoes, or pasta
 
-This one is by far the most common. It's what allows recipe substacks to churn out articles twice a week. It consists of
-- Some piece(s) of meat or fish, almost always seared, possibly pan roasted
-- Vegetables, usually either roasted, steamed, or sauteéd
-- Starch, liek rice, potatoes, or pasta
+  Sometimes one of the last two bullets is omitted, and I recommend doing so at home if you're pressed for time or cognitive bandwidth. You might also pair with a pan sauce (see TODO).
 
-Sometimes one of the last two bullets is omitted, and I recommend doing so at home if you're pressed for time or cognitive bandwidth. You might also pair with a pan sauce (see TODO).
-
-=== Saucy Dish with Starch
-
-This is an easy one to fall back on when you just don't have the energy to cook. Rice and beans is probably the most famous, but spaghetti and meatballs, curries, and stews all fall under this class.
+/ Saucy Dish with Starch: This is an easy one to fall back on when you just don't have the energy to cook. Rice and beans is probably the most famous, but spaghetti and meatballs, curries, and stews all fall under this class.
 
 #figure(
   kind: image,
@@ -33,17 +29,11 @@ This is an easy one to fall back on when you just don't have the energy to cook.
   caption: [TODO caption.],
 ) <fig-structures-1>
 
-=== Stir-Fry
+/ Stir-Fry: Protein and vegetables cooked over high heat, usually with some kind of sauce. The sauce may be light enough so that you don't immediately notice it, like in Pad Thai, but it's almost always there.
 
-Protein and vegetables cooked over high heat, usually with some kind of sauce. The sauce may be light enough so that you don't immediately notice it, like in Pad Thai, but it's almost always there.
+/ Soups and Stews: Another easy one: just put a bunch of stuff in a pot and boil it for a while. Whether it's more of a soup or a stew depends on how much water there is relative to other ingredients, as well as on the thickness of the liquid.
 
-=== Soups and Stews
-
-Another easy one: just put a bunch of stuff in a pot and boil it for a while. Whether it's more of a soup or a stew depends on how much water there is relative to other ingredients, as well as on the thickness of the liquid.
-
-=== Salads and Bowls
-
-Salads might seem sort of kitchen sink, but there can be a good deal of thought that goes into them. One must consider the protein, the heaviness of the dressing, whether the vegetables go together, and whether the combination of ingredients actually looks appetizing.
+/ Salads and Bowls: Salads might seem sort of kitchen sink, but there can be a good deal of thought that goes into them. One must consider the protein, the heaviness of the dressing, whether the vegetables go together, and whether the combination of ingredients actually looks appetizing.
 
 #figure(
   kind: image,
