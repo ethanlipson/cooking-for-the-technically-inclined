@@ -58,6 +58,8 @@ Boiling is really the classic cooking method, but it doesn't get the respect it 
   caption: [TODO caption.],
 ) <fig-vegetable-soup>
 
+#note[Boiling in an acidic solution will slow down the softening of vegetables.]
+
 === Boiling vs. Simmering
 
 You need to take your heat down to simmer water, but this doesn't mean it's much coooler. Simmering water is usually around $200-205 degree$F, whereas boiling water is at $212 degree$F. The extra power goes towards converting water into steam, which doesn't affect your cooking at all; in fact, it can hurt it if you don't want to lose water over a several-hours cook, which is why long-cooked stews advise simmering over boiling.

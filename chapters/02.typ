@@ -52,3 +52,13 @@ Muscle proteins tighten when cooked, squeezing out water as mentioned in @sec-wa
 Collagen is the protein responsible for making cheap cuts of meat tough (specific cuts can be found in Appendix TODO). Starting around $180-200 degree$F, collagen begins denaturing into gelatin, which is not at all tough and instead gives a glossy appearance and sticky, lip-smacking texture to sauces.
 
 Collagen takes hours to turn into gelatin, so steak cuts are chosen to have relatively little present. Cuts with lots of collagen are called _stewing cuts_.
+
+=== Tenderness and Grain <sec-tenderness-and-grain>
+
+Tenderness is almost always desirable in proteins. For collagen-rich stewing cuts, this just comes from braising. For tough cuts which won't be braised, we have other ways to ensure tenderness.
+
+/ Slicing against the grain: Meat is muscle, amd muscle is composed of long fibers. The lateral connections between those fibers aren't that tough, but the fibers themselves are, which makes them hard to chew. If you slice your meat against its grain, you shorten the muscle fibers and make for easy chewing.
+
+/ Velveting: Marinate sliced or ground beef with 1/4 tsp of baking soda per pound of ground beef. This will keep the beef tender and juicy even when cooked, and also speeds up browning. This technique is commonly used in Chinese cooking.
+
+/ Meat mallets: Hammering with a spiked meat mallet can tear long muscle fibers, assisting tenderization.
