@@ -13,7 +13,7 @@ Here, I present the most typical dish structures. You should understand each com
 
 / Protein, Vegetable, and Starch: This one is by far the most common. It's what allows recipe substacks to churn out articles twice a week. It consists of
   - Some piece(s) of meat or fish, almost always seared, possibly pan roasted
-  - Vegetables, usually either roasted, steamed, or sauteéd
+  - Vegetables, usually either roasted, steamed, or sautéed
   - Starch, liek rice, potatoes, or pasta
 
   Sometimes one of the last two bullets is omitted, and I recommend doing so at home if you're pressed for time or cognitive bandwidth. You might also pair with a pan sauce (see TODO).

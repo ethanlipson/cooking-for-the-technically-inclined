@@ -1,2 +1,74 @@
 #import "../style.typ": *
+#import "../figures/diagrams.typ": *
 
+= Sample Recipes
+
+== Post-Service Pasta
+
+Boil pasta in just enough water until maybe 2 minutes before al dente. Meanwhile, fry some anchovies, sliced garlic, and sliced peppers in olive oil, crushing the anchovies into a paste. Add the finished pasta with a little bit of pasta water at a time, repeatedly adding more until the pasta is done.
+
+_The pasta sheds starch which emulsifies the oil and water to form a creamy sauce._
+
+== Swedish Meatballs
+
+Soak 60g bread crumbs in as much milk as they will absorb after 5 minutes, about 150ml. Combine with half a pound each of beef and pork mince, half a tsp each of salt, nutmeg, allspice, white pepper, and ground caraway, and optionally some sautéed onion.
+
+_I recommend panko bread crumbs for basically everything. They're more absorbant so you need less_.
+
+_You can test the meatball mix for seasoning by microwaving a small piece._
+
+Form into roughly 30g balls on a baking sheet, then brown in a $450 degree$F oven for about 10 minutes or until cooked through and browned outside. Scrape off the fond (this may require adding some water), then pour all the fat, juices, and dissolved fond into a pan and boil off the water. Make a roux, then stir in cream and simmer for a few minutes to thicken. Stir in 1-2tsp each of oyster sauce and soy sauce. Adjust with salt, nutmeg, allspice, and white pepper.
+
+_We use high heat when roasting since the balls are small, so we don't have much time to brown the outside before the inside is cooked_.
+
+#figure(
+  kind: image,
+  photo-row(
+    height: 2in,
+    width: 2.02in,
+    ("../images/post-service-pasta.jpg", [Post-service pasta]),
+    ("../images/swedish-meatballs.jpg", [Swedish meatballs]),
+  ),
+  caption: [TODO caption.],
+) <fig-recipes-1>
+
+== Silky Mac and Cheese
+
+Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 1tsp sodium citrate, and about 1 cup of whatever grated cheeses you want (gruyère, smoked gouda, sharp cheddar, and pecorino are all great options) into a saucepan over medium-low heat. Stir constantly so the cheese doesn't split, and it should emulsify. Toss in the finished pasta.
+
+_Once combined, the sodium citrate stops the cheese from splitting. You can buy it on Amazon for super cheap, and it's also found in Kraft Singles._
+
+To achieve a crispy top, you can either toast some breadcrumbs in butter or put the mac and cheese under the broiler.
+
+== Coq au Vin, Simplified
+
+Cut 12oz slab bacon into lardons and fry on medium heat for about \~20min or until crispy. Remove the lardons, then dust 6-8 chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, add some chopped dried mushrooms for flavor. Simmer for about 45min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
+
+_If you can't find slab bacon, use salt pork instead. Don't adjust salt until the end, since tons of salt will diffuse out of the pork. If you can't find salt pork, just use regular bacon._
+
+_The flour coating from the chicken thighs tastes great when fried and also forms a roux with the bacon fat._
+
+_Chicken breasts would not work for this recipe, since they would dry out._
+
+== Chinese-American Beef and Broccoli
+
+Thinly slice 1lb lean beef against the grain, then marinate for 30min with 0.5tsp of baking soda and 2tbsp each soy sauce and shaoxing wine.
+
+Meanwhile, mix 1/4 cup each soy sauce, oyster sauce, and shaoxing wine, 1/3 cup chicken stock, 1 tbsp sugar, 1 tsp sesame oil, and 2 tsp corn starch. Disperse the corn starch in a bit of the chicken stock before mixing.
+
+Pat beef dry, then sauté on the highest heat for 2 min or until almost all pink is gone and some browning has developed. Sauté 1lb broccoli florets until there's some charring. Fry off 2tsp each finely chopped garlic and ginger for 1min until fragrant, then return the beef and broccoli to the pan. Stir in the sauce and adjust flavorings.
+
+_Oyster sauce and shaoxing wine are critical for achieving the classic Chinese-American restaurant flavor._
+
+_When sautéing the beef, let it sit for the first minute so it can develop some crust. Brown in batches to get more browning._
+
+#figure(
+  kind: image,
+  photo-row(
+    height: 2in,
+    ("../images/mac-and-cheese-citrate.jpg", [Mac and cheese]),
+    ("../images/coq-au-vin.jpg", [Coq au vin]),
+    ("../images/beef-and-broccoli.jpg", [Beef and broccoli]),
+  ),
+  caption: [TODO caption.],
+) <fig-recipes-2>

@@ -366,3 +366,53 @@ candidates:
     url: https://www.flickr.com/photos/95142644@N00/9905615124
     modified: none (cropped to fit at display time)
     status: ok
+
+  - file: post-service-pasta.jpg
+    figure: fig-recipes-1
+    position: left
+    title: "Post-service pasta"
+    author: Ethan Lipson
+    license: All rights reserved
+    source: Author's own photo
+    modified: converted from HEIC, resized, metadata stripped
+    status: ok
+
+  - file: swedish-meatballs.jpg
+    figure: fig-recipes-1
+    position: right
+    title: "Swedish meatballs"
+    author: Ethan Lipson
+    license: All rights reserved
+    source: Author's own photo
+    modified: converted from HEIC, resized, metadata stripped
+    status: ok
+
+  - file: mac-and-cheese-citrate.jpg
+    figure: fig-recipes-2
+    position: left
+    title: "Mac and cheese"
+    author: Ethan Lipson
+    license: All rights reserved
+    source: Author's own photo
+    modified: converted from HEIC, resized, metadata stripped
+    status: ok
+
+  - file: coq-au-vin.jpg
+    figure: fig-recipes-2
+    position: middle
+    title: "Coq au vin"
+    author: Ethan Lipson
+    license: All rights reserved
+    source: Author's own photo
+    modified: converted from HEIC, resized, metadata stripped
+    status: ok
+
+  - file: beef-and-broccoli.jpg
+    figure: fig-recipes-2
+    position: right
+    title: "Beef and broccoli"
+    author: Ethan Lipson
+    license: All rights reserved
+    source: Author's own photo
+    modified: converted from HEIC, resized, metadata stripped
+    status: ok
