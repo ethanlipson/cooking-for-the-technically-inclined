@@ -206,3 +206,17 @@
     place(dx: -26pt, dy: height / 2 + 40pt, rotate(-90deg, origin: top + left, text(9pt)[pan temperature]))
   })
 }
+
+// A row of photos, each cropped to the same height, with optional labels.
+//   photo-row(("a.jpg", [A]), ("b.jpg", [B]), ("c.jpg", [C]))
+#let photo-row(height: 1.4in, ..items) = {
+  let items = items.pos()
+  let n = items.len()
+  grid(
+    columns: (1fr,) * n,
+    column-gutter: 0.12in,
+    row-gutter: 5pt,
+    ..items.map(((path, _)) => image(path, width: 100%, height: height, fit: "cover")),
+    ..items.map(((_, label)) => align(center, text(9pt, label))),
+  )
+}

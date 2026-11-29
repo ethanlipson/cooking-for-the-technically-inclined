@@ -226,6 +226,67 @@ used:
     status: ok
     notes: Share-alike, so don't edit the image itself.
 
+  - file: plate-salmon.jpg
+    figure: fig-structures-1
+    position: left
+    title: "“A photographer is like a cod, which produces a million eggs in order that one may reach maturity.” —George Bernard Shaw"
+    author: anokarina
+    license: CC BY-SA 2.0
+    license_url: https://creativecommons.org/licenses/by-sa/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/30760976@N04/20238633124
+    modified: none (cropped to fit at display time)
+    status: ok
+    notes: Share-alike, so don't edit the image itself.
+
+  - file: curry-rice.jpg
+    figure: fig-structures-1
+    position: right
+    title: "Nasi Lemak with Beef Curry - Laksa King AUD8.80"
+    author: avlxyz
+    license: CC BY-SA 2.0
+    license_url: https://creativecommons.org/licenses/by-sa/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/10559879@N00/4031875390
+    modified: none (cropped to fit at display time)
+    status: ok
+
+  - file: stir-fry.jpg
+    figure: fig-structures-2
+    position: left
+    title: "Chicken Stir Fry"
+    author: Rusty Clark ~ 100K Photos
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/23206546@N04/8358746899
+    modified: none (cropped to fit at display time)
+    status: ok
+
+  - file: noodle-soup.jpg
+    figure: fig-structures-2
+    position: center
+    title: "Noodles - Roast Duck and Soy Chicken Noodle Soup"
+    author: avlxyz
+    license: CC BY-SA 2.0
+    license_url: https://creativecommons.org/licenses/by-sa/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/10559879@N00/2480100206
+    modified: none (cropped to fit at display time)
+    status: ok
+
+  - file: salad-bowl.jpg
+    figure: fig-structures-2
+    position: right
+    title: "Mixed Bean, Beetroot, and Roasted Potato Salad"
+    author: avlxyz
+    license: CC BY-SA 2.0
+    license_url: https://creativecommons.org/licenses/by-sa/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/10559879@N00/2695730538
+    modified: none (cropped to fit at display time)
+    status: ok
+
 # Vetted alternatives, not currently in the document.
 candidates:
   - file: candidates/steak-gradient-tenderloin.jpg
@@ -286,3 +347,22 @@ candidates:
     license: CC BY 2.0
     url: https://www.flickr.com/photos/30738849@N00/229939909
     notes: Whole raw fillet going into a steaming pan; no crust yet.
+  - file: plate-steak.jpg
+    title: "Mmm... Grilled steak for the win"
+    author: jeffreyw
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/7927684@N03/7054702687
+    modified: none (cropped to fit at display time)
+    status: ok
+
+  - file: plate-lamb.jpg
+    title: "Lamb popsicles with roast potatoes and green beans"
+    author: Ruth and Dave
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/95142644@N00/9905615124
+    modified: none (cropped to fit at display time)
+    status: ok
