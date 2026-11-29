@@ -208,12 +208,13 @@
 }
 
 // A row of photos, each cropped to the same height, with optional labels.
+// By default they share the full width; pass `width` to fix each photo's width.
 //   photo-row(("a.jpg", [A]), ("b.jpg", [B]), ("c.jpg", [C]))
-#let photo-row(height: 1.4in, ..items) = {
+#let photo-row(height: 1.4in, width: auto, ..items) = {
   let items = items.pos()
   let n = items.len()
   grid(
-    columns: (1fr,) * n,
+    columns: (if width == auto { 1fr } else { width },) * n,
     column-gutter: 0.12in,
     row-gutter: 5pt,
     ..items.map(((path, _)) => image(path, width: 100%, height: height, fit: "cover")),

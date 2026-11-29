@@ -1,7 +1,7 @@
 #import "../style.typ": *
 #import "../figures/diagrams.typ": *
 
-= Techniques
+= Heating Techniques
 
 Now that you understand the basics, it's time to cover all the ways we can actually apply heat to food.
 
@@ -86,7 +86,3 @@ I generally advise against deep frying at home for convenience reasons. Adam Rag
   image("../images/chicken-shallow-fry.jpg", width: 40%),
   caption: [TODO caption.],
 ) <fig-shallow-fry>
-
-== Pan Sauces and Emulsions
-
-TODO
