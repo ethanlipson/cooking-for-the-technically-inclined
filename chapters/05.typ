@@ -66,11 +66,28 @@ Thinking about balance and contrast might sound like an artisinal culinary schoo
 A _pan sauce_ is one that comes together quickly while your seared meat is resting after removal from the pan. They almost always follow this procedure:
 - Remove meat and drain off some fat if there's a lot
 - Sauté brunoised shallots, along with any other flavorings like capers or anchovies
-- Deglaze the meat fond with white wine, then reduce to _au sec_ (a glaze)
+- Deglaze the meat fond with wine or some other alcohol, then reduce to _au sec_ (a glaze)
 - Add broth or some other flavorful liquid, and reduce
 - Finish with butter, fresh herbs, and acidity. The butter should be stirred in off the heat so it doesn't split
 
-Some pan sauce recipes are included in @app-pan-sauces.
+#figure(
+  table(
+    columns: 5,
+    align: left,
+    stroke: none,
+    inset: (x: 6pt, y: 4pt),
+    table.hline(),
+    table.header([*Sauce*], [*Aromatic*], [*Deglaze*], [*Liquid*], [*Finish*]),
+    table.hline(stroke: 0.5pt),
+    [White wine and herb], [Shallot], [White wine], [Chicken stock], [Butter, parsley or tarragon, lemon],
+    [Red wine], [Shallot], [Red wine], [Beef stock], [Butter, thyme],
+    [Mustard cream], [Shallot], [White wine], [Cream], [Dijon mustard, chives],
+    [Lemon caper], [Garlic], [White wine], [Chicken stock], [Butter, capers, lemon, parsley],
+    [Peppercorn], [Shallot], [Brandy], [Beef stock, cream], [Cracked black pepper, butter],
+    table.hline(),
+  ),
+  caption: [Pan sauce variations.],
+)
 
 === Thickening <sec-thickening>
 
