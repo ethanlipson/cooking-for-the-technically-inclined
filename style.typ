@@ -108,3 +108,14 @@
   inset: (x: 6pt, top: 0pt, bottom: 5pt),
   text(size: 8.5pt, style: "italic", fill: luma(90), body),
 )
+
+// Notes under a table, keyed by superscript letters in the cells.
+//   [Tenderloin#super[a]], ...  then after the table:  #table-notes[Pan roast it.][Second note.]
+#let table-notes(..notes) = block(above: 4pt, width: 100%, {
+  set align(left)
+  set text(size: 8pt, style: "italic", fill: luma(90))
+  set par(justify: false, leading: 0.45em)
+  for (i, n) in notes.pos().enumerate() {
+    block(above: 3pt, below: 0pt)[#super(numbering("a", i + 1)) #n]
+  }
+})
