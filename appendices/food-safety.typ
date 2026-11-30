@@ -1,3 +1,3 @@
 #import "../style.typ": *
 
-= Food Safety <app-food-safety>
+= Food Safety and Preservation <app-food-safety>
