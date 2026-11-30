@@ -30,4 +30,3 @@
 #include "appendices/food-safety.typ"
 #include "appendices/flavorings.typ"
 #include "appendices/cuts.typ"
-#include "appendices/pan-sauces.typ"
