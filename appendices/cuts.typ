@@ -2,7 +2,7 @@
 
 = Cuts of Meat <app-cuts>
 
-== How Cuts Map Across Animals
+In addition to understanding the cuts of meat on each animal, it's helpful to know the mapping between the red meat cuts, since they cook similarly.
 
 #figure(
   table(
@@ -28,88 +28,123 @@
   caption: [Cut regions across animals.],
 ) <tbl-cut-map>
 
-== Beef
-
 #figure(
-  block(width: 4.6in, {
+  block(width: 4.35in, {
     table(
-      columns: (1.25in, 0.6in, 2.75in),
-      align: left,
+      columns: (1.3in, 0.6in, 0.65in, 0.65in, 1.15in),
+      align: (left, left, center, center, center),
       stroke: none,
       inset: (x: 6pt, y: 4pt),
       table.hline(),
-      table.header([*Cut*], [*Fatty*], [*Best methods*]),
+      table.header([*Cut*], [*Fatty*], [*Sear*], [*Roast*], [*Low and slow*]),
       table.hline(stroke: 0.5pt),
-      [Ribeye], [Yes], [Sear, reverse sear],
-      [Strip], [No], [Sear, reverse sear],
-      [Tenderloin#super[a]], [No], [Pan roast, reverse sear],
-      [Flat iron], [Yes], [Sear, stir-fry],
-      [Top sirloin], [No], [Sear, stir-fry],
-      [Flank], [No], [Sear, stir-fry],
-      [Skirt], [Yes], [Sear, stir-fry],
-      [Round#super[b]], [No], [Roast, braise],
-      [Chuck], [Yes], [Braise, smoke],
-      [Short ribs], [Yes], [Braise, smoke],
-      [Brisket], [Yes], [Braise, smoke],
-      [Shank#super[c]], [No], [Braise, smoke, soup],
+      [Ribeye], [Yes], [#sym.checkmark], [#sym.checkmark], [],
+      [Strip], [No], [#sym.checkmark], [#sym.checkmark], [],
+      [Tenderloin#super[a]], [No], [#sym.checkmark], [#sym.checkmark], [],
+      [Flat iron], [Yes], [#sym.checkmark], [], [],
+      [Top sirloin], [No], [#sym.checkmark], [#sym.checkmark], [],
+      [Flank], [No], [#sym.checkmark], [], [#sym.checkmark],
+      [Skirt], [Yes], [#sym.checkmark], [], [],
+      [Round#super[b]], [No], [], [#sym.checkmark], [#sym.checkmark],
+      [Chuck], [Yes], [], [], [#sym.checkmark],
+      [Short ribs], [Yes], [], [], [#sym.checkmark],
+      [Brisket], [Yes], [], [], [#sym.checkmark],
+      [Shank], [No], [], [], [#sym.checkmark],
       table.hline(),
     )
-    table-notes[Pan roasting is recommended since a whole tenderloin is huge.][Very lean; slice thin against the grain.][Smoking only works with a whole bone-in shank; braise or simmer cross-cut slices.]
+    table-notes[Pan roasting is recommended since a whole tenderloin is huge.][Very lean; slice thin against the grain.]
   }),
   kind: table,
   caption: [Beef cuts.],
 ) <tbl-beef-cuts>
 
-== Pork
-
 #figure(
-  block(width: 4.6in, {
+  block(width: 4.35in, {
     table(
-      columns: (1.25in, 0.6in, 2.75in),
-      align: left,
+      columns: (1.3in, 0.6in, 0.65in, 0.65in, 1.15in),
+      align: (left, left, center, center, center),
       stroke: none,
       inset: (x: 6pt, y: 4pt),
       table.hline(),
-      table.header([*Cut*], [*Fatty*], [*Best methods*]),
+      table.header([*Cut*], [*Fatty*], [*Sear*], [*Roast*], [*Low and slow*]),
       table.hline(stroke: 0.5pt),
-      [Tenderloin], [No], [Sear, pan roast, stir-fry],
-      [Loin chops#super[a]], [No], [Sear, reverse sear],
-      [Loin roast#super[a]], [No], [Roast, reverse sear],
-      [Shoulder#super[b]], [Yes], [Braise, smoke, slow roast, stir-fry],
-      [Belly], [Yes], [Slow roast, braise, smoke],
-      [Ribs], [Yes], [Smoke, slow roast, braise],
-      [Hock], [No], [Braise, soup],
+      [Tenderloin], [No], [#sym.checkmark], [#sym.checkmark], [],
+      [Loin chops], [No], [#sym.checkmark], [#sym.checkmark], [],
+      [Loin roast], [No], [], [#sym.checkmark], [#sym.checkmark],
+      [Shoulder], [Yes], [], [], [#sym.checkmark],
+      [Belly], [Yes], [], [], [#sym.checkmark],
+      [Ribs], [Yes], [], [], [#sym.checkmark],
+      [Hock], [No], [], [], [#sym.checkmark],
       table.hline(),
     )
-    table-notes[Very lean, so it dries out quickly; brining helps.][Stir-fry only when sliced thin.]
   }),
   kind: table,
   caption: [Pork cuts.],
 ) <tbl-pork-cuts>
 
-== Lamb
-
 #figure(
-  table(
-    columns: (1.25in, 0.6in, 2.75in),
-    align: left,
-    stroke: none,
-    inset: (x: 6pt, y: 4pt),
-    table.hline(),
-    table.header([*Cut*], [*Fatty*], [*Best methods*]),
-    table.hline(stroke: 0.5pt),
-    [Rack], [Yes], [Roast, reverse sear, sear],
-    [Loin chops], [Yes], [Sear],
-    [Leg], [No], [Roast, sear],
-    [Shoulder], [Yes], [Braise, slow roast, smoke],
-    [Breast, riblets], [Yes], [Slow roast, braise, smoke],
-    [Shank], [No], [Braise],
-    table.hline(),
-  ),
+  block(width: 4.35in, {
+    table(
+      columns: (1.3in, 0.6in, 0.65in, 0.65in, 1.15in),
+      align: (left, left, center, center, center),
+      stroke: none,
+      inset: (x: 6pt, y: 4pt),
+      table.hline(),
+      table.header([*Cut*], [*Fatty*], [*Sear*], [*Roast*], [*Low and slow*]),
+      table.hline(stroke: 0.5pt),
+      [Rack], [Yes], [#sym.checkmark], [#sym.checkmark], [],
+      [Loin chops], [Yes], [#sym.checkmark], [], [],
+      [Leg], [No], [#sym.checkmark], [#sym.checkmark], [#sym.checkmark],
+      [Shoulder], [Yes], [], [], [#sym.checkmark],
+      [Breast, riblets], [Yes], [], [], [#sym.checkmark],
+      [Shank], [No], [], [], [#sym.checkmark],
+      table.hline(),
+    )
+  }),
   kind: table,
   caption: [Lamb cuts.],
 ) <tbl-lamb-cuts>
 
-== Landed white meat (chicken, turkey, etc.)
+#figure(
+  block(width: 4.35in, {
+    table(
+      columns: (1.3in, 0.6in, 0.65in, 0.65in, 1.15in),
+      align: (left, left, center, center, center),
+      stroke: none,
+      inset: (x: 6pt, y: 4pt),
+      table.hline(),
+      table.header([*Cut*], [*Fatty*], [*Sear*], [*Roast*], [*Low and slow*]),
+      table.hline(stroke: 0.5pt),
+      [Breast], [No], [#sym.checkmark], [#sym.checkmark], [],
+      [Thigh], [Yes], [#sym.checkmark], [#sym.checkmark], [#sym.checkmark],
+      [Drumstick], [Yes], [], [#sym.checkmark], [#sym.checkmark],
+      [Wing], [Yes], [], [#sym.checkmark], [],
+      [Whole bird#super[ab]], [Mixed], [], [#sym.checkmark], [],
+      table.hline(),
+    )
+    table-notes[For chicken: either spatchcock or sear thigh-side down on medium for 10-15 minutes before roasting.][For turkey: I recommend deboning the turkey and cooking the pieces separately. You can ask your butcher to do it for you.]
+  }),
+  kind: table,
+  caption: [Chicken and turkey cuts.],
+) <tbl-chicken-cuts>
 
-== Water fowl (duck, goose, etc.)
+#figure(
+  block(width: 4.35in, {
+    table(
+      columns: (1.3in, 0.6in, 0.65in, 0.65in, 1.15in),
+      align: (left, left, center, center, center),
+      stroke: none,
+      inset: (x: 6pt, y: 4pt),
+      table.hline(),
+      table.header([*Cut*], [*Fatty*], [*Sear*], [*Roast*], [*Low and slow*]),
+      table.hline(stroke: 0.5pt),
+      [Breast#super[a]], [Yes], [#sym.checkmark], [], [],
+      [Legs], [Yes], [], [], [#sym.checkmark],
+      [Whole bird], [Yes], [], [#sym.checkmark], [#sym.checkmark],
+      table.hline(),
+    )
+    table-notes[Score the skin and start skin-side down in a cold pan to render the fat. Cook it like steak, to medium rare.]
+  }),
+  kind: table,
+  caption: [Duck and goose cuts.],
+) <tbl-duck-cuts>
