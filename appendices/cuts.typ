@@ -18,7 +18,7 @@ In addition to understanding the cuts of meat on each animal, it's helpful to kn
     [Tenderloin], [Tenderloin], [Tenderloin], [Tender],
     [Top sirloin], [Sirloin roast], [Sirloin chops], [Moderately tender],
     [Round], [Fresh ham], [Leg], [Moderately tender],
-    [Flank, skirt], [—], [—], [Moderately tender],
+    [Flank, skirt], [---], [---], [Moderately tender],
     [Chuck, flat iron], [Shoulder], [Shoulder], [Tough],
     row-note(4)[Exception: beef flat iron comes from the shoulder but is tender.],
     [Brisket, short ribs], [Belly, spare ribs], [Breast, riblets], [Tough],
@@ -122,7 +122,7 @@ In addition to understanding the cuts of meat on each animal, it's helpful to kn
       [Whole bird#super[ab]], [Mixed], [], [#sym.checkmark], [],
       table.hline(),
     )
-    table-notes[For chicken: either spatchcock or sear thigh-side down on medium for 10-15 minutes before roasting.][For turkey: I recommend deboning the turkey and cooking the pieces separately. You can ask your butcher to do it for you.]
+    table-notes[Chicken: either spatchcock or sear thigh-side down on medium for 10-15 minutes before roasting.][Turkey: I recommend deboning the turkey and cooking the pieces separately. You can ask your butcher to do it for you.]
   }),
   kind: table,
   caption: [Chicken and turkey cuts.],

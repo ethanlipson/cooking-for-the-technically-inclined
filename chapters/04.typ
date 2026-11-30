@@ -45,7 +45,7 @@ These are the "low and slow" techniques used to soften tough cuts of meat as dis
   caption: [TODO caption.],
 ) <fig-stew>
 
-=== Pressure Cooking
+=== Pressure Cooking <sec-pressure-cooking>
 
 The idea with pressure cooking is that by sealing in steam from boiling water, we can increase the pressure and thus temperature by Gay-Lussac's law. Reaction rate increases with temperature via the Arrhenius equation, so even a modest increase in temperature can really speed up braising. For instance, a 15 psi pressure cooker can speed up braising, stock making, or bean cooking by 4x!
 

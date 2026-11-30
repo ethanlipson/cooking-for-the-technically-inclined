@@ -41,3 +41,4 @@ There are dozens more, but as you cook dishes and identify friction points, get 
 - Parchment paper sheets, so you don't need to clean your cutting board after handling meat or chopping vegetables
 - Capped squeeze bottles for storing sauces
 - Disposable nitrile gloves
+- Magnetic timer for fridge
