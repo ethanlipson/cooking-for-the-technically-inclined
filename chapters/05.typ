@@ -70,7 +70,7 @@ A _pan sauce_ is one that comes together quickly while your seared meat is resti
 - Add broth or some other flavorful liquid, and reduce
 - Finish with butter, fresh herbs, and acidity. The butter should be stirred in off the heat so it doesn't split
 
-Some pan sauce recipes are included in Appendix TODO.
+Some pan sauce recipes are included in @app-pan-sauces.
 
 === Thickening <sec-thickening>
 
