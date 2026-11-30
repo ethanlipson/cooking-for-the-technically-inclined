@@ -56,6 +56,7 @@
   // Figures: numbered by chapter (Figure 2.1), small captions.
   set figure(numbering: chapter-numbering)
   show figure.caption: set text(size: 9.5pt)
+  show figure.where(kind: table): set figure.caption(position: top)
   show table: set par(justify: false)
   show table: set text(hyphenate: false)
   show figure.where(kind: image): set block(above: 1.4em, below: 1.4em)
