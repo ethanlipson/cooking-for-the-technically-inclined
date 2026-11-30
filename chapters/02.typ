@@ -41,7 +41,7 @@ Internal temperature follows an S-curve with a steep gradient around the usual t
   caption: [Center temperature of a steak over time. The slow initial rise followed by a sharp climb may catch the chef of a would-be medium rare steak off guard.],
 ) <fig-s-curve>
 
-Target temperature tables for typical meats can be found in @app-food-safety. Food safety guidance around temperature can be found in @app-food-safety.
+Food safety guidance around temperature can be found in @app-food-safety.
 
 == Proteins and Toughness
 

@@ -8,11 +8,39 @@ The main risk factor for food spoilage is bacterial growth. They multiply expone
 
 / Acidity: Under pH 4.2, most bacteria can't reproduce. This is why pickled foods can last longer in the fridge, like pink pickled onions.
 
-/ Temperature: Bacteria grow fastest in the $40-150 degree$F range. Cooling down a large body of water can take hours since water has a high specific heat, so if you need to be particularly cautious about food safety, you should split it into multiple smaller vessels to increase the surface area available for cooling.
+/ Temperature: Bacteria grow fastest in the $40-140 degree$F range. Cooling down a large body of water can take hours since water has a high specific heat, so if you need to be particularly cautious about food safety, you should split it into multiple smaller vessels to increase the surface area available for cooling.
 
 / Salt or sugar: High concentrations of either cause water to osmote across bacteria's membranes, killing them. This is why cured meat and jams are shelf-stable.
 
-/ Pressure canning: After sealing, canning plants boil the contents for long enough to guarantee a $10^(-14)$ reduction in botulism spores. This process is accelerated by the high pressure environment in the sealed container, just like a home pressure cooker (@sec-pressure-cooking). All canned food has been cooked and can safely be eaten from the can. Some danger signs of spoiled canned food include, but are not limited to:
+/ Pressure canning: After sealing, canning plants boil the contents for long enough to guarantee a $10^(-12)$ reduction in botulism spores. This process is accelerated by the high pressure environment in the sealed container, just like a home pressure cooker (@sec-pressure-cooking). All canned food has been cooked and can safely be eaten from the can. Some danger signs of spoiled canned food include, but are not limited to:
   - Dents around the seam
   - Bulging due to gas buildup from bacteria
   - Holes in the can
+
+== Safe Temperatures
+
+Killing bacteria with heat isn't just about temperature, it's about temperature integrated over time. In particular, to achieve a 7-log reduction (the USDA standard), we need
+
+$ integral_(t_0)^(t_1) log_10(r(T(t))) dif t <= -7 $
+
+at each point where bacteria may be present, where $T(t)$ is the temperature at time $t$ and $r(T)$ is the bacterial death rate per unit time. $165 degree$F achieves this reduction instantly, while $160 degree$F achieves it in a few seconds. When accounting for carryover cooking, we can usually pull at $155 degree$F or even $150 degree$F for larger cuts.
+
+Bacteria are typically only present on the surface of red meat, so it's ok to cook steaks to medium rare. Since ground meat has the outside now on the inside, it should be thoroughly cooked. Poultry also can have bacteria inside, so it should be fully cooked too.
+
+#figure(
+  table(
+    columns: 3,
+    align: left,
+    stroke: none,
+    inset: (x: 6pt, y: 4pt),
+    table.hline(),
+    table.header([*Food*], [*Bacteria location*], [*Safe when*]),
+    table.hline(stroke: 0.5pt),
+    [Whole cuts of beef, lamb], [Surface only], [Surface is seared; any doneness inside],
+    [Pork], [Mostly surface], [$140 degree$F--$145 degree$F],
+    [Ground meat], [Throughout], [$160 degree$F, or medium rare if freshly ground at home and cooked right away],
+    [Poultry], [Throughout], [$165 degree$F, or about $150 degree$F held for a few minutes],
+    table.hline(),
+  ),
+  caption: [When meat is safe to eat.],
+) <tbl-safe-temps>
