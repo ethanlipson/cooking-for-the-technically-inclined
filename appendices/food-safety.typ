@@ -10,6 +10,8 @@ The main risk factor for food spoilage is bacterial growth. They multiply expone
 
 / Temperature: Bacteria grow fastest in the $40-150 degree$F range. Cooling down a large body of water can take hours since water has a high specific heat, so if you need to be particularly cautious about food safety, you should split it into multiple smaller vessels to increase the surface area available for cooling.
 
+/ Salt or sugar: High concentrations of either cause water to osmote across bacteria's membranes, killing them. This is why cured meat and jams are shelf-stable.
+
 / Pressure canning: After sealing, canning plants boil the contents for long enough to guarantee a $10^(-14)$ reduction in botulism spores. This process is accelerated by the high pressure environment in the sealed container, just like a home pressure cooker (@sec-pressure-cooking). All canned food has been cooked and can safely be eaten from the can. Some danger signs of spoiled canned food include, but are not limited to:
   - Dents around the seam
   - Bulging due to gas buildup from bacteria
