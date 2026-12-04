@@ -1,6 +1,6 @@
 #import "../style.typ": *
 
-= Equipment <app-equipment>
+= Equipment and Ingredients <app-equipment>
 
 == Which Pots and Pans to Buy?
 
@@ -42,3 +42,22 @@ There are dozens more, but as you cook dishes and identify friction points, get 
 - Capped squeeze bottles for storing sauces
 - Disposable nitrile gloves
 - Magnetic timer for fridge
+
+== Which Ingredients to Stock?
+
+I use all of these regularly, with a period of at most 15 meals. They're ordered roughly by how often they're needed; I disproportionately cook French-adjacent, but that's most of American cuisine. Almost all of these will last for months to years, and collectively they let you cook dinner without having to plan out the week's menu before your shopping trip.
+
+#bullet-group([Salt])[Kosher salt][Flaky salt]
+#bullet-group([Acids])[Rice vinegar][Lemons][Balsamic vinegar][Red wine vinegar][Pickled onions]
+#bullet-group([Umami])[Tomato paste][Soy sauce][Parmesan][Dried mushrooms][Oyster sauce][Anchovies][MSG]
+#bullet-group([Fats])[Extra-virgin olive oil][Butter][Neutral oil][Toasted sesame oil]
+#bullet-group([Aromatics])[Onions][Garlic][Carrots][Shallots][Ginger][Scallions]
+#bullet-group(
+  [Spices],
+)[Black pepper][Garlic powder][Onion powder][Cumin][Oregano][Smoked paprika][Italian seasoning][Herbes de Provence][Chili flakes]
+#bullet-group([Liquids])[Chicken/vegetable stock or bouillon][White wine][Shaoxing wine]
+#bullet-group([Thickeners])[Flour][Cornstarch][Sodium citrate]
+#bullet-group(
+  [Foods],
+)[Dried pasta][Rice][Canned beans][Eggs][Frozen vegetables, incl. peas and pearl onions][Canned whole tomatoes#footnote[Buy Bianco DiNapoli; avoid Cento.]]
+#bullet-group([Other])[Sugar][Dijon mustard][Panko]

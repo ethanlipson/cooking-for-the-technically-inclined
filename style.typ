@@ -120,3 +120,38 @@
     block(above: 3pt, below: 0pt)[#super(numbering("a", i + 1)) #n]
   }
 })
+
+// A labeled group of short items laid out as bullets in columns.
+// An item too long for one column spans as many columns as it needs.
+//   #bullet-group([Acids], cols: 4)[Lemons][Limes][Red wine vinegar]
+#let bullet-group(label, cols: 4, ..items) = block(above: 0.9em, below: 0.6em, breakable: false, {
+  set par(justify: false)
+  block(below: 0.4em)[*#label*]
+  layout(size => {
+    let gutter = 1em.to-absolute()
+    let mark-gap = 0.35em.to-absolute()
+    let col-w = (size.width - gutter * (cols - 1)) / cols
+    let entry(it) = grid(columns: (auto, 1fr), column-gutter: mark-gap, [#sym.bullet], it)
+    // Pack items into rows ourselves, so a wide item starts a new row instead of overflowing.
+    let cells = ()
+    let pos = 0
+    for it in items.pos() {
+      let w = measure(box[#sym.bullet#h(mark-gap)#it]).width
+      let span = if size.width == float.inf * 1pt { 1 } else {
+        calc.max(1, calc.min(cols, int(calc.ceil((w + gutter) / (col-w + gutter)))))
+      }
+      if pos + span > cols {
+        cells += (grid.cell(colspan: cols - pos)[],)
+        pos = 0
+      }
+      cells += (grid.cell(colspan: span, entry(it)),)
+      pos = calc.rem(pos + span, cols)
+    }
+    grid(
+      columns: (1fr,) * cols,
+      row-gutter: 0.55em,
+      column-gutter: gutter,
+      ..cells,
+    )
+  })
+})
