@@ -14,7 +14,7 @@ This is not even close to comprehensive. It just happens to be what I've watched
 
 / #link("https://www.youtube.com/@JKenjiLopezAlt")[J. Kenji López-Alt]:
 
-/ #link("https://www.americastestkitchen.com")[America's Test Kitchen]:
+/ #link("https://www.americastestkitchen.com")[America's Test Kitchen]: Their #link("https://www.youtube.com/@americastestkitchen")[YouTube channel] is also great.
 
 / _Salt, Fat, Acid, Heat_, Samin Nosrat:
 
