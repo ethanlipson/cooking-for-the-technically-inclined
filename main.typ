@@ -29,3 +29,4 @@
 #include "appendices/equipment.typ"
 #include "appendices/food-safety.typ"
 #include "appendices/cuts.typ"
+#include "appendices/further-reading.typ"
