@@ -13,7 +13,7 @@ _The pasta sheds starch which emulsifies the oil and water to form a creamy sauc
 
 Soak 60g bread crumbs in as much milk as they will absorb after 5 minutes, about 150ml. Combine with half a pound each of beef and pork mince, half a tsp each of salt, nutmeg, allspice, white pepper, and ground caraway, and optionally some sautéed onion.
 
-_I recommend panko bread crumbs for basically everything. They're more absorbant so you need less_.
+_I recommend panko bread crumbs for basically everything. They're more absorbent so you need less_.
 
 _You can test the meatball mix for seasoning by microwaving a small piece._
 

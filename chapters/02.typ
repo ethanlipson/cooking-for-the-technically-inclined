@@ -31,7 +31,7 @@ The upshot is that if you're aiming for a given target temperature, you'll need 
 
 For cooks of all levels, I strongly recommend getting an instant read thermometer. The offerings from Thermoworks can't be beat, and their support is excellent. If a food thermometer is unavailable, a few manual techniques can work:
 
-- Poke the meat before any cooking to get a baseline feel for squishiness. Rare feels mostly similar and medium rare is still squishy but bounces back, with firmess increases with doneness.
+- Poke the meat before any cooking to get a baseline feel for squishiness. Rare feels mostly similar and medium rare is still squishy but bounces back, with firmness increasing with doneness.
 - Steak will begin pushing out juices as it approaches medium rare. See the guidance on medium rare burgers in @app-food-safety.
 
 Internal temperature follows an S-curve with a steep gradient around the usual targets, so watch closely as you approach.
@@ -57,7 +57,7 @@ Collagen takes hours to turn into gelatin, so steak cuts are chosen to have rela
 
 Tenderness is almost always desirable in proteins. For collagen-rich stewing cuts, this just comes from braising. For tough cuts which won't be braised, we have other ways to ensure tenderness.
 
-/ Slicing against the grain: Meat is muscle, amd muscle is composed of long fibers. The lateral connections between those fibers aren't that tough, but the fibers themselves are, which makes them hard to chew. If you slice your meat against its grain, you shorten the muscle fibers and make for easy chewing.
+/ Slicing against the grain: Meat is muscle, and muscle is composed of long fibers. The lateral connections between those fibers aren't that tough, but the fibers themselves are, which makes them hard to chew. If you slice your meat against its grain, you shorten the muscle fibers and make for easy chewing.
 
 / Velveting: Marinate sliced or ground beef with 1/4 tsp of baking soda per pound of ground beef. This will keep the beef tender and juicy even when cooked, and also speeds up browning. This technique is commonly used in Chinese cooking.
 
