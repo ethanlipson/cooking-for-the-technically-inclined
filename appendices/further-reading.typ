@@ -2,7 +2,7 @@
 
 = Further Reading <app-further-reading>
 
-This is not even close to comprehensive. It just happens to be what I've watched and read. Note that everyone under @sec-theory also publishes good technique, but not necessarily vice versa.
+This is not even close to comprehensive. It just happens to be what I've watched and read. Note that everyone under @sec-theory also publishes great recipes, but not necessarily vice versa.
 
 == Theory and Technique <sec-theory>
 
@@ -14,7 +14,9 @@ This is not even close to comprehensive. It just happens to be what I've watched
 
 / #link("https://www.youtube.com/@JKenjiLopezAlt")[J. Kenji López-Alt]:
 
-/ #link("https://www.americastestkitchen.com")[America's Test Kitchen]: Their #link("https://www.youtube.com/@americastestkitchen")[YouTube channel] is also great.
+/ #link(
+    "https://www.americastestkitchen.com",
+  )[America's Test Kitchen]: Their #link("https://www.youtube.com/@americastestkitchen")[YouTube channel] is also great.
 
 / _Salt, Fat, Acid, Heat_, Samin Nosrat:
 

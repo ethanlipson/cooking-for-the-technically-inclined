@@ -60,4 +60,4 @@ I use all of these regularly, with a period of at most 15 meals. They're ordered
 #bullet-group(
   [Foods],
 )[Dried pasta][Rice][Canned beans][Eggs][Frozen vegetables, incl. peas and pearl onions][Canned whole tomatoes#footnote[Buy Bianco DiNapoli; avoid Cento.]]
-#bullet-group([Other])[Sugar][Dijon mustard][Panko]
+#bullet-group([Miscellaneous Flavor/Texture])[Sugar][Dijon mustard][Panko]
