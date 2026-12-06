@@ -2,6 +2,10 @@
 
 = Further Reading <app-further-reading>
 
+// Entries are short, so pack them tighter than the default term-list spacing.
+#show terms: set block(spacing: 0.75em)
+#set terms(spacing: 0.75em)
+
 This is not even close to comprehensive. It just happens to be what I've watched and read. Note that everyone under @sec-theory also publishes great recipes, but not necessarily vice versa.
 
 == Theory and Technique <sec-theory>

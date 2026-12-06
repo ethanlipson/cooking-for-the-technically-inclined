@@ -45,7 +45,6 @@ Dropped under this rule: a pan sauces appendix (replaced by the variations table
 
 - Chapter 7 intro: say these aren't literal recipes, just inspiration.
 - C.1 map: the caption doesn't say each row is the same part of the animal; the flat iron note says "shoulder" while the table says "chuck". Maybe a lead-in sentence.
-- Further Reading: Chris Young, Kenji, *Salt, Fat, Acid, Heat*, and Lagerstrom have no description yet.
 - Captions written as placeholders (by Claude) for nine figures; reword as you like.
 - Steamer basket link is an Amazon search; swap in a specific product if you have one.
 - Possible cross-references from the recipe notes to the sections they draw on (e.g. `@sec-tenderness-and-grain`, `@sec-thickening`).
