@@ -21,13 +21,13 @@ I recommend buying cooking vessels in the following order. In particular, I try 
 The following are essential and universally helpful. I've ordered them roughly by how often I use them:
 
 - 8-inch chef's knife
-- Wooden spoon(s)
 - End-grain wood cutting board
+- Wooden spoon(s)
 - Fish spatula (useful for much more than just fish)
 - Stackable stainless steel prep bowls
 - Stainless steel sheet pan
-- Microplane grater
 - Quart ziploc freezer bags
+- Microplane grater
 - Food thermometer
 - Fine-mesh strainer
 - Ladle
@@ -39,9 +39,9 @@ The following are essential and universally helpful. I've ordered them roughly b
 There are dozens more, but as you cook dishes and identify friction points, get the tools you need. There are also some convenience purchases which you might not consider unless told:
 
 - Parchment paper sheets, so you don't need to clean your cutting board after handling meat or chopping vegetables
-- Capped squeeze bottles for storing sauces
 - Disposable nitrile gloves
 - Magnetic timer for fridge
+- Tweezer tongs
 
 == Which Ingredients to Stock?
 
