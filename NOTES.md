@@ -39,7 +39,6 @@ Dropped under this rule: a pan sauces appendix (replaced by the variations table
 - D.1 map: the caption doesn't say each row is the same part of the animal; the flat iron note says "shoulder" while the table says "chuck". Maybe a lead-in sentence.
 - Captions: 12 figures still say "TODO caption."
 - Missing links: Adam Ragusea deep-frying video, steamer basket (ch. 5); pan-sauce "see TODO" in Common Structures and the glaze defatting footnote (ch. 6).
-- Typos: "amd" (ch. 3), "voltatile" (ch. 4), "achievde", "coooler" (ch. 5), "liek", "moecule", "incporate" (ch. 6).
 - Velveting amount: ch. 3 says 1/4 tsp per lb, the beef and broccoli recipe uses 1/2 tsp per lb.
 - Math ranges like `$40-150 degree$F` render the dash as a minus sign; use `$40$--$150 degree$F`.
 - Possible cross-references from the recipe notes to the sections they draw on (e.g. `@sec-tenderness-and-grain`, `@sec-thickening`).

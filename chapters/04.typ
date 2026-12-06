@@ -11,7 +11,7 @@ Both of these use medium to high heat with the goal of developing browned flavor
 
 #figure(
   image("../images/chicken-thighs-pan.jpg", width: 40%),
-  caption: [Crispy-skin chicken thigh achievde by searing one side.],
+  caption: [Crispy-skin chicken thigh achieved by searing one side.],
 ) <fig-chicken-thighs>
 
 == Roasting
@@ -62,7 +62,7 @@ Boiling is really the classic cooking method, but it doesn't get the respect it 
 
 === Boiling vs. Simmering
 
-You need to take your heat down to simmer water, but this doesn't mean it's much coooler. Simmering water is usually around $200-205 degree$F, whereas boiling water is at $212 degree$F. The extra power goes towards converting water into steam, which doesn't affect your cooking at all; in fact, it can hurt it if you don't want to lose water over a several-hours cook, which is why long-cooked stews advise simmering over boiling.
+You need to take your heat down to simmer water, but this doesn't mean it's much cooler. Simmering water is usually around $200-205 degree$F, whereas boiling water is at $212 degree$F. The extra power goes towards converting water into steam, which doesn't affect your cooking at all; in fact, it can hurt it if you don't want to lose water over a several-hours cook, which is why long-cooked stews advise simmering over boiling.
 
 Pasta boxes instruct you to boil rather than simmer since the introduction of the pasta cools the water somewhat, and you want to get back up to temperature quickly.
 

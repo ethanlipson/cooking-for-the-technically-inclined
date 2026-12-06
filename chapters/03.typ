@@ -42,7 +42,7 @@ For vegetables, even a little salt will draw out moisture and make them go limp,
 
 / Acid: Acid is criminally underutilized by home cooks. Dishes that taste flat often just need a hit of acid. The best options depend on cuisine, but the most commonly used options are vinegars and citrus. I emphasize that your goal isn't necessarily to add acid until the food literally tastes sour; just add it a few drops at a time until the food feels more "alive".
 
-  Some acidic solutions come with voltatile aromas that you may need to cook off for a minute, like balsamic vinegar.
+  Some acidic solutions come with volatile aromas that you may need to cook off for a minute, like balsamic vinegar.
 
 / Fat: Fat is responsible for making dishes feel more rich and hearty. Many fats carry flavors of their own, but they can also serve as a vehicle for fat-soluble flavors. Blooming spices and herbs in oil for just a minute or two can impart their flavor into the oil, and sometimes release flavors that would otherwise be imperceptible.
 

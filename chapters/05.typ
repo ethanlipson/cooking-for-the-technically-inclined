@@ -14,7 +14,7 @@ Here, I present the most typical dish structures. You should understand each com
 / Protein, Vegetable, and Starch: This one is by far the most common. It's what allows recipe substacks to churn out articles twice a week. It consists of
   - Some piece(s) of meat or fish, almost always seared, possibly pan roasted
   - Vegetables, usually either roasted, steamed, or sautéed
-  - Starch, liek rice, potatoes, or pasta
+  - Starch, like rice, potatoes, or pasta
 
   Sometimes one of the last two bullets is omitted, and I recommend doing so at home if you're pressed for time or cognitive bandwidth. You might also pair with a pan sauce (see TODO).
 
@@ -47,7 +47,7 @@ Here, I present the most typical dish structures. You should understand each com
 
 == Balance and Contrast <sec-balance>
 
-Thinking about balance and contrast might sound like an artisinal culinary school concern, but it's not hard to address and can really make dishes more enjoyable. Restaurant food can be so good largely because the designers of each dish put some thought into this.
+Thinking about balance and contrast might sound like an artisanal culinary school concern, but it's not hard to address and can really make dishes more enjoyable. Restaurant food can be so good largely because the designers of each dish put some thought into this.
 
 / Richness vs. Brightness: This is an easy one. Food that's too heavy (fatty or oily) needs some acidity to cut through the richness. I keep a jar of pink pickled onions, possibly my favorite condiment, for this exact purpose. This can go the other way too: I'll drizzle some olive oil over soups with no richness.
 
@@ -97,7 +97,7 @@ There are a few options for thickening sauces
 
 / Starch: There are two ways to get starch for thickening. First, you can disperse a starch in fluid and then incorporate it into your sauce.
   - A _slurry_ is a starch, typically flour or cornstarch, dispersed in a roughly equal volume of water. Once you crush any clumps in the slurry with your fingers, you can drizzle it into a soup or sauce to thicken. You need to cook for a few minutes afterwards to get rid of the raw starch taste.
-  - A _roux_ is a roughly equal volume of flour and fat mixed together. You need to slowly incporate liquid into it, otherwise the roux will stay clumped. Unlike a slurry, the flour is fried, and that tastes really good :)
+  - A _roux_ is a roughly equal volume of flour and fat mixed together. You need to slowly incorporate liquid into it, otherwise the roux will stay clumped. Unlike a slurry, the flour is fried, and that tastes really good :)
 
   Second, you can cook a starchy food (pasta, beans) and save the water for thickening, which is a common technique in Italian cooking. If you're going to do this, I suggest using as little water as possible so the starch is concentrated. You might even consider repeatedly adding water during the cooking process. Just make sure nothing burns.
 
@@ -107,7 +107,7 @@ There are a few options for thickening sauces
 
 === Emulsions
 
-An _emulsifier_ is a moecule that can hold onto both fat and water, stopping the fat from forming a layer on top. This creates an _emulsion_, a thick sauce which is usually preferable to the split alternative. Some common emulsifiers include
+An _emulsifier_ is a molecule that can hold onto both fat and water, stopping the fat from forming a layer on top. This creates an _emulsion_, a thick sauce which is usually preferable to the split alternative. Some common emulsifiers include
 - Egg yolk
 - Mustard
 - Garlic, weakly
