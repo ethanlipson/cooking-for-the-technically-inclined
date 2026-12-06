@@ -57,7 +57,7 @@ Here, the strategy is to cook hot enough that water can't accumulate and brownin
   photo-pair(
     "../images/beef-spaced.jpg",
     [Spaced: the surface stays dry and browns],
-    "../images/beef-crowded-cftm.png",
+    "../images/beef-crowded.jpg",
     [Crowded: grey meat steaming/boiling in its own juices],
   ),
   caption: [Browning stew meat. Give each piece room, and work in batches if you have to.],

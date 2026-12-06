@@ -1,10 +1,6 @@
 # Image attribution: the single source of truth.
-# Not yet shown in the document. To add a credits page later, append to main.typ:
-#
-#   #heading(numbering: none, outlined: false)[Image credits]
-#   #for e in yaml("images/credits.yaml").used [
-#     - #ref(label(e.figure)), #e.position: "#e.title" by #e.author, #e.license, via #e.source.
-#   ]
+# The Image Credits page at the end of main.typ is generated from `used`; entries with a
+# `url` are listed, the author's own photos are not.
 #
 # Every file in images/ (and images/candidates/) must have an entry here;
 # run scripts/check-credits.sh to verify.
@@ -74,18 +70,18 @@ used:
     modified: none
     status: ok
 
-  - file: beef-crowded-cftm.png
+  - file: beef-crowded.jpg
     figure: fig-crowding
     position: right
-    title: "Video still"
-    author: Cookingforthemissus
-    license: All rights reserved
-    license_url: ""
-    source: YouTube
-    url: ""  # TODO: add the video URL
-    modified: screenshot
-    status: needs-permission
-    notes: Not openly licensed. Ask the channel before publishing; fallback is candidates/beef-crowded-saucyglo.jpg.
+    title: "Browning the beef & lamb for Irish Stew"
+    author: SaucyGlo
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/67238971@N04/6918062099
+    modified: none (resized for layout only)
+    status: ok
+    notes: Replaced an unlicensed video still (Cookingforthemissus); shows crowded meat in pooled liquid.
 
   - file: fond.jpg
     figure: fig-fond
@@ -134,9 +130,9 @@ used:
     license_url: https://creativecommons.org/licenses/by-sa/2.0/
     source: Flickr
     url: https://www.flickr.com/photos/44124390461@N01/4782587131
-    modified: none
+    modified: cropped to 3:2
     status: ok
-    notes: Share-alike, so don't edit the image itself.
+    notes: Share-alike, so the crop is shared under the same license.
 
   - file: chicken-thighs-pan.jpg
     figure: fig-chicken-thighs
@@ -147,7 +143,7 @@ used:
     license_url: https://creativecommons.org/licenses/by/2.0/
     source: Flickr
     url: https://www.flickr.com/photos/89804841@N00/350042799
-    modified: none
+    modified: cropped to 3:2
     status: ok
     notes: Low resolution (800x600).
 
@@ -160,7 +156,7 @@ used:
     license_url: https://creativecommons.org/licenses/by/2.0/
     source: Flickr
     url: https://www.flickr.com/photos/58522581@N07/31731229882
-    modified: none
+    modified: cropped to 3:2
     status: ok
     notes: Reverse seared, per the photographer.
 
@@ -197,9 +193,9 @@ used:
     license_url: https://creativecommons.org/licenses/by-sa/4.0/
     source: Wikimedia Commons
     url: https://commons.wikimedia.org/wiki/File:2022-01-29_20_53_20_Blackened_Cajun_Salmon_(6_oz._blackened_and_grilled_salmon_fillet_with_garlic_mashed_potatoes_and_steamed_broccoli)_at_the_Applebee%27s_in_Fair_Lakes,_Fairfax_County,_Virginia.jpg
-    modified: none (downscaled 1920px Commons rendition)
+    modified: cropped to 3:2 (from the 1920px Commons rendition)
     status: ok
-    notes: Share-alike, so don't edit the image itself.
+    notes: Share-alike, so the crop is shared under the same license.
 
   - file: chicken-shallow-fry.jpg
     figure: fig-shallow-fry
@@ -210,9 +206,9 @@ used:
     license_url: https://creativecommons.org/licenses/by-sa/2.0/
     source: Flickr
     url: https://www.flickr.com/photos/34917178@N08/4832231977
-    modified: none
+    modified: cropped to 3:2
     status: ok
-    notes: Share-alike, so don't edit the image itself.
+    notes: Share-alike, so the crop is shared under the same license.
 
   - file: plate-salmon.jpg
     figure: fig-structures-1
@@ -276,85 +272,6 @@ used:
     status: ok
 
 # Vetted alternatives, not currently in the document.
-candidates:
-  - file: candidates/steak-gradient-tenderloin.jpg
-    for: fig-steak-gradient
-    title: "Overcooked medium rare - Beef Tenderloin - Guillaume at Bennelong"
-    author: Alpha (avlxyz)
-    license: CC BY-SA 2.0
-    url: https://www.flickr.com/photos/10559879@N00/3646087239
-    notes: Previous choice; clear grey band but less rare.
-
-  - title: "Medium rare filet mignon"
-    for: fig-steak-gradient
-    author: sarahstierch
-    license: CC0 1.0
-    url: https://www.flickr.com/photos/7633518@N08/54231250483
-    notes: Runner-up rare option; sharp, no attribution required.
-
-  - file: candidates/beef-crowded-saucyglo.jpg
-    for: fig-crowding (right)
-    title: "Browning the beef & lamb for Irish Stew"
-    author: SaucyGlo
-    license: CC BY 2.0
-    url: https://www.flickr.com/photos/67238971@N04/6918062099
-    notes: Licensed fallback for the crowded pan; clear pooled liquid.
-
-  # Not downloaded; URLs kept for reference.
-  - title: "Browning the beef & lamb for Irish Stew (later in same batch)"
-    author: SaucyGlo
-    license: CC BY 2.0
-    url: https://www.flickr.com/photos/67238971@N04/6918061151
-  - title: "Searing of a Steak"
-    author: Flo2323
-    license: CC0 1.0
-    url: https://commons.wikimedia.org/wiki/File:Searing_of_a_Steak.jpg
-  - title: "2019-10-04 – 45 Day Dry Aged Reverse Seared Bone In Rib Eye"
-    author: Cayobo
-    license: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:2019-10-04_%E2%80%93_45_Day_Dry_Aged_Reverse_Seared_Bone_In_Rib_Eye.jpg
-  - title: "Boiled cow meat"
-    author: Sir Ibee
-    license: CC0 1.0
-    url: https://commons.wikimedia.org/wiki/File:Boiled_cow_meat.jpg
-    notes: Grey meat in liquid; low resolution (693x726).
-  - title: "Searing meats"
-    author: lmnop88a
-    license: CC BY 2.0
-    url: https://www.flickr.com/photos/lmnop88a/872319163
-    notes: URL unverified; found via Openverse.
-  - file: candidates/tenderloin-peppercorn.jpg
-    title: "Roast Tenderloin of Beef"
-    author: cajsa.lilliehook
-    license: CC BY-SA 2.0
-    url: https://www.flickr.com/photos/14514578@N08/8310241034
-    notes: Whole peppercorn-crusted roast, one end sliced; bright pink knife.
-  - file: candidates/tenderloin-pan-raw.jpg
-    title: "Fillet of Beef cooking"
-    author: mr. gold
-    license: CC BY 2.0
-    url: https://www.flickr.com/photos/30738849@N00/229939909
-    notes: Whole raw fillet going into a steaming pan; no crust yet.
-  - file: plate-steak.jpg
-    title: "Mmm... Grilled steak for the win"
-    author: jeffreyw
-    license: CC BY 2.0
-    license_url: https://creativecommons.org/licenses/by/2.0/
-    source: Flickr
-    url: https://www.flickr.com/photos/7927684@N03/7054702687
-    modified: none (cropped to fit at display time)
-    status: ok
-
-  - file: plate-lamb.jpg
-    title: "Lamb popsicles with roast potatoes and green beans"
-    author: Ruth and Dave
-    license: CC BY 2.0
-    license_url: https://creativecommons.org/licenses/by/2.0/
-    source: Flickr
-    url: https://www.flickr.com/photos/95142644@N00/9905615124
-    modified: none (cropped to fit at display time)
-    status: ok
-
   - file: post-service-pasta.jpg
     figure: fig-recipes-1
     position: left
@@ -409,10 +326,79 @@ candidates:
     figure: fig-recipes-2
     position: right
     title: "Vegetable soup"
-    author: the author (own photo)
-    license: own work
-    license_url: ""
-    source: own photo (IMG_0018.HEIC, AirDropped)
-    url: ""
+    author: Ethan Lipson
+    license: All rights reserved
+    source: Author's own photo
     modified: converted from HEIC, resized, metadata stripped
+    status: ok
+
+candidates:
+  - file: candidates/steak-gradient-tenderloin.jpg
+    for: fig-steak-gradient
+    title: "Overcooked medium rare - Beef Tenderloin - Guillaume at Bennelong"
+    author: Alpha (avlxyz)
+    license: CC BY-SA 2.0
+    url: https://www.flickr.com/photos/10559879@N00/3646087239
+    notes: Previous choice; clear grey band but less rare.
+
+  - title: "Medium rare filet mignon"
+    for: fig-steak-gradient
+    author: sarahstierch
+    license: CC0 1.0
+    url: https://www.flickr.com/photos/7633518@N08/54231250483
+    notes: Runner-up rare option; sharp, no attribution required.
+
+  # Not downloaded; URLs kept for reference.
+  - title: "Browning the beef & lamb for Irish Stew (later in same batch)"
+    author: SaucyGlo
+    license: CC BY 2.0
+    url: https://www.flickr.com/photos/67238971@N04/6918061151
+  - title: "Searing of a Steak"
+    author: Flo2323
+    license: CC0 1.0
+    url: https://commons.wikimedia.org/wiki/File:Searing_of_a_Steak.jpg
+  - title: "2019-10-04 – 45 Day Dry Aged Reverse Seared Bone In Rib Eye"
+    author: Cayobo
+    license: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:2019-10-04_%E2%80%93_45_Day_Dry_Aged_Reverse_Seared_Bone_In_Rib_Eye.jpg
+  - title: "Boiled cow meat"
+    author: Sir Ibee
+    license: CC0 1.0
+    url: https://commons.wikimedia.org/wiki/File:Boiled_cow_meat.jpg
+    notes: Grey meat in liquid; low resolution (693x726).
+  - title: "Searing meats"
+    author: lmnop88a
+    license: CC BY 2.0
+    url: https://www.flickr.com/photos/lmnop88a/872319163
+    notes: URL unverified; found via Openverse.
+  - file: candidates/tenderloin-peppercorn.jpg
+    title: "Roast Tenderloin of Beef"
+    author: cajsa.lilliehook
+    license: CC BY-SA 2.0
+    url: https://www.flickr.com/photos/14514578@N08/8310241034
+    notes: Whole peppercorn-crusted roast, one end sliced; bright pink knife.
+  - file: candidates/tenderloin-pan-raw.jpg
+    title: "Fillet of Beef cooking"
+    author: mr. gold
+    license: CC BY 2.0
+    url: https://www.flickr.com/photos/30738849@N00/229939909
+    notes: Whole raw fillet going into a steaming pan; no crust yet.
+  - file: plate-steak.jpg
+    title: "Mmm... Grilled steak for the win"
+    author: jeffreyw
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/7927684@N03/7054702687
+    modified: none (cropped to fit at display time)
+    status: ok
+
+  - file: plate-lamb.jpg
+    title: "Lamb popsicles with roast potatoes and green beans"
+    author: Ruth and Dave
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: Flickr
+    url: https://www.flickr.com/photos/95142644@N00/9905615124
+    modified: none (cropped to fit at display time)
     status: ok
