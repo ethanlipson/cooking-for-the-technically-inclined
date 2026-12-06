@@ -8,7 +8,7 @@ The main risk factor for food spoilage is bacterial growth. They multiply expone
 
 / Acidity: Under pH 4.2, most bacteria can't reproduce. This is why pickled foods can last longer in the fridge, like pink pickled onions.
 
-/ Temperature: Bacteria grow fastest in the $40-140 degree$F range. Cooling down a large body of water can take hours since water has a high specific heat, so if you need to be particularly cautious about food safety, you should split it into multiple smaller vessels to increase the surface area available for cooling.
+/ Temperature: Bacteria grow fastest in the $40 en 140 degree$F range. Cooling down a large body of water can take hours since water has a high specific heat, so if you need to be particularly cautious about food safety, you should split it into multiple smaller vessels to increase the surface area available for cooling.
 
 / Salt or sugar: High concentrations of either cause water to move by osmosis across bacteria's membranes, killing them. This is why cured meat and jams are shelf-stable.
 
@@ -23,7 +23,7 @@ Killing bacteria with heat isn't just about temperature, it's about temperature 
 
 $ integral_(t_0)^(t_1) log_10(r(T(t))) dif t <= -7 $
 
-at each point where bacteria may be present, where $T(t)$ is the temperature at time $t$ and $r(T)$ is the bacterial death rate per unit time. $165 degree$F achieves this reduction instantly, while $160 degree$F achieves it in a few seconds. When accounting for carryover cooking, we can usually pull at $155 degree$F or even $150 degree$F for larger cuts.
+at each point where bacteria may be present, where $T(t)$ is the temperature at time $t$ and $r(T)$ is the fraction of bacteria that survive one unit of time at temperature $T$. $165 degree$F achieves this reduction instantly, while $160 degree$F achieves it in a few seconds. When accounting for carryover cooking, we can usually pull at $155 degree$F or even $150 degree$F for larger cuts.
 
 Bacteria are typically only present on the surface of red meat, so it's ok to cook steaks to medium rare. Since ground meat has the outside now on the inside, it should be thoroughly cooked. Poultry also can have bacteria inside, so it should be fully cooked too.
 

@@ -1,3 +1,4 @@
+#import "@preview/meander:0.3.0"
 // Shared styling and helpers. Every chapter imports this file.
 
 // Draft notes show by default. To hide them:
@@ -47,6 +48,8 @@
 
   // Restart theorem numbering at each chapter.
   show heading.where(level: 1): it => {
+    // Place any pending floating figures before a new chapter starts.
+    place.flush()
     thm-counter.update(0)
     counter(figure.where(kind: image)).update(0)
     counter(figure.where(kind: table)).update(0)
@@ -60,6 +63,8 @@
   show table: set par(justify: false)
   show table: set text(hyphenate: false)
   show figure.where(kind: image): set block(above: 1.4em, below: 1.4em)
+  // Image figures float to the top or bottom of a page instead of leaving a gap at a page break.
+  show figure.where(kind: image): set figure(placement: auto)
   show figure.where(kind: "theorem"): thm-show
 
   body
@@ -129,3 +134,37 @@
   // Items flow left to right and wrap like text, so the reading order is unambiguous.
   items.pos().map(it => box[#sym.bullet#h(0.35em)#it]).join(h(1.5em, weak: true))
 })
+
+// A figure beside the text it illustrates; the text wraps around and continues below it.
+//   #wrap-fig(figure(image(...), caption: [...]) <fig-x>, align: left)[Text...]
+#let wrap-fig(fig, align: right, width: 2.2in, body) = {
+  // A show-set, to override the global float rule (a plain set rule would lose to it).
+  show figure: set figure(placement: none)
+  // Fixed width so a long caption wraps under the image instead of widening the figure.
+  let fig = block(width: width, fig)
+  let gap = if align == right { (left: 14pt, bottom: 4pt) } else { (right: 14pt, bottom: 4pt) }
+  let wrapped = meander.reflow({
+    import meander: *
+    placed(top + align, boundary: contour.margin(..gap), fig)
+    // No container margin (meander defaults to 5mm), so the gap is set only by the photo's margin above.
+    container(margin: 0pt)
+    content(body)
+  })
+  context {
+    // A wrapped passage can't break across pages (meander errors if it would), so only wrap
+    // when the whole passage fits in the room left on this page (margins are 1.1in x 1in; see `doc`).
+    // Otherwise set the text normally and let the photo float to a nearby page edge.
+    let need = measure(block(width: page.width - 2.2in, wrapped)).height
+    let room = page.height - 1in - here().position().y
+    if room >= need {
+      block(breakable: false, wrapped)
+    } else {
+      // Photo after the text, so a heading just before stays with the text rather than the photo.
+      body
+      place(auto, float: true, clearance: 1.5em, std.align(center, fig))
+    }
+  }
+}
+
+// En dash for ranges in math, e.g. $180 en 200 degree$F. A bare `-` would be a minus sign.
+#let en = math.class("normal", sym.dash.en)

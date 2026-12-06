@@ -7,6 +7,7 @@ Browning is an essential component of flavor. It separates beautifully crusted s
 
 #figure(
   kind: image,
+  placement: none, // Floating could lift it above the chapter heading.
   photo-pair(
     "../images/steak-grey.jpg",
     [Grey],
@@ -75,13 +76,13 @@ Preheating for a couple minutes ensures your food starts getting a good sear rig
 
   #figure(
     pan-temp(),
-    caption: [TODO caption.],
+    caption: [Pan temperature over time. The equilibrium with food in the pan is lower than without.],
   ) <fig-pan-temp>
 ]
 
 === Water on the Food
 
-Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis, so you should also only salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see TODO).
+Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis, so you should also only salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see @tbl-when-to-salt).
 
 == Fond and Deglazing
 

@@ -16,7 +16,7 @@ Here, I present the most typical dish structures. You should understand each com
   - Vegetables, usually either roasted, steamed, or sautéed
   - Starch, like rice, potatoes, or pasta
 
-  Sometimes one of the last two bullets is omitted, and I recommend doing so at home if you're pressed for time or cognitive bandwidth. You might also pair with a pan sauce (see TODO).
+  Sometimes one of the last two bullets is omitted, and I recommend doing so at home if you're pressed for time or cognitive bandwidth. You might also pair with a pan sauce (see @sec-pan-sauces).
 
 / Saucy Dish with Starch: This is an easy one to fall back on when you just don't have the energy to cook. Rice and beans is probably the most famous, but spaghetti and meatballs, curries, and stews all fall under this class.
 
@@ -26,7 +26,7 @@ Here, I present the most typical dish structures. You should understand each com
     ("../images/plate-salmon.jpg", [Protein, vegetable, and starch]),
     ("../images/curry-rice.jpg", [Saucy dish with starch]),
   ),
-  caption: [TODO caption.],
+  caption: [Two of the most common dish structures.],
 ) <fig-structures-1>
 
 / Stir-Fry: Protein and vegetables cooked over high heat, usually with some kind of sauce. The sauce may be light enough so that you don't immediately notice it, like in Pad Thai, but it's almost always there.
@@ -42,7 +42,7 @@ Here, I present the most typical dish structures. You should understand each com
     ("../images/noodle-soup.jpg", [Soup]),
     ("../images/salad-bowl.jpg", [Salad]),
   ),
-  caption: [TODO caption.],
+  caption: [More dish structures.],
 ) <fig-structures-2>
 
 == Balance and Contrast <sec-balance>
@@ -61,7 +61,7 @@ Thinking about balance and contrast might sound like an artisanal culinary schoo
 
 == Sauces
 
-=== Pan sauces
+=== Pan sauces <sec-pan-sauces>
 
 A _pan sauce_ is one that comes together quickly while your seared meat is resting after removal from the pan. They almost always follow this procedure:
 - Remove meat and drain off some fat if there's a lot
@@ -93,7 +93,7 @@ A _pan sauce_ is one that comes together quickly while your seared meat is resti
 
 There are a few options for thickening sauces
 
-/ Reduction: Just boil out most of the water. If you don't have any other substantial thickeners in your sauce, this gives you a _glaze_. It's commonly used with the strained liquid from a braise. Note that glazes can't support fat, so you'll need to defat first (footnote TODO).
+/ Reduction: Just boil out most of the water. If you don't have any other substantial thickeners in your sauce, this gives you a _glaze_. It's commonly used with the strained liquid from a braise. Note that glazes can't support fat, so you'll need to defat first.#footnote[Chill the liquid so the fat solidifies on top and lift/skim it off, or pour it through a fat separator.]
 
 / Starch: There are two ways to get starch for thickening. First, you can disperse a starch in fluid and then incorporate it into your sauce.
   - A _slurry_ is a starch, typically flour or cornstarch, dispersed in a roughly equal volume of water. Once you crush any clumps in the slurry with your fingers, you can drizzle it into a soup or sauce to thicken. You need to cook for a few minutes afterwards to get rid of the raw starch taste.

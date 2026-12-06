@@ -6,18 +6,20 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
 
 == Salt
 
-Adding salt immediately initiates two molecular processes: _osmosis_ and _diffusion_.
+#wrap-fig(
+  [#figure(
+    image("../images/cucumbers-brine.jpg", width: 2.2in, height: 1.47in, fit: "cover"),
+    caption: [Salted cucumbers sitting in water that salt drew out of them.],
+  ) <fig-cucumbers-brine>],
+)[
+  Adding salt immediately initiates two molecular processes: _osmosis_ and _diffusion_.
 
-- Osmosis is the tendency of water to neutralize concentration gradients, so salting the outside of an ingredient will pull water outward to dilute down the salt.
-- Diffusion is the tendency of molecules (here, salt) to slowly spread out. In this case, spreading out means working their way into food.
-  - All flavorings do this, but salt diffuses way, way faster than others since it's so small.
+  - Osmosis is the tendency of water to neutralize concentration gradients, so salting the outside of an ingredient will pull water outward to dilute down the salt.
+  - Diffusion is the tendency of molecules (here, salt) to slowly spread out. In this case, spreading out means working their way into food.
+    - All flavorings do this, but salt diffuses way, way faster than others since it's so small.
 
-For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. Salt also draws out moisture from meat, but the water (with the newly added salt) is eventually reabsorbed after a few hours, so the meat stays juicy.
-
-#figure(
-  image("../images/cucumbers-brine.jpg", width: 40%),
-  caption: [Salted cucumbers sitting in water that salt drew out of them.],
-) <fig-cucumbers-brine>
+  For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. Salt also draws out moisture from meat, but the water (with the newly added salt) is eventually reabsorbed after a few hours, so the meat stays juicy.
+]
 
 #figure(
   table(
