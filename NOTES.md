@@ -11,7 +11,7 @@ Working notes for discussion. Nothing here is final.
 
 ## Current structure
 
-As of 2026-12-03. 24 pages in total: about 19 for the chapters, 5 for the appendices.
+As of 2026-12-05. 24 pages in total: about 18 for the chapters, 6 for the appendices and image credits.
 
 1. **Why You Should Read This** (`00.typ`)
 2. **Browning and Water** (`01.typ`): Maillard reaction, managing water content (boil it off, don't let it accumulate, preheat, dry the food), fond and deglazing.
@@ -22,9 +22,18 @@ As of 2026-12-03. 24 pages in total: about 19 for the chapters, 5 for the append
 7. **Sample Recipes** (`06.typ`): post-service pasta, Swedish meatballs, mac and cheese, coq au vin, beef and broccoli, vegetable soup. Not literal recipes, just meant to inspire; italic notes call out the lesson in each.
 
 ### Appendices
-- A. Equipment (`appendices/equipment.typ`): pots and pans in buying order, tools.
+- A. Equipment and Ingredients (`appendices/equipment.typ`): pots and pans in buying order, tools, ingredients to stock (bullet groups that flow like text, ordered by how often they're needed).
 - B. Food Safety and Preservation (`appendices/food-safety.typ`): what slows bacterial growth (water, acidity, temperature, salt or sugar, canning); safe temperatures as time and temperature, with a table of where bacteria are and when meat is safe.
 - C. Cuts of Meat (`appendices/cuts.typ`): a map of equivalent cuts across beef, pork, and lamb; per-animal grids (fatty, sear, roast, low and slow) for beef, pork, lamb, chicken and turkey, duck and goose.
+- D. Further Reading (`appendices/further-reading.typ`): theory and technique; recipes you can trust.
+- Image Credits (end of `main.typ`): generated from `images/credits.yaml`; lists every third-party photo with its license and any changes.
+
+## Layout and tooling
+
+- **Figures float.** Image figures use `placement: auto`, so they move to the top or bottom of a page instead of leaving gaps. Pending floats are placed before each chapter. Two figures are pinned with `placement: none` (2.1, under its chapter heading; 7.2, last in its chapter) because floating moved them across a chapter boundary.
+- **Wrapped photos.** `wrap-fig` in `style.typ` puts a photo beside its text using the `meander` package (Ch5 and Figure 4.1). Wrapped photos are cropped to 3:2 in Typst (`fit: "cover"`), not in the files. A wrapped passage can't break across pages, so the helper only wraps when the passage fits on the current page; otherwise it sets the text normally and floats the photo.
+- **Ranges:** write temperature ranges as `$180 en 200 degree$F`; a bare `-` in math is a minus sign.
+- **Image credits:** every image needs an entry in `images/credits.yaml` (`scripts/check-credits.sh` checks). Record any crop or edit under `modified`; CC licenses require noting changes.
 
 ## What goes in (and what doesn't)
 
@@ -35,12 +44,10 @@ Dropped under this rule: a pan sauces appendix (replaced by the variations table
 ## Still to do
 
 - Chapter 7 intro: say these aren't literal recipes, just inspiration.
-- Safe temperatures integral: `log_10(r)` with r as a death rate doesn't work; redefine r as the fraction surviving per unit time, or use the D-value form.
-- D.1 map: the caption doesn't say each row is the same part of the animal; the flat iron note says "shoulder" while the table says "chuck". Maybe a lead-in sentence.
-- Captions: 12 figures still say "TODO caption."
-- Missing links: Adam Ragusea deep-frying video, steamer basket (ch. 5); pan-sauce "see TODO" in Common Structures and the glaze defatting footnote (ch. 6).
-- Velveting amount: ch. 3 says 1/4 tsp per lb, the beef and broccoli recipe uses 1/2 tsp per lb.
-- Math ranges like `$40-150 degree$F` render the dash as a minus sign; use `$40$--$150 degree$F`.
+- C.1 map: the caption doesn't say each row is the same part of the animal; the flat iron note says "shoulder" while the table says "chuck". Maybe a lead-in sentence.
+- Further Reading: Chris Young, Kenji, *Salt, Fat, Acid, Heat*, and Lagerstrom have no description yet.
+- Captions written as placeholders (by Claude) for nine figures; reword as you like.
+- Steamer basket link is an Amazon search; swap in a specific product if you have one.
 - Possible cross-references from the recipe notes to the sections they draw on (e.g. `@sec-tenderness-and-grain`, `@sec-thickening`).
 
 ## Ideas from the original plan not yet used
