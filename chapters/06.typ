@@ -5,6 +5,8 @@
 
 == Post-Service Pasta
 
+#adapted-from("Adam Byatt", "https://www.youtube.com/watch?v=ApSjvI6vFf4")
+
 Boil pasta in just enough water until maybe 2 minutes before al dente. Meanwhile, fry some anchovies, sliced garlic, and sliced peppers in olive oil, crushing the anchovies into a paste. Add the finished pasta with a little bit of pasta water at a time, repeatedly adding more until the pasta is done.
 
 _The pasta sheds starch which emulsifies the oil and water to form a creamy sauce._
@@ -22,6 +24,8 @@ Form into roughly 30g balls on a baking sheet, then brown in a $450 degree$F ove
 _We use high heat when roasting since the balls are small, so we don't have much time to brown the outside before the inside is cooked_.
 
 == Silky Mac and Cheese
+
+#adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=KcM_MZoJWOo")
 
 Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 1tsp sodium citrate, and about 1 cup of whatever grated cheeses you want (gruyère, smoked gouda, sharp cheddar, and pecorino are all great options) into a saucepan over medium-low heat. Stir constantly so the cheese doesn't split, and it should emulsify. Toss in the finished pasta.
 
@@ -42,6 +46,8 @@ To achieve a crispy top, you can either toast some breadcrumbs in butter or put 
 
 == Coq au Vin, Simplified
 
+#adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=Lloo1Ksr3ms")
+
 Cut 12oz slab bacon into lardons and fry on medium heat for about \~20min or until crispy. Remove the lardons, then dust 6-8 chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, add some chopped dried mushrooms for flavor. Simmer for about 45min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
 
 _If you can't find slab bacon, use salt pork instead. Don't adjust salt until the end, since tons of salt will diffuse out of the pork. If you can't find salt pork, just use regular bacon._
@@ -51,6 +57,8 @@ _The flour coating from the chicken thighs tastes great when fried and also form
 _Chicken breasts would not work for this recipe, since they would dry out._
 
 == Chinese-American Beef and Broccoli
+
+#adapted-from("J. Kenji López-Alt, Serious Eats", "https://www.seriouseats.com/chinese-american-beef-and-broccoli-with-oyster-sauce-recipe")
 
 Thinly slice 1lb lean beef against the grain, then marinate for 30min with 0.25tsp of baking soda and 2tbsp each soy sauce and shaoxing wine.
 
@@ -63,6 +71,8 @@ _Oyster sauce and shaoxing wine are critical for achieving the classic Chinese-A
 _When sautéing the beef, let it sit for the first minute so it can develop some crust. Brown in batches to get more browning._
 
 == Vegetable Soup
+
+#adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=21ofoREnXbM")
 
 French an onion and medium-dice a carrot, then boil it in a quart of water for maybe 20 minutes. Cut an heirloom tomato or a handful of cherry tomatoes into large chunks, then throw them in for an additional 10 minutes. Pour in a few glugs of white wine (maybe 1 cup), then cut up a leafy green like chard and throw it in. Finish with salt and some fresh herb, and if the white wine didn't contribute enough acidity, some fresh lemon juice too. Serve with olive oil at the table.
 
