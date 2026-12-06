@@ -37,7 +37,7 @@ To achieve a crispy top, you can either toast some breadcrumbs in butter or put 
     ("../images/swedish-meatballs.jpg", [Swedish meatballs]),
     ("../images/mac-and-cheese-citrate.jpg", [Mac and cheese]),
   ),
-  caption: [TODO caption.],
+  caption: [Sample recipes.],
 ) <fig-recipes-1>
 
 == Coq au Vin, Simplified
@@ -52,7 +52,7 @@ _Chicken breasts would not work for this recipe, since they would dry out._
 
 == Chinese-American Beef and Broccoli
 
-Thinly slice 1lb lean beef against the grain, then marinate for 30min with 0.5tsp of baking soda and 2tbsp each soy sauce and shaoxing wine.
+Thinly slice 1lb lean beef against the grain, then marinate for 30min with 0.25tsp of baking soda and 2tbsp each soy sauce and shaoxing wine.
 
 Meanwhile, mix 1/4 cup each soy sauce, oyster sauce, and shaoxing wine, 1/3 cup chicken stock, 1 tbsp sugar, 1 tsp sesame oil, and 2 tsp corn starch. Disperse the corn starch in a bit of the chicken stock before mixing.
 
@@ -72,11 +72,12 @@ _We add the wine late since acid slows down the softening of vegetables._
 
 #figure(
   kind: image,
+  placement: none, // Last in the chapter; floating could drop it below the next heading.
   photo-row(
     height: 2in,
     ("../images/coq-au-vin.jpg", [Coq au vin]),
     ("../images/beef-and-broccoli.jpg", [Beef and broccoli]),
     ("../images/vegetable-soup.jpg", [Vegetable soup]),
   ),
-  caption: [TODO caption.],
+  caption: [Sample recipes.],
 ) <fig-recipes-2>

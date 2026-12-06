@@ -188,18 +188,6 @@ used:
     modified: none
     status: ok
 
-  - file: vegetable-soup.jpg
-    figure: fig-vegetable-soup
-    position: ""
-    title: "Vegetable soup"
-    author: the author (own photo)
-    license: own work
-    license_url: ""
-    source: own photo (IMG_0018.HEIC, AirDropped)
-    url: ""
-    modified: converted from HEIC, resized, metadata stripped
-    status: ok
-
   - file: steamed-broccoli.jpg
     figure: fig-steamed-broccoli
     position: ""

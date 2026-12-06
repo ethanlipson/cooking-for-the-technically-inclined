@@ -19,7 +19,7 @@ A medium rare steak is nontrivial to achieve because we have two competing objec
 
 For intermediate donenesses, adjust the temperature as needed. Flipping regularly also makes heat flow more even and predictable, so it's strongly encouraged.
 
-#note[Thin steaks ($<= 2$ cm) require very high heat to get a crust while keeping the center medium rare, which may not be possible for a weak stove. Inversely, thick steaks ($>= 5$ cm) require more even heat than a pan can provide, so you're better off pan-roasting, reverse searing, or sous viding (see TODO).]
+#note[Thin steaks ($<= 2$ cm) require very high heat to get a crust while keeping the center medium rare, which may not be possible for a weak stove. Inversely, thick steaks ($>= 5$ cm) require more even heat than a pan can provide, so you're better off pan-roasting, reverse searing, or sous viding (see @sec-pan-roasting).]
 
 === Carryover Cooking
 
@@ -49,7 +49,7 @@ Muscle proteins tighten when cooked, squeezing out water as mentioned in @sec-wa
 
 === Collagen <sec-collagen>
 
-Collagen is the protein responsible for making cheap cuts of meat tough (specific cuts can be found in @app-cuts). Starting around $180-200 degree$F, collagen begins denaturing into gelatin, which is not at all tough and instead gives a glossy appearance and sticky, lip-smacking texture to sauces.
+Collagen is the protein responsible for making cheap cuts of meat tough (specific cuts can be found in @app-cuts). Starting around $180 en 200 degree$F, collagen begins denaturing into gelatin, which is not at all tough and instead gives a glossy appearance and sticky, lip-smacking texture to sauces.
 
 Collagen takes hours to turn into gelatin, so steak cuts are chosen to have relatively little present. Cuts with lots of collagen are called _stewing cuts_.
 
