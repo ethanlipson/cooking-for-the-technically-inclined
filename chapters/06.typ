@@ -3,6 +3,8 @@
 
 = Sample Recipes
 
+These recipes are intentionally imprecise because they're not procedures to follow. Rather, they each illustrate techniques discussed in this text. Every measurement here can and should be eyeballed.
+
 == Post-Service Pasta
 
 #adapted-from("Adam Byatt", "https://www.youtube.com/watch?v=ApSjvI6vFf4")
@@ -58,7 +60,10 @@ _Chicken breasts would not work for this recipe, since they would dry out._
 
 == Chinese-American Beef and Broccoli
 
-#adapted-from("J. Kenji López-Alt, Serious Eats", "https://www.seriouseats.com/chinese-american-beef-and-broccoli-with-oyster-sauce-recipe")
+#adapted-from(
+  "J. Kenji López-Alt, Serious Eats",
+  "https://www.seriouseats.com/chinese-american-beef-and-broccoli-with-oyster-sauce-recipe",
+)
 
 Thinly slice 1lb lean beef against the grain, then marinate for 30min with 0.25tsp of baking soda and 2tbsp each soy sauce and shaoxing wine.
 
