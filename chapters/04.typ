@@ -103,3 +103,17 @@ Pasta boxes instruct you to boil rather than simmer since the introduction of th
 I generally advise against deep frying at home for convenience reasons. Adam Ragusea has a great video on it #link("https://www.youtube.com/watch?v=E9IsNRpZyEc")[here].
 
 == Microwaving <sec-microwaving>
+
+Microwaves (that is, the literal waves) bounce around the inside of the chamber and will be absorbed into the surface $1 en 2$ cm of your food. They're most readily absorbed by water, but they can also heat oil, proteins, ceramics, and lots of other stuff.
+
+=== Even Heating
+
+Due to the reflecting boundary conditions, microwaves will form standing waves leading to hot and cold spots in your food. If you want to heat your food without intervention, you'll need to rely on diffusion to even out the heat. You can achieve this by using the _cook power_ setting: by setting it to 50% with a lengthened cook time, it'll alternate between full power and zero cooking with a 50% split. Of course other percentages work, I usually just find 50% is sufficient.
+
+Ice also absorbs microwaves much less readily than water, so once a little ice melts you'll get hot spots at those melted points. You should use low power for this too.
+
+=== Superheating
+
+Water doesn't automatically boil at $212 degree$F unless it has a nucleation site at which to form steam bubbles. In a smooth cup, microwaved water will climb past its boiling point, and once disturbed will form large bubbles which rapidly explode and spray water everywhere. Now imagine this with butter (about #box[$16 en 18$%] water) and you've got a bad time on your hands.
+
+To avoid this, don't microwave liquids longer than necessary if they're in a smooth container.
