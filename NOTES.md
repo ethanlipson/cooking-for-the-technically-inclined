@@ -17,12 +17,12 @@ As of 2026-12-05. 24 pages in total: about 18 for the chapters, 6 for the append
 2. **Browning and Water** (`01.typ`): Maillard reaction, managing water content (boil it off, don't let it accumulate, preheat, dry the food), fond and deglazing.
 3. **Heat and Its Effects** (`02.typ`): heat flow, carryover, monitoring internal temperature; proteins and toughness, collagen, tenderness and grain (slicing, velveting, mallets).
 4. **Salt, Flavor, and Spices** (`03.typ`): salt, the other controls (acid, fat, sweetness, umami, herbs and spices), flavoring by iteration.
-5. **Heating Techniques** (`04.typ`): searing and sautéing, roasting (pan roasting, broiling), braising and stewing (pressure cooking), boiling (simmering, steaming), frying.
+5. **Heating Techniques** (`04.typ`): searing and sautéing, roasting (pan roasting, broiling), braising and stewing (pressure cooking), boiling (simmering, steaming), frying, microwaving (heading only so far).
 6. **Construction of a Dish** (`05.typ`): common structures, balance and contrast, sauces (pan sauces with a variations table, thickening, emulsions), finishing.
 7. **Sample Recipes** (`06.typ`): post-service pasta, Swedish meatballs, mac and cheese, coq au vin, beef and broccoli, vegetable soup. Not literal recipes, just meant to inspire; italic notes call out the lesson in each.
 
 ### Appendices
-- A. Equipment and Ingredients (`appendices/equipment.typ`): pots and pans in buying order, tools, ingredients to stock (bullet groups that flow like text, ordered by how often they're needed).
+- A. Equipment and Ingredients (`appendices/equipment.typ`): pots and pans in buying order, tools, ingredients to stock (bullet groups that flow like text, ordered by how often they're needed); cleaning and care (heading only so far: Bar Keepers Friend, baking soda boil, cast iron and carbon steel care).
 - B. Food Safety and Preservation (`appendices/food-safety.typ`): what slows bacterial growth (water, acidity, temperature, salt or sugar, canning); safe temperatures as time and temperature, with a table of where bacteria are and when meat is safe.
 - C. Cuts of Meat (`appendices/cuts.typ`): a map of equivalent cuts across beef, pork, and lamb; per-animal grids (fatty, sear, roast, low and slow) for beef, pork, lamb, chicken and turkey, duck and goose.
 - D. Further Reading (`appendices/further-reading.typ`): theory and technique; recipes you can trust.
