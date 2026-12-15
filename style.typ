@@ -42,6 +42,8 @@
   set page(paper: "us-letter", margin: (x: 1.1in, y: 1in), numbering: "1")
   set text(font: "Libertinus Serif", size: 11pt)
   set par(justify: true, leading: 0.65em)
+  // Color web links so they're recognizable. Internal links (contents, cross-references, footnotes) stay black.
+  show link: it => if type(it.dest) == str { text(fill: rgb("#1f4e99"), it) } else { it }
   set heading(numbering: "1.1")
   show heading.where(level: 1): set block(above: 2em, below: 1em)
   show heading.where(level: 2): set block(above: 1.4em, below: 0.8em)
