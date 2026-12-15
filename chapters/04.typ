@@ -101,3 +101,5 @@ Pasta boxes instruct you to boil rather than simmer since the introduction of th
 ]
 
 I generally advise against deep frying at home for convenience reasons. Adam Ragusea has a great video on it #link("https://www.youtube.com/watch?v=E9IsNRpZyEc")[here].
+
+== Microwaving <sec-microwaving>

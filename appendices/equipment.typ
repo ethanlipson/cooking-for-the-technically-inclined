@@ -26,7 +26,7 @@ The following are essential and universally helpful. I've ordered them roughly b
 - Fish spatula (useful for much more than just fish)
 - Stackable stainless steel prep bowls
 - Stainless steel sheet pan
-- Quart ziploc freezer bags
+- Quart Ziploc freezer bags
 - Microplane grater
 - Food thermometer
 - Fine-mesh strainer
@@ -61,3 +61,13 @@ I use all of these regularly, with a period of at most 15 meals. They're ordered
   [Foods],
 )[Dried pasta][Rice][Canned beans][Eggs][Frozen vegetables, incl. peas and pearl onions][Canned whole tomatoes#footnote[Buy Bianco DiNapoli; avoid Cento.]]
 #bullet-group([Miscellaneous Flavor/Texture])[Sugar][Dijon mustard][Panko]
+
+== Cleaning and Care <sec-cleaning>
+
+I'm only included information here that's not widely known.
+
+/ Bar Keeper's Friend: This stuff is magic and you should buy some immediately, specifically the powder. Anything you're not able to remove with a sponge will fall to a few seconds of scrubbing with BKF.
+
+/ Polymerized oil: If you apply too much heat to oil, this is the brown or black stuff you'll find at the bottom of the pan after you've scraped off the other residue. It's only a few microns thick and has no texture. It also has no effect on your cooking, so it's totally fine to just leave it on. In fact, _seasoning_ on cast iron and carbon steel pans is just this stuff.
+
+/ Baking soda: If you don't have BKF, you can simmer a high-concentration baking soda solution over any particularly stuck-on spots of your stainless steel cookware, and after 30 minutes you should be able to easily scrape it off.
