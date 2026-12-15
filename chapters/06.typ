@@ -11,7 +11,7 @@ These recipes are intentionally imprecise because they're not procedures to foll
 
 Boil pasta in just enough water until maybe 2 minutes before al dente. Meanwhile, fry some anchovies, sliced garlic, and sliced peppers in olive oil, crushing the anchovies into a paste. Add the finished pasta with a little bit of pasta water at a time, repeatedly adding more until the pasta is done.
 
-_The pasta sheds starch which emulsifies the oil and water to form a creamy sauce._
+_The pasta sheds starch which emulsifies the oil and water to form a creamy sauce (see @sec-emulsions)._
 
 == Swedish Meatballs
 
@@ -23,7 +23,7 @@ _You can test the meatball mix for seasoning by microwaving a small piece._
 
 Form into roughly 30g balls on a baking sheet, then brown in a $450 degree$F oven for about 10 minutes or until cooked through and browned outside. Scrape off the fond (this may require adding some water), then pour all the fat, juices, and dissolved fond into a pan and boil off the water. Make a roux, then stir in cream and simmer for a few minutes to thicken. Stir in 1-2tsp each of oyster sauce and soy sauce. Adjust with salt, nutmeg, allspice, and white pepper.
 
-_We use high heat when roasting since the balls are small, so we don't have much time to brown the outside before the inside is cooked_.
+_We use high heat when roasting since the balls are small, so we don't have much time to brown the outside before the inside is cooked (see @sec-heat-flow)_.
 
 == Silky Mac and Cheese
 
@@ -31,7 +31,7 @@ _We use high heat when roasting since the balls are small, so we don't have much
 
 Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 1tsp sodium citrate, and about 1 cup of whatever grated cheeses you want (gruyère, smoked gouda, sharp cheddar, and pecorino are all great options) into a saucepan over medium-low heat. Stir constantly so the cheese doesn't split, and it should emulsify. Toss in the finished pasta.
 
-_Once combined, the sodium citrate stops the cheese from splitting. You can buy it on Amazon for super cheap, and it's also found in Kraft Singles._
+_Once combined, the sodium citrate stops the cheese from splitting (see @sec-emulsions). You can buy it on Amazon for super cheap, and it's also found in Kraft Singles._
 
 To achieve a crispy top, you can either toast some breadcrumbs in butter or put the mac and cheese under the broiler.
 
@@ -52,11 +52,11 @@ To achieve a crispy top, you can either toast some breadcrumbs in butter or put 
 
 Cut 12oz slab bacon into lardons and fry on medium heat for about \~20min or until crispy. Remove the lardons, then dust 6-8 chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, add some chopped dried mushrooms for flavor. Simmer for about 45min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
 
-_If you can't find slab bacon, use salt pork instead. Don't adjust salt until the end, since tons of salt will diffuse out of the pork. If you can't find salt pork, just use regular bacon._
+_If you can't find slab bacon, use salt pork instead. Don't adjust salt until the end, since tons of salt will diffuse out of the pork (see @sec-salt). If you can't find salt pork, just use regular bacon._
 
-_The flour coating from the chicken thighs tastes great when fried and also forms a roux with the bacon fat._
+_The flour coating from the chicken thighs tastes great when fried and also forms a roux with the bacon fat (see @sec-thickening)._
 
-_Chicken breasts would not work for this recipe, since they would dry out._
+_Chicken breasts would not work for this recipe, since they would dry out (see @sec-collagen)._
 
 == Chinese-American Beef and Broccoli
 
@@ -65,7 +65,7 @@ _Chicken breasts would not work for this recipe, since they would dry out._
   "https://www.seriouseats.com/chinese-american-beef-and-broccoli-with-oyster-sauce-recipe",
 )
 
-Thinly slice 1lb lean beef against the grain, then marinate for 30min with 0.25tsp of baking soda and 2tbsp each soy sauce and shaoxing wine.
+Thinly slice 1lb lean beef against the grain, then marinate for 30min with 0.25tsp of baking soda and 2tbsp each soy sauce and shaoxing wine (see @sec-tenderness-and-grain).
 
 Meanwhile, mix 1/4 cup each soy sauce, oyster sauce, and shaoxing wine, 1/3 cup chicken stock, 1 tbsp sugar, 1 tsp sesame oil, and 2 tsp corn starch. Disperse the corn starch in a bit of the chicken stock before mixing.
 
@@ -73,7 +73,7 @@ Pat beef dry, then sauté on the highest heat for 2 min or until almost all pink
 
 _Oyster sauce and shaoxing wine are critical for achieving the classic Chinese-American restaurant flavor._
 
-_When sautéing the beef, let it sit for the first minute so it can develop some crust. Brown in batches to get more browning._
+_When sautéing the beef, let it sit for the first minute so it can develop some crust. Brown in batches to get more browning (see @thm-crowding)._
 
 == Vegetable Soup
 

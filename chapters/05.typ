@@ -105,7 +105,7 @@ There are a few options for thickening sauces
 
 / Xanthan gum: This needs to be introduced via a slurry, but it disperses in oil rather than water, and it's also a lot stronger than the previously listed thickeners. Also unlike the previous ones, it's not temperature sensitive.
 
-=== Emulsions
+=== Emulsions <sec-emulsions>
 
 An _emulsifier_ is a molecule that can hold onto both fat and water, stopping the fat from forming a layer on top. This creates an _emulsion_, a thick sauce which is usually preferable to the split alternative. Some common emulsifiers include
 - Egg yolk
