@@ -31,9 +31,7 @@ Crucially, note that oil and fat stay liquid past $212 degree$F and enhance brow
 
 The primary vector for water to enter your cooking environment is in the food itself: most foods are mostly water, with steak at \~75% and onions at \~89%. Cells will contract and expel water once heated, slowing browning. Broadly, we have two solutions:
 
-=== Boil Off the Water
-
-The first option is to cook for long enough that the food stops releasing water and the remainder boils off. This is usually fine when you have a lot of particulate matter to brown, like diced vegetables or ground meat
+/ Boil off the water: The first option is to cook for long enough that the food stops releasing water and the remainder boils off. This is usually fine when you have a lot of particulate matter to brown, like diced vegetables or ground meat.
 
 #figure(
   kind: image,
@@ -46,11 +44,13 @@ The first option is to cook for long enough that the food stops releasing water 
   caption: [Ground beef before and after the water is evaporated. It only starts browning once the water is gone.],
 ) <fig-ground-beef>
 
-=== Don't Let Water Accumulate
+/ Don't let water accumulate: Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be tricker but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed, leading to our next theorem:
 
-Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be tricker but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed, leading to our next theorem:
+  #corollary[Don't Crowd the Pan.] <thm-crowding>
 
-#corollary[Don't Crowd the Pan.] <thm-crowding>
+  To avoid crowding the pan, you may need to cook in batches. It can be tedious, and you'll need to calibrate to the limits of your stove, but it's worth it. It's worth noting that unless you're cooking something like a steak where the meat is the centerpiece, you don't need complete browning. Partial browning is sufficient.
+
+  #note[When browning in batches, your fond may burn before you finish. You should repeatedly deglaze and store the fond solution on the side, then add it back in later. See the next section for more detail.]
 
 #figure(
   kind: image,
@@ -63,26 +63,18 @@ Here, the strategy is to cook hot enough that water can't accumulate and brownin
   caption: [Browning stew meat. Give each piece room, and work in batches if you have to.],
 ) <fig-crowding>
 
-To avoid crowding the pan, you may need to cook in batches. It can be tedious, and you'll need to calibrate to the limits of your stove, but it's worth it. It's worth noting that unless you're cooking something like a steak where the meat is the centerpiece, you don't need complete browning. Partial browning is sufficient.
+/ Preheat the pan: Preheating for a couple minutes ensures your food starts getting a good sear right away, even on a strong stove. It can boil off enough extra water and create enough extra browning to make a substantial difference. For weak stoves, it's absolutely necessary for getting a good crust.
 
-#note[When browning in batches, your fond may burn before you finish. You should repeatedly deglaze and store the fond solution on the side, then add it back in later. See the next section for more detail.]
+  #note[
+    The equilibrium temperature for an empty pan on heat is way higher than that of one with food in it. Don't preheat your pan for too long.
 
-=== Preheat the Pan
+    #figure(
+      pan-temp(),
+      caption: [Pan temperature over time. The equilibrium with food in the pan is lower than without.],
+    ) <fig-pan-temp>
+  ]
 
-Preheating for a couple minutes ensures your food starts getting a good sear right away, even on a strong stove. It can boil off enough extra water and create enough extra browning to make a substantial difference. For weak stoves, it's absolutely necessary for getting a good crust.
-
-#note[
-  The equilibrium temperature for an empty pan on heat is way higher than that of one with food in it. Don't preheat your pan for too long.
-
-  #figure(
-    pan-temp(),
-    caption: [Pan temperature over time. The equilibrium with food in the pan is lower than without.],
-  ) <fig-pan-temp>
-]
-
-=== Water on the Food
-
-Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis, so you should also only salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see @tbl-when-to-salt).
+/ Water on the food: Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis, so you should also only salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see @tbl-when-to-salt).
 
 == Fond and Deglazing
 
