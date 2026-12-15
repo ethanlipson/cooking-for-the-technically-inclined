@@ -4,7 +4,7 @@
 
 A solid handle on flavor lets you completely transform a dish, and herbs, spices, salt, fat, and acid are your most easily accessible levers. Salt in particular is widely misunderstood; it doesn't just make food salty, it makes it taste more intense. In fact, the primary deficiency of most home-cooked food is undersalting, which is great because it's easy to remedy!
 
-== Salt
+== Salt <sec-salt>
 
 #wrap-fig(
   [#figure(
