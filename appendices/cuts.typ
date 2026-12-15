@@ -122,7 +122,7 @@ In addition to understanding the cuts of meat on each animal, it's helpful to kn
       [Whole bird#super[ab]], [Mixed], [], [#sym.checkmark], [],
       table.hline(),
     )
-    table-notes[Chicken: either spatchcock or sear thigh-side down on medium for 10-15 minutes before roasting.][Turkey: I recommend deboning the turkey and cooking the pieces separately. You can ask your butcher to do it for you.]
+    table-notes[Chicken: either spatchcock or sear thigh-side down on medium for $10 en 15$ minutes before roasting.][Turkey: I recommend deboning the turkey and cooking the pieces separately. You can ask your butcher to do it for you.]
   }),
   kind: table,
   caption: [Chicken and turkey cuts.],
