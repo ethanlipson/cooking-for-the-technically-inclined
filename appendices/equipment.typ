@@ -64,9 +64,9 @@ I use all of these regularly, with a period of at most 15 meals. They're ordered
 
 == Cleaning and Care <sec-cleaning>
 
-I'm only included information here that's not widely known.
+I've only included information here that's not widely known.
 
-/ Bar Keeper's Friend: This stuff is magic and you should buy some immediately, specifically the powder. Anything you're not able to remove with a sponge will fall to a few seconds of scrubbing with BKF.
+/ Bar Keepers Friend: This stuff is magic and you should buy some immediately, specifically the powder. Anything you're not able to remove with a sponge will fall to a few seconds of scrubbing with BKF.
 
 / Polymerized oil: If you apply too much heat to oil, this is the brown or black stuff you'll find at the bottom of the pan after you've scraped off the other residue. It's only a few microns thick and has no texture. It also has no effect on your cooking, so it's totally fine to just leave it on. In fact, _seasoning_ on cast iron and carbon steel pans is just this stuff.
 
