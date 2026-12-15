@@ -50,7 +50,7 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
 
 / Sweetness: This one is pretty easy to control by just adding sugar. A nutritionally insignificant amount can go a long way, like just a tablespoon in a big pot of tomato sauce. Sweetness can also neutralize bitterness.
 
-/ Umami: Unlike the other tastes, it's hard to isolate umami. Having tried pure MSG, it mostly just tasted salty and slightly sour. But it does have an undeniable effect of making dishes more "meaty" (I use quotes because I struggle to describe it in simpler terms).
+/ Umami: Most people haven't tasted isolated umami, so it's tough to identify. Pure MSG itself just tastes like sour salt. The strongest sources of umami I've identified, in order, are chicken fond, bottarga, and parmesan cheese. Sample one of these and try to ignore any distinct chickeny/fishy/cheesy notes. It really is a sensation distinct from aroma or the other flavors, best described in English as "savory".
 
 / Herbs and Spices: Herbs and spices can entirely change the profile of a dish. In the words of Adam Ragusea, if you can't travel, cook! Spices will take you there.
 
