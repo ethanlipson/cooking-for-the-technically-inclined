@@ -159,7 +159,11 @@
     // when the whole passage fits in the room left on this page (margins are 1.1in x 1in; see `doc`).
     // Otherwise set the text normally and let the photo float to a nearby page edge.
     let need = measure(block(width: page.width - 2.2in, wrapped)).height
-    let room = page.height - 1in - here().position().y
+    // Footnotes on this page take room at the bottom too: their text (set smaller) plus the separator.
+    let notes = query(footnote).filter(f => f.location().page() == here().page())
+    let notes-height = notes.map(f => measure(block(width: page.width - 2.2in, text(size: 0.85em, f.body))).height + 4pt).sum(default: 0pt)
+    if notes.len() > 0 { notes-height += 24pt }
+    let room = page.height - 1in - here().position().y - notes-height
     if room >= need {
       block(breakable: false, wrapped)
     } else {
