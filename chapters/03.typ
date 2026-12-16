@@ -4,7 +4,7 @@
 
 A solid handle on flavor lets you completely transform a dish, and herbs, spices, salt, fat, and acid are your most easily accessible levers. Salt in particular is widely misunderstood; it doesn't just make food salty, it makes it taste more intense. In fact, the primary deficiency of most home-cooked food is undersalting, which is great because it's easy to remedy!
 
-== Salt <sec-salt>
+== How Flavor Moves <sec-flavor-movement>
 
 #wrap-fig(
   [#figure(
@@ -17,9 +17,13 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
   - Osmosis is the tendency of water to neutralize concentration gradients, so salting the outside of an ingredient will pull water outward to dilute down the salt.
   - Diffusion is the tendency of molecules (here, salt) to slowly spread out. In this case, spreading out means working their way into food.
     - All flavorings do this, but salt diffuses way, way faster than others since it's so small.
-
-  For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. Salt also draws out moisture from meat, but the water (with the newly added salt) is eventually reabsorbed after a few hours, so the meat stays juicy.
 ]
+
+#todo[Intro line for this section. Then: diffusion works in both directions (into food for salt and marinades, out of food for stock and boiled vegetables); more surface area and higher temperatures speed it up. Optionally: like heat in @sec-heat-flow, the time grows with thickness squared.]
+
+== Salt <sec-salt>
+
+For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. Salt also draws out moisture from meat, but the water (with the newly added salt) is eventually reabsorbed after a few hours, so the meat stays juicy.
 
 #figure(
   table(

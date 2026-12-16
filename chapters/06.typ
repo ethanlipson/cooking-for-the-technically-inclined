@@ -52,7 +52,7 @@ To achieve a crispy top, you can either toast some breadcrumbs in butter or put 
 
 Cut 12oz slab bacon into lardons and fry on medium heat for about \~20min or until crispy. Remove the lardons, then dust 6-8 chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, add some chopped dried mushrooms for flavor. Simmer for about 45min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
 
-_If you can't find slab bacon, use salt pork instead. Don't adjust salt until the end, since tons of salt will diffuse out of the pork (see @sec-salt). If you can't find salt pork, just use regular bacon._
+_If you can't find slab bacon, use salt pork instead. Don't adjust salt until the end, since tons of salt will diffuse out of the pork (see @sec-flavor-movement). If you can't find salt pork, just use regular bacon._
 
 _The flour coating from the chicken thighs tastes great when fried and also forms a roux with the bacon fat (see @sec-thickening)._
 
@@ -105,6 +105,6 @@ In a pressure cooker, sauté a carrot and half an onion in oil/schmaltz on mediu
 
 _The pressure cooking speeds up the diffusion of chicken and vegetable flavor into the water by 4x (see @sec-pressure-cooking)._
 
-_Shredding the chicken increases surface area and therefore the rate of diffusion (see @sec-salt)._
+_Shredding the chicken increases surface area and therefore the rate of diffusion (see @sec-flavor-movement)._
 
 _The tomato paste adds umami which would otherwise be absent (see @sec-other-controls)._
