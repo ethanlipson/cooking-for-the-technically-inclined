@@ -105,4 +105,6 @@ In a pressure cooker, sauté a carrot and half an onion in oil/schmaltz on mediu
 
 _The pressure cooking speeds up the diffusion of chicken and vegetable flavor into the water by 4x (see @sec-pressure-cooking)._
 
+_Shredding the chicken increases surface area and therefore the rate of diffusion (see @sec-salt)._
+
 _The tomato paste adds umami which would otherwise be absent (see @sec-other-controls)._
