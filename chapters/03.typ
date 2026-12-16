@@ -12,11 +12,10 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
     caption: [Salted cucumbers sitting in water that salt drew out of them.],
   ) <fig-cucumbers-brine>],
 )[
-  Adding salt immediately initiates two molecular processes: _osmosis_ and _diffusion_.
+  In the presence of water, all flavor molecules undergo two physical processes: _osmosis_ and _diffusion_.
 
-  - Osmosis is the tendency of water to neutralize concentration gradients, so salting the outside of an ingredient will pull water outward to dilute down the salt.
-  - Diffusion is the tendency of molecules (here, salt) to slowly spread out. In this case, spreading out means working their way into food.
-    - All flavorings do this, but salt diffuses way, way faster than others since it's so small.
+  - Osmosis is the tendency of water to neutralize concentration gradients, so flavoring the outside of an ingredient will pull water outward to dilute it.
+  - Diffusion is the tendency of molecules to slowly spread out. In this case, spreading out means working their way into food.
 ]
 
 #todo[Intro line for this section. Then: diffusion works in both directions (into food for salt and marinades, out of food for stock and boiled vegetables); more surface area and higher temperatures speed it up. Optionally: like heat in @sec-heat-flow, the time grows with thickness squared.]
