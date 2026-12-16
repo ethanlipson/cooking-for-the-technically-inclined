@@ -14,22 +14,18 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
 )[
   In the presence of water, all flavor molecules undergo two physical processes: _osmosis_ and _diffusion_.
 
-  === Osmosis
+  === Diffusion
 
-  Osmosis is the tendency of water to neutralize concentration gradients, so flavoring the outside of an ingredient will pull water outward to dilute it.
+  Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water. Its rate is proportional to the concentration gradient; in other words, molecules will always move to equalize a flavor imbalance, and they'll move faster if the difference is greater.
 ]
-
-=== Diffusion
-
-Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water. Its rate is proportional to the concentration gradient; in other words, molecules will always move to equalize a flavor imbalance, and they'll move faster if the difference is greater.
 
 The relevant parameters are:
 
-/ Temperature: Temperature both moves particles faster and "lubricates" their interaction, letting them slide past each other. Overall, the diffusion rate in water (and thus, in almost all foods) increases by about $350%$ (4.5x) from room temperature to boiling.
+/ Temperature: Temperature both moves particles faster and "lubricates" their interaction, letting them slide past each other. Overall, the diffusion rate in water (and thus, in almost all foods) increases by about $350%$ (4.5#sym.times) from room temperature to boiling.
 
-/ Concentration: Flavor migration speed grows with concentration gradient strength. If you double the amount of salt in your marinade, you'll double the salt penetration rate.
+/ Concentration: Flavor migration speed grows with concentration gradient strength. If you double the amount of salt in your marinade, you'll double the salt that moves into your food.
 
-/ Distance: Diffusion time grows with thickness squared.#footnote[We can understand this by modeling the behavior of a particle as a random walk. If the probability of moving distance $x$ is $P$, then the probability of doing that twice in a row ($2x$) is $P^2$.] In particular, food cut twice as thick will take four times as long to uniformly season.
+/ Distance: Diffusion time grows with thickness squared.#footnote[We can understand this by modeling the behavior of a particle as a random walk. The Central Limit Theorem tells us that, if we model the movement of a particle as a bunch of forward vs. backward steps, then its position at time $t$ will be proportional to $sqrt(t)$. Reparametrizing, to reach distance $d$ we must wait a time proportional to $d^2$.] In particular, food cut twice as thick will take four times as long to uniformly season.
 
 / Surface area: Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
 
@@ -38,16 +34,24 @@ The relevant parameters are:
 #note(title: [The Math])[
   Diffusive flux is governed by _Fick's law_:
 
-  $ J = -D (partial c)/(partial x) $
+  $ J = -D (dif c)/(dif x) $
 
-  where $D$ is diffusion rate, $c$ is concentration, and $x$ is distance. Diffusion rate is in turn governed by the _Stokes-Einstein equation_:
+  where $D$ is diffusion coefficient, $c$ is concentration, and $x$ is distance. The diffusion coefficient is in turn governed by the _Stokes-Einstein equation_:
 
   $ D = (k_B T) / (6 pi eta r) $
 
-  - $T$ is absolute temperature in Kelvin. Raising water from room temperature to boiling gives a change of $373/294$ = 1.27#sym.times change in diffusion rate directly due to temperature.
+  - $T$ is absolute temperature in kelvins. Raising water from room temperature to boiling gives a change of $373/294$ = 1.27#sym.times change in diffusion rate directly due to temperature.
   - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further 3.5#sym.times change in diffusion rate.
   - $r$ is molecule radius in meters. Large $r$ increases drag.
 ]
+
+=== Osmosis
+
+Most water in foods is inside cells, but their membranes don't let particles past, so water instead migrates out of the cells to neutralize the concentration gradient.
+
+The rate of osmosis is proportional to particle count. Salt (and sugar to an extent) are light molecules, so they induce osmosis far more readily than other spices or aromatics.
+
+Osmosis occurs in both directions. Outward motion can be observed when salting vegetables or sugar drawing out moisture in fruit preserves. Inward motion can be observed when re-crisping wilted vegetables by leaving them in a bowl of water, since the cells have some salt.
 
 == Salt <sec-salt>
 
