@@ -6,8 +6,6 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
 
 == How Flavor Moves <sec-flavor-movement>
 
-In the presence of water, all flavor molecules undergo two physical processes: _osmosis_ and _diffusion_.
-
 === Diffusion
 
 Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water. Its rate is proportional to the concentration gradient; in other words, molecules will always move to equalize a flavor imbalance, and they'll move faster if the difference is greater.
@@ -46,11 +44,7 @@ The relevant parameters are:
 )[
   === Osmosis
 
-  Most water in foods is inside cells, but their membranes don't let particles past, so water instead migrates out of the cells to neutralize the concentration gradient.
-
-  The rate of osmosis is proportional to particle count. Salt (and sugar to an extent) are light molecules, so they induce osmosis far more readily than other spices or aromatics.
-
-  Osmosis occurs in both directions. Outward motion can be observed when salting vegetables or sugar drawing out moisture in fruit preserves. Inward motion can be observed when re-crisping wilted vegetables by leaving them in a bowl of water, since the cells have some salt.
+  Most water in foods is inside cells, but their membranes don't let particles past, so water instead migrates out of the cells to neutralize the concentration gradient. For the purposes of cooking, only salt and sugar induce osmosis, and salt much more strongly. Note that osmosis can occur both into and out of cells, since they're very slightly salty by default.
 ]
 
 == The Controls <sec-controls>
@@ -76,7 +70,9 @@ The relevant parameters are:
     caption: [When to salt.],
   ) <tbl-when-to-salt>
 
-  For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. Salt also draws out moisture from meat, but the water (with the newly added salt) is eventually reabsorbed after a few hours, so the meat stays juicy.
+  Salt will draw moisture out of meat initially, but over hours the saltwater formed by the new surface water will be reabsorbed and loosen the protein structure, holding more water in the interior. This is called _brining_ and is a common technique for keeping chicken breast juicy. Since surface water is undesirable for browning meat, this means you should either salt immediately before cooking or at least 1 hour beforehand, dabbing off any surface water in any case.
+
+  For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. To undo limpness after sitting in the fridge for a while, place the vegetables in a bowl of unsalted water. Since the interior of the vegetable has some salt, the surrounding water will be absorbed and keep your vegetables crisp.
 
 / Acid: Acid is criminally underutilized by home cooks. Dishes that taste flat often just need a hit of acid. The best options depend on cuisine, but the most commonly used options are vinegars and citrus. I emphasize that your goal isn't necessarily to add acid until the food literally tastes sour; just add it a few drops at a time until the food feels more "alive".
 
