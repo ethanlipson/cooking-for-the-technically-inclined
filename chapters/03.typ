@@ -24,7 +24,7 @@ The relevant parameters are:
 
 / Solubility: Many flavors more readily dissolve in either water or fat. For example, capsaicin (which creates the spiciness sensation) is fat-soluble and hydrophobic, which is why chili oil is a thing. Further, water-based spicy rubs don't work as well as oil-based ones do.#footnote[Hot sauce, an aqueous solution of capsaicin, still works because our tongues detect it in low concentrations.]
 
-#note(title: [The Math])[
+#note[
   Diffusive flux is governed by _Fick's law_:
 
   $ J = -D (dif c)/(dif x) $
