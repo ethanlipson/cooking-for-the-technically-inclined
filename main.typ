@@ -10,7 +10,7 @@
   #set text(size: 9.5pt)
   #set par(leading: 0.5em)
   // Tight spacing keeps all three levels on one page.
-  #show outline.entry: set block(spacing: 0.3em)
+  #show outline.entry: set block(spacing: 0.25em)
   #show outline.entry.where(level: 1): set block(above: 0.45em)
   #show outline.entry.where(level: 1): strong
   #outline(title: "Contents", depth: 3, indent: auto)
