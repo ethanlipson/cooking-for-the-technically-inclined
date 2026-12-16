@@ -53,9 +53,9 @@ The relevant parameters are:
   Osmosis occurs in both directions. Outward motion can be observed when salting vegetables or sugar drawing out moisture in fruit preserves. Inward motion can be observed when re-crisping wilted vegetables by leaving them in a bowl of water, since the cells have some salt.
 ]
 
-== Salt <sec-salt>
+== The Controls <sec-controls>
 
-For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. Salt also draws out moisture from meat, but the water (with the newly added salt) is eventually reabsorbed after a few hours, so the meat stays juicy.
+/ Salt: For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. Salt also draws out moisture from meat, but the water (with the newly added salt) is eventually reabsorbed after a few hours, so the meat stays juicy.
 
 #figure(
   table(
@@ -75,8 +75,6 @@ For vegetables, even a little salt will draw out moisture and make them go limp,
   ),
   caption: [When to salt.],
 ) <tbl-when-to-salt>
-
-== The Other Controls <sec-other-controls>
 
 / Acid: Acid is criminally underutilized by home cooks. Dishes that taste flat often just need a hit of acid. The best options depend on cuisine, but the most commonly used options are vinegars and citrus. I emphasize that your goal isn't necessarily to add acid until the food literally tastes sour; just add it a few drops at a time until the food feels more "alive".
 

@@ -16,7 +16,7 @@ As of 2026-12-05. 24 pages in total: about 18 for the chapters, 6 for the append
 1. **Why You Should Read This** (`00.typ`)
 2. **Browning and Water** (`01.typ`): Maillard reaction, managing water content (boil it off, don't let it accumulate, preheat, dry the food), fond and deglazing.
 3. **Heat and Its Effects** (`02.typ`): heat flow, carryover, monitoring internal temperature; proteins and toughness, collagen, tenderness and grain (slicing, velveting, mallets).
-4. **Salt, Flavor, and Spices** (`03.typ`): how flavor moves (osmosis, diffusion; new prose to write), salt, the other controls (acid, fat, sweetness, umami, herbs and spices), flavoring by iteration.
+4. **Salt, Flavor, and Spices** (`03.typ`): how flavor moves (osmosis, diffusion; new prose to write), the controls (salt with a when-to-salt table, acid, fat, sweetness, umami, herbs and spices), flavoring by iteration.
 5. **Heating Techniques** (`04.typ`): searing and sautéing, roasting (pan roasting, broiling), braising and stewing (pressure cooking), boiling (simmering, steaming), frying, microwaving (even heating, superheating).
 6. **Construction of a Dish** (`05.typ`): common structures, balance and contrast, sauces (pan sauces with a variations table, thickening, emulsions), finishing.
 7. **Sample Recipes** (`06.typ`): post-service pasta, Swedish meatballs, mac and cheese, coq au vin, beef and broccoli, vegetable soup, pressure cooker chicken stock (heading and credit only so far). Not literal recipes, just meant to inspire; italic notes call out the lesson in each.
