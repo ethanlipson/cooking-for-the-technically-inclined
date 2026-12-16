@@ -21,21 +21,19 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
 
 === Diffusion
 
-Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water.
+Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water. Its rate is proportional to the concentration gradient; in other words, molecules will always move to equalize a flavor imbalance, and they'll move faster if the difference is greater.
 
 The relevant parameters are:
 
-/ Temperature: Overall, the diffusion rate in water (and thus, in almost all foods) increases by about $350%$ (4.5x) from room temperature to boiling.
+/ Temperature: Temperature both moves particles faster and "lubricates" their interaction, letting them slide past each other. Overall, the diffusion rate in water (and thus, in almost all foods) increases by about $350%$ (4.5x) from room temperature to boiling.
 
-/ Molecule size:
+/ Molecule size: There's simply less space for large molecules to move through.
 
-/ Concentration:
+/ Concentration: Flavor migration speed grows with concentration gradient strength. If you double the amount of salt in your marinade, you'll double the salt penetration rate.
 
-/ Distance: Salt and sugar are tiny and can move a few millimeters per hour.
+/ Distance: Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
 
-  Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
-
-/ Solubility:
+/ Solubility: Many flavors more readily dissolve in either water or fat. For example, capsaicin (which creates the spiciness sensation) is fat-soluble and hydrophobic, which is why chili oil is a thing. Further, water-based spicy rubes don't work, but oil-based ones do.
 
 #note(title: [The Math])[
   Diffusion rate is governed by the _Stokes-Einstein equation_:
