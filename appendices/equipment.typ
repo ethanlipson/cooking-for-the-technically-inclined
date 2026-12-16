@@ -47,7 +47,9 @@ There are dozens more, but as you cook dishes and identify friction points, get 
 
 I use all of these regularly, with a period of at most 15 meals. They're ordered roughly by how often they're needed; I disproportionately cook French-adjacent, but that's most of American cuisine. Almost all of these will last for months to years, and collectively they let you cook dinner without having to plan out the week's menu before your shopping trip.
 
-#bullet-group([Salt])[Coarse kosher salt][Flaky salt]
+#bullet-group(
+  [Salt],
+)[Coarse kosher salt#footnote[Diamond Crystal has about half the density as Morton. Be careful!]][Flaky salt]
 #bullet-group([Acids])[Rice vinegar][Lemons][Balsamic vinegar][Red wine vinegar][Pickled onions]
 #bullet-group([Umami])[Tomato paste][Soy sauce][Parmesan][Dried mushrooms][Oyster sauce][Anchovies][MSG]
 #bullet-group([Fats])[Extra-virgin olive oil][Butter][Neutral oil][Toasted sesame oil]
@@ -59,7 +61,7 @@ I use all of these regularly, with a period of at most 15 meals. They're ordered
 #bullet-group([Thickeners])[Flour][Cornstarch][Sodium citrate]
 #bullet-group(
   [Foods],
-)[Dried pasta][Rice][Canned beans][Eggs][Frozen vegetables, incl. peas and pearl onions][Canned whole tomatoes#footnote[Buy Bianco DiNapoli; avoid Cento.]]
+)[Dried pasta][Rice][Canned beans][Eggs][Frozen vegetables, incl. peas and pearl onions][Canned whole tomatoes#footnote[Buy Bianco DiNapoli. Avoid Cento.]]
 #bullet-group([Miscellaneous Flavor/Texture])[Sugar][Dijon mustard][Panko]
 
 == Cleaning and Care <sec-cleaning>
