@@ -85,10 +85,6 @@ _This is an extremely broad recipe archetype. Everything can be changed. The onl
 
 _We add the wine late since acid slows down the softening of vegetables._
 
-== Pressure Cooker Chicken Stock
-
-#adapted-from("Chris Young", "https://chrisyoungcooks.com/pressure-roast-chicken-stock/")
-
 #figure(
   kind: image,
   placement: none, // Last in the chapter; floating could drop it below the next heading.
@@ -100,3 +96,9 @@ _We add the wine late since acid slows down the softening of vegetables._
   ),
   caption: [Sample recipes.],
 ) <fig-recipes-2>
+
+== Pressure Cooker Chicken Stock
+
+#adapted-from("Chris Young", "https://chrisyoungcooks.com/pressure-roast-chicken-stock/")
+
+In a pressure cooker, sauté a carrot and half an onion in oil/schmaltz on medium high until the onion just starts to brown, then toss in two roughly chopped garlic cloves for maybe \~30s (they shouldn't brown). Make a little well and squeeze in \~1 tbsp tomato paste, stirring constantly in the well until the fond turns brick red. Immediately deglaze with 2 quarts of water, then add a shredded rotisserie chicken. Pressure cook on high for 1 hour, then natural release.
