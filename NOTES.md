@@ -19,7 +19,7 @@ As of 2026-12-05. 24 pages in total: about 18 for the chapters, 6 for the append
 4. **Salt, Flavor, and Spices** (`03.typ`): how flavor moves (osmosis, diffusion; new prose to write), the controls (salt with a when-to-salt table, acid, fat, sweetness, umami, herbs and spices), flavoring by iteration.
 5. **Heating Techniques** (`04.typ`): searing and sautéing, roasting (pan roasting, broiling), braising and stewing (pressure cooking), boiling (simmering, steaming), frying, microwaving (even heating, superheating).
 6. **Construction of a Dish** (`05.typ`): common structures, balance and contrast, sauces (pan sauces with a variations table, thickening, emulsions), finishing.
-7. **Sample Recipes** (`06.typ`): post-service pasta, Swedish meatballs, mac and cheese, coq au vin, beef and broccoli, vegetable soup, pressure cooker chicken stock (heading and credit only so far). Not literal recipes, just meant to inspire; italic notes call out the lesson in each.
+7. **Sample Recipes** (`06.typ`): post-service pasta, Swedish meatballs, mac and cheese, coq au vin, beef and broccoli, vegetable soup, pressure cooker chicken stock. Not literal recipes, just meant to inspire; italic notes call out the lesson in each.
 
 ### Appendices
 - A. Equipment and Ingredients (`appendices/equipment.typ`): pots and pans in buying order, tools, ingredients to stock (bullet groups that flow like text, ordered by how often they're needed); cleaning and care (Bar Keepers Friend, polymerized oil, baking soda).
