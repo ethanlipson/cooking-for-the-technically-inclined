@@ -23,25 +23,29 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
 
 Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water.
 
-Diffusion rate is governed by the _Stokes-Einstein equation_:
-
-$ D = (k_B T) / (6 pi eta r) $
-
 The relevant parameters are:
 
-/ Temperature: $T$ is absolute temperature in Kelvin. Raising water from room temperature to boiling gives a change of $373/294 - 1 = 26.8%$ increase in diffusion rate directly due to temperature.
-  - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further $250%$ increase in diffusion rate.
-  - Overall, the diffusion rate in water (and thus, in almost all foods) increases by about $350%$ (4.5x) from room temperature to boiling.
+/ Temperature: Overall, the diffusion rate in water (and thus, in almost all foods) increases by about $350%$ (4.5x) from room temperature to boiling.
 
-/ Molecule size: $r$ is molecule radius in meters.
+/ Molecule size:
+
+/ Concentration:
 
 / Distance: Salt and sugar are tiny and can move a few millimeters per hour.
 
   Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
 
-/ Concentration:
-
 / Solubility:
+
+#note(title: [The Math])[
+  Diffusion rate is governed by the _Stokes-Einstein equation_:
+
+  $ D = (k_B T) / (6 pi eta r) $
+
+  - $T$ is absolute temperature in Kelvin. Raising water from room temperature to boiling gives a change of $373/294 - 1 = 26.8%$ increase in diffusion rate directly due to temperature.
+  - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further $250%$ increase in diffusion rate.
+  - $r$ is molecule radius in meters.
+]
 
 === Why Marinades Stay on the Surface
 
