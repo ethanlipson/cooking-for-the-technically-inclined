@@ -29,9 +29,9 @@ The relevant parameters are:
 
   where $D$ is diffusion coefficient, $c$ is concentration, and $x$ is distance. The diffusion coefficient is in turn governed by the _Stokes-Einstein equation_:
 
-  $ D = (k_B T) / (6 pi eta r) $
+  $ D = (k_"B" T) / (6 pi eta r) $
 
-  - $T$ is absolute temperature in kelvins. Raising water from room temperature to boiling gives a change of $373/294$ = 1.27#sym.times change in diffusion coefficient directly due to temperature.
+  - $T$ is absolute temperature in kelvins. Raising water from room temperature to boiling gives a $(373 thin upright(K))/(294 thin upright(K)) approx 1.27$#sym.times change in diffusion coefficient directly due to temperature.
   - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further 3.5#sym.times change in diffusion coefficient.
   - $r$ is molecule radius in meters. Large $r$ increases drag.
 ]
@@ -63,7 +63,7 @@ The relevant parameters are:
       [Crisp vegetables], [Right before serving], [No time to draw water out],
       [Drained, pliable vegetables], [Ahead, then drain], [Water leaves before the dish],
       [Softened vegetables], [Early], [Speeds up sweating],
-      [Brined meat], [45+ min ahead (overnight is best)], [Seasons inside; surface dries],
+      [Dry-brined meat], [45+ min ahead (overnight is best)], [Seasons inside; surface dries],
       [Unbrined meat], [Right before cooking], [No time for water to reach the surface],
       table.hline(),
     ),
