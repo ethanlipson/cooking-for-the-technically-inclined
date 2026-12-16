@@ -103,7 +103,7 @@ _We add the wine late since acid slows down the softening of vegetables._
 
 In a pressure cooker, sauté a carrot and half an onion in oil/schmaltz on medium high until the onion just starts to brown, then toss in two roughly chopped garlic cloves for maybe \~30s (they shouldn't brown). Make a little well and squeeze in \~1 tbsp tomato paste, stirring constantly in the well until the fond turns brick red. Immediately deglaze with 2 quarts of water (see @sec-fond), then add a shredded rotisserie chicken. Pressure cook on high for 1 hour with a natural release. Strain out the solids, pushing them through a sieve to extract all the broth, then defat after chilling overnight.
 
-_The pressure cooking speeds up the diffusion of chicken and vegetable flavor into the water by 4x (see @sec-pressure-cooking)._
+_The pressure cooking speeds up the extraction of chicken and vegetable flavor into the water by 4#sym.times (see @sec-pressure-cooking)._
 
 _Shredding the chicken increases surface area and therefore the rate of diffusion (see @sec-flavor-movement)._
 

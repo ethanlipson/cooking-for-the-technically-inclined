@@ -20,7 +20,7 @@ In addition to understanding the cuts of meat on each animal, it's helpful to kn
     [Round], [Fresh ham], [Leg], [Moderately tender],
     [Flank, skirt], [---], [---], [Moderately tender],
     [Chuck, flat iron], [Shoulder], [Shoulder], [Tough],
-    row-note(4)[Exception: beef flat iron comes from the shoulder but is tender.],
+    row-note(4)[Exception: beef flat iron comes from the chuck but is tender.],
     [Brisket, short ribs], [Belly, spare ribs], [Breast, riblets], [Tough],
     [Shank], [Hock], [Shank], [Tough],
     table.hline(),
