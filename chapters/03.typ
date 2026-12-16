@@ -40,7 +40,7 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
   caption: [When to salt.],
 ) <tbl-when-to-salt>
 
-== The Other Controls
+== The Other Controls <sec-other-controls>
 
 / Acid: Acid is criminally underutilized by home cooks. Dishes that taste flat often just need a hit of acid. The best options depend on cuisine, but the most commonly used options are vinegars and citrus. I emphasize that your goal isn't necessarily to add acid until the food literally tastes sour; just add it a few drops at a time until the food feels more "alive".
 

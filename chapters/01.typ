@@ -77,7 +77,7 @@ The primary vector for water to enter your cooking environment is in the food it
 
 / Water on the food: Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis, so you should also only salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see @tbl-when-to-salt).
 
-== Fond and Deglazing
+== Fond and Deglazing <sec-fond>
 
 If you're not using nonstick, browning food will leave a rough brown substance on the base of your pan called _fond_, which is just concentrated browned flavor. Instead of washing it off, you generally want to preserve it to flavor your dish.
 
