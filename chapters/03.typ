@@ -18,6 +18,10 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
   - Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water.
 ]
 
+#todo[Opener: diffusion moves dissolved molecules; osmosis moves water. Osmosis: the pull scales with the number of dissolved particles, so only salt and sugar (added by the spoonful) pull meaningful water. Examples: cucumbers, sweating onions, sugar on fruit.]
+
+#todo[Fick's law: flux $prop$ $D$ $times$ concentration gradient. Flavor moves faster when it's more mobile ($D$, below) and when it's more concentrated.]
+
 Diffusion rate is governed by the _Stokes-Einstein equation_:
 
 $ D = (k_B T) / (6 pi eta r) $
@@ -28,9 +32,21 @@ The relevant parameters are:
   - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further $250%$ increase in diffusion rate.
   - Overall, the diffusion rate in water (and thus, in almost all foods) increases by about $350%$ (4.5x) from room temperature to boiling.
 
-/ Molecule size: Salt and sugar are tiny and can move a few millimeters per hour. Most other flavor molecules are way too big to move anywhere beyond the surface. This is why marinades only flavor the very outside of meat.
+  #todo[Fridge is about 1.7$times$ slower than room temperature. Gentle next to chemical reactions, which speed up roughly 100$times$ over the same range.]
 
-/ Surface area: Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
+/ Molecule size: $r$ is molecule radius in meters. Salt and sugar are tiny and can move a few millimeters per hour. Most other flavor molecules are way too big to move anywhere beyond the surface. This is why marinades only flavor the very outside of meat.
+
+  #todo[Rewrite: $D prop 1 slash r$ and radius grows only with the cube root of mass, so size is a weak effect (8$times$ heavier is only 2$times$ slower). Salt beats sugar somewhat; most aromatics aren't dramatically bigger. Move "few millimeters per hour" and the marinade claim to Distance and the payoff.]
+
+/ Distance: #todo[Penetration depth grows with $sqrt(D t)$, so time grows with distance squared: salt goes a millimeter or two in an hour but only about a centimeter in a day. Halving thickness cuts time 4$times$.]
+
+  Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
+
+/ Concentration: #todo[From Fick's law. Salt is used at high concentration (strong gradient); aromatics are present in tiny amounts (weak gradient).]
+
+/ Solubility: #todo[Water-soluble molecules (salt, sugar, acid, glutamate) travel through food; fat-soluble aromatics (garlic, herbs, many spices) don't travel through watery meat. Optionally point to blooming in oil under Fat in @sec-other-controls.]
+
+#todo[Payoff: salt wins on every lever (water-soluble, concentrated, small), most other flavors lose on concentration and solubility, not size. So season the inside with salt or salty liquids (soy, fish sauce), treat aromatics as surface flavor or sauce, and cut thinner rather than marinate longer.]
 
 == Salt <sec-salt>
 
