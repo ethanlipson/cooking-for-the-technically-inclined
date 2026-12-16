@@ -29,7 +29,7 @@ Crucially, note that oil and fat stay liquid past $212 degree$F and enhance brow
 
 == Managing Water Content <sec-water>
 
-The primary vector for water to enter your cooking environment is in the food itself: most foods are mostly water, with steak at \~75% and onions at \~89%. Cells will contract and expel water once heated, slowing browning. Broadly, we have two solutions:
+The primary vector for water to enter your cooking environment is in the food itself: most foods are mostly water, with steak at \~75% and onions at \~89%. Cells will contract and expel water once heated, slowing browning. We have a few solutions:
 
 / Boil off the water: The first option is to cook for long enough that the food stops releasing water and the remainder boils off. This is usually fine when you have a lot of particulate matter to brown, like diced vegetables or ground meat.
 

@@ -23,7 +23,7 @@ Killing bacteria with heat isn't just about temperature, it's about temperature 
 
 $ integral_(t_0)^(t_1) log_10(r(T(t))) dif t <= -7 $
 
-at each point where bacteria may be present, where $T(t)$ is the temperature at time $t$ and $r(T)$ is the fraction of bacteria that survive one unit of time at temperature $T$. $165 degree$F achieves this reduction instantly, while $160 degree$F achieves it in a few seconds. When accounting for carryover cooking, we can usually pull at $155 degree$F or even $150 degree$F for larger cuts.
+at each point where bacteria may be present, where $T(t)$ is the temperature at time $t$ and $r(T)$ is the fraction of bacteria that survive one unit of time at temperature $T$. $165 degree$F achieves this reduction instantly, while $160 degree$F achieves it in about 15 seconds. When accounting for carryover cooking, we can usually pull at $155 degree$F or even $150 degree$F for larger cuts.
 
 Bacteria are typically only present on the surface of red meat, so it's ok to cook steaks to medium rare. Since ground meat has the outside now on the inside, it should be thoroughly cooked. Poultry also can have bacteria inside, so it should be fully cooked too.
 
