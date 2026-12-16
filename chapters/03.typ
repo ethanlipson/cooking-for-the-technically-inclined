@@ -6,18 +6,11 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
 
 == How Flavor Moves <sec-flavor-movement>
 
-#wrap-fig(
-  [#figure(
-    image("../images/cucumbers-brine.jpg", width: 2.2in, height: 1.47in, fit: "cover"),
-    caption: [Salted cucumbers sitting in water that salt drew out of them.],
-  ) <fig-cucumbers-brine>],
-)[
-  In the presence of water, all flavor molecules undergo two physical processes: _osmosis_ and _diffusion_.
+In the presence of water, all flavor molecules undergo two physical processes: _osmosis_ and _diffusion_.
 
-  === Diffusion
+=== Diffusion
 
-  Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water. Its rate is proportional to the concentration gradient; in other words, molecules will always move to equalize a flavor imbalance, and they'll move faster if the difference is greater.
-]
+Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water. Its rate is proportional to the concentration gradient; in other words, molecules will always move to equalize a flavor imbalance, and they'll move faster if the difference is greater.
 
 The relevant parameters are:
 
@@ -45,13 +38,20 @@ The relevant parameters are:
   - $r$ is molecule radius in meters. Large $r$ increases drag.
 ]
 
-=== Osmosis
+#wrap-fig(
+  [#figure(
+    image("../images/cucumbers-brine.jpg", width: 2.2in, height: 1.47in, fit: "cover"),
+    caption: [Salted cucumbers sitting in water that salt drew out of them.],
+  ) <fig-cucumbers-brine>],
+)[
+  === Osmosis
 
-Most water in foods is inside cells, but their membranes don't let particles past, so water instead migrates out of the cells to neutralize the concentration gradient.
+  Most water in foods is inside cells, but their membranes don't let particles past, so water instead migrates out of the cells to neutralize the concentration gradient.
 
-The rate of osmosis is proportional to particle count. Salt (and sugar to an extent) are light molecules, so they induce osmosis far more readily than other spices or aromatics.
+  The rate of osmosis is proportional to particle count. Salt (and sugar to an extent) are light molecules, so they induce osmosis far more readily than other spices or aromatics.
 
-Osmosis occurs in both directions. Outward motion can be observed when salting vegetables or sugar drawing out moisture in fruit preserves. Inward motion can be observed when re-crisping wilted vegetables by leaving them in a bowl of water, since the cells have some salt.
+  Osmosis occurs in both directions. Outward motion can be observed when salting vegetables or sugar drawing out moisture in fruit preserves. Inward motion can be observed when re-crisping wilted vegetables by leaving them in a bowl of water, since the cells have some salt.
+]
 
 == Salt <sec-salt>
 
