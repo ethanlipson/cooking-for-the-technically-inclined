@@ -85,6 +85,10 @@ _This is an extremely broad recipe archetype. Everything can be changed. The onl
 
 _We add the wine late since acid slows down the softening of vegetables._
 
+== Pressure Cooker Chicken Stock
+
+#adapted-from("Chris Young", "https://chrisyoungcooks.com/pressure-roast-chicken-stock/")
+
 #figure(
   kind: image,
   placement: none, // Last in the chapter; floating could drop it below the next heading.
