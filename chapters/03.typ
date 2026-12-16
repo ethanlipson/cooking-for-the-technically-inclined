@@ -16,9 +16,9 @@ The relevant parameters are:
 
 / Concentration: Flavor migration speed grows with concentration gradient strength. If you double the amount of salt in your marinade, you'll double the salt that moves into your food.
 
-/ Distance: Diffusion time grows with thickness squared.#footnote[We can understand this by modeling the behavior of a particle as a random walk. The Central Limit Theorem tells us that, if we model the movement of a particle as a bunch of forward vs. backward steps, then its position at time $t$ will be proportional to $sqrt(t)$. Reparametrizing, to reach distance $d$ we must wait a time proportional to $d^2$.] In particular, food cut twice as thick will take four times as long to uniformly season.
+/ Distance: Diffusion time grows with thickness squared.#footnote[We can understand this by modeling the behavior of a particle as a random walk. The Central Limit Theorem tells us that, if we model the movement of a particle as a bunch of forward vs. backward steps, then its typical distance at time $t$ will be proportional to $sqrt(t)$. Reparametrizing, to reach distance $d$ we must wait a time proportional to $d^2$.] In particular, food cut twice as thick will take four times as long to uniformly season.
 
-/ Surface area: Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
+/ Surface area: Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should slice the food thinly beforehand.
 
 / Solubility: Many flavors more readily dissolve in either water or fat. For example, capsaicin (which creates the spiciness sensation) is fat-soluble and hydrophobic, which is why chili oil is a thing. Further, water-based spicy rubs don't work as well as oil-based ones do.#footnote[Hot sauce, an aqueous solution of capsaicin, still works because our tongues detect it in low concentrations.]
 
@@ -31,8 +31,8 @@ The relevant parameters are:
 
   $ D = (k_B T) / (6 pi eta r) $
 
-  - $T$ is absolute temperature in kelvins. Raising water from room temperature to boiling gives a change of $373/294$ = 1.27#sym.times change in diffusion rate directly due to temperature.
-  - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further 3.5#sym.times change in diffusion rate.
+  - $T$ is absolute temperature in kelvins. Raising water from room temperature to boiling gives a change of $373/294$ = 1.27#sym.times change in diffusion coefficient directly due to temperature.
+  - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further 3.5#sym.times change in diffusion coefficient.
   - $r$ is molecule radius in meters. Large $r$ increases drag.
 ]
 
@@ -44,7 +44,7 @@ The relevant parameters are:
 )[
   === Osmosis
 
-  Most water in foods is inside cells, but their membranes don't let particles past, so water instead migrates out of the cells to neutralize the concentration gradient. For the purposes of cooking, only salt and sugar induce osmosis, and salt much more strongly. Note that osmosis can occur both into and out of cells, since they're very slightly salty by default.
+  Most water in foods is inside cells, but their membranes don't let dissolved particles past, so water instead migrates out of the cells to neutralize the concentration gradient. For the purposes of cooking, only salt and sugar induce osmosis, and salt much more strongly. Note that osmosis can occur both into and out of cells, since they're very slightly salty by default.
 ]
 
 == The Controls <sec-controls>
@@ -70,9 +70,9 @@ The relevant parameters are:
     caption: [When to salt.],
   ) <tbl-when-to-salt>
 
-  Salt will draw moisture out of meat initially, but over hours the saltwater formed by the new surface water will be reabsorbed and loosen the protein structure, holding more water in the interior. This is called _brining_ and is a common technique for keeping chicken breast juicy. Since surface water is undesirable for browning meat, this means you should either salt immediately before cooking or at least 1 hour beforehand, dabbing off any surface water in any case.
+  Salt will draw moisture out of meat initially, but over hours the saltwater formed by the new surface water will be reabsorbed and loosen the protein structure, holding more water in the interior. This is called _dry brining_ and is a common technique for keeping chicken breast juicy. Since surface water is undesirable for browning meat, this means you should either salt immediately before cooking or at least 45 minutes beforehand, dabbing off any surface water in any case.
 
-  For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. To undo limpness after sitting in the fridge for a while, place the vegetables in a bowl of unsalted water. Since the interior of the vegetable has some salt, the surrounding water will be absorbed and keep your vegetables crisp.
+  For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. To undo limpness after sitting in the fridge for a while, place the vegetables in a bowl of unsalted water. Since the interior of the vegetable has some salt, the surrounding water will be absorbed and restore crispness.
 
 / Acid: Acid is criminally underutilized by home cooks. Dishes that taste flat often just need a hit of acid. The best options depend on cuisine, but the most commonly used options are vinegars and citrus. I emphasize that your goal isn't necessarily to add acid until the food literally tastes sour; just add it a few drops at a time until the food feels more "alive".
 
