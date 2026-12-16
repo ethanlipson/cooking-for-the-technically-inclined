@@ -49,7 +49,7 @@ I use all of these regularly, with a period of at most 15 meals. They're ordered
 
 #bullet-group(
   [Salt],
-)[Coarse kosher salt#footnote[Diamond Crystal has about half the density as Morton. Be careful!]][Flaky salt]
+)[Coarse kosher salt#footnote[Diamond Crystal is about half as dense as Morton. Be careful!]][Flaky salt]
 #bullet-group([Acids])[Rice vinegar][Lemons][Balsamic vinegar][Red wine vinegar][Pickled onions]
 #bullet-group([Umami])[Tomato paste][Soy sauce][Parmesan][Dried mushrooms][Oyster sauce][Anchovies][MSG]
 #bullet-group([Fats])[Extra-virgin olive oil][Butter][Neutral oil][Toasted sesame oil]
