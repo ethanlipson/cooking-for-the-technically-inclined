@@ -107,4 +107,4 @@ _The pressure cooking speeds up the diffusion of chicken and vegetable flavor in
 
 _Shredding the chicken increases surface area and therefore the rate of diffusion (see @sec-flavor-movement)._
 
-_The tomato paste adds umami which would otherwise be absent (see @sec-other-controls)._
+_The tomato paste adds umami which would otherwise be absent (see @sec-controls)._
