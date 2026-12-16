@@ -87,7 +87,7 @@ _We add the wine late since acid slows down the softening of vegetables._
 
 #figure(
   kind: image,
-  placement: none, // Last in the chapter; floating could drop it below the next heading.
+  placement: none, // Pinned; floating could drop it below the next heading or into Appendix A.
   photo-row(
     height: 2in,
     ("../images/coq-au-vin.jpg", [Coq au vin]),
