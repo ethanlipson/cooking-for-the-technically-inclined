@@ -96,8 +96,10 @@
 // A side note: tinted box with a "Note" label.
 //   #note[When browning in batches, ...]
 //   #note(title: [Tip])[...]
-#let note(title: [Note], body) = block(
+// Pass breakable: false to keep a note (e.g. one holding a figure) on one page.
+#let note(title: [Note], breakable: true, body) = block(
   width: 100%,
+  breakable: breakable,
   fill: luma(245),
   stroke: (left: 2.5pt + luma(150)),
   inset: (x: 12pt, y: 9pt),
