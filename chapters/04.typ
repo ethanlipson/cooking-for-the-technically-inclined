@@ -82,7 +82,7 @@ Pasta boxes instruct you to boil rather than simmer since the introduction of th
   ) <fig-steamed-broccoli>],
   align: left,
 )[
-  Boiling can leech flavor and nutrients from vegetables, so these days I prefer steaming. It keeps vegetables crisp and brightly colored, so there's really no downside. You can get one of those adjustable steamer baskets, but I've been fine without one.
+  Boiling can leach flavor and nutrients from vegetables (see @sec-flavor-movement), so these days I prefer steaming. It keeps vegetables crisp and brightly colored, so there's really no downside. You can get one of those adjustable steamer baskets, but I've been fine without one.
 
   == Frying
 
