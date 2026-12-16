@@ -37,7 +37,7 @@ Bacteria are typically only present on the surface of red meat, so it's ok to co
     table.header([*Food*], [*Bacteria location*], [*Safe when*]),
     table.hline(stroke: 0.5pt),
     [Whole cuts of beef, lamb], [Surface only], [Surface is seared; any doneness inside],
-    [Pork], [Mostly surface], [$140 degree$F--$145 degree$F],
+    [Pork], [Mostly surface], [$140 en 145 degree$F],
     [Ground meat], [Throughout], [$160 degree$F, or medium rare if freshly ground at home and cooked right away],
     [Poultry], [Throughout], [$165 degree$F, or about $150 degree$F held for a few minutes],
     table.hline(),
