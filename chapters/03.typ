@@ -2,7 +2,7 @@
 
 = Salt, Flavor, and Spices
 
-A solid handle on flavor lets you completely transform a dish, and herbs, spices, salt, fat, and acid are your most easily accessible levers. Salt in particular is widely misunderstood; it doesn't just make food salty, it makes it taste more intense. In fact, the primary deficiency of most home-cooked food is undersalting, which is great because it's easy to remedy!
+A solid handle on flavor lets you completely transform a dish, and herbs, spices, salt, fat, and acid are your most easily accessible levers.
 
 == How Flavor Moves <sec-flavor-movement>
 
@@ -55,26 +55,28 @@ The relevant parameters are:
 
 == The Controls <sec-controls>
 
-/ Salt: For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. Salt also draws out moisture from meat, but the water (with the newly added salt) is eventually reabsorbed after a few hours, so the meat stays juicy.
+/ Salt: Salt is widely misunderstood; it doesn't just make food salty, it makes it taste more intense. In fact, the primary deficiency of most home-cooked food is undersalting, which is great because it's easy to remedy!
 
-#figure(
-  table(
-    columns: 3,
-    align: left,
-    stroke: none,
-    inset: (x: 6pt, y: 4pt),
-    table.hline(),
-    table.header([*Goal*], [*When to salt*], [*Why*]),
-    table.hline(stroke: 0.5pt),
-    [Crisp vegetables], [Right before serving], [No time to draw water out],
-    [Drained, pliable vegetables], [Ahead, then drain], [Water leaves before the dish],
-    [Softened vegetables], [Early], [Speeds up sweating],
-    [Brined meat], [45+ min ahead (overnight is best)], [Seasons inside; surface dries],
-    [Unbrined meat], [Right before cooking], [No time for water to reach the surface],
-    table.hline(),
-  ),
-  caption: [When to salt.],
-) <tbl-when-to-salt>
+  #figure(
+    table(
+      columns: 3,
+      align: left,
+      stroke: none,
+      inset: (x: 6pt, y: 4pt),
+      table.hline(),
+      table.header([*Goal*], [*When to salt*], [*Why*]),
+      table.hline(stroke: 0.5pt),
+      [Crisp vegetables], [Right before serving], [No time to draw water out],
+      [Drained, pliable vegetables], [Ahead, then drain], [Water leaves before the dish],
+      [Softened vegetables], [Early], [Speeds up sweating],
+      [Brined meat], [45+ min ahead (overnight is best)], [Seasons inside; surface dries],
+      [Unbrined meat], [Right before cooking], [No time for water to reach the surface],
+      table.hline(),
+    ),
+    caption: [When to salt.],
+  ) <tbl-when-to-salt>
+
+  For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. Salt also draws out moisture from meat, but the water (with the newly added salt) is eventually reabsorbed after a few hours, so the meat stays juicy.
 
 / Acid: Acid is criminally underutilized by home cooks. Dishes that taste flat often just need a hit of acid. The best options depend on cuisine, but the most commonly used options are vinegars and citrus. I emphasize that your goal isn't necessarily to add acid until the food literally tastes sour; just add it a few drops at a time until the food feels more "alive".
 
