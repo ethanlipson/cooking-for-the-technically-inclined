@@ -65,11 +65,12 @@ The primary vector for water to enter your cooking environment is in the food it
 
 / Preheat the pan: Preheating for a couple minutes ensures your food starts getting a good sear right away, even on a strong stove. It can boil off enough extra water and create enough extra browning to make a substantial difference. For weak stoves, it's absolutely necessary for getting a good crust.
 
-  #note[
+  #note(breakable: false)[
     The equilibrium temperature for an empty pan on heat is way higher than that of one with food in it. Don't preheat your pan for too long.
 
     #figure(
       pan-temp(),
+      placement: none, // Stay inside the note, under its text.
       caption: [Pan temperature over time. The equilibrium with food in the pan is lower than without.],
     ) <fig-pan-temp>
   ]
