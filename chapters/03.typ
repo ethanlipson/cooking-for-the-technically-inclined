@@ -82,7 +82,7 @@ The relevant parameters are:
 
 / Sweetness: This one is pretty easy to control by just adding sugar. A nutritionally insignificant amount can go a long way, like just a tablespoon in a big pot of tomato sauce. Sweetness can also neutralize bitterness.
 
-/ Umami: Most people haven't tasted isolated umami, so it's tough to identify. Pure MSG itself just tastes like sour salt. The strongest sources of umami I've identified, in order, are chicken fond, bottarga, and parmesan cheese. Sample one of these and try to ignore any distinct chickeny/fishy/cheesy notes. It really is a sensation distinct from aroma or the other flavors, best described in English as "savory".
+/ Umami: Most people haven't tasted isolated umami, so it's tough to identify. Pure MSG itself just tastes like sour salt. The strongest sources of umami I've identified, in order, are chicken fond, Doritos, bottarga, and parmesan cheese. Sample one of these and try to ignore any distinct chickeny/cheesy/fishy notes, and in particular focus on the tingling sensation on your tongue. It really is a sensation distinct from aroma or the other flavors, best described in English as "savory".
 
 / Herbs and Spices: Herbs and spices can entirely change the profile of a dish. In the words of Adam Ragusea, if you can't travel, cook! Spices will take you there.
 
