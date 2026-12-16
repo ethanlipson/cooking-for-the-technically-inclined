@@ -15,10 +15,22 @@ A solid handle on flavor lets you completely transform a dish, and herbs, spices
   In the presence of water, all flavor molecules undergo two physical processes: _osmosis_ and _diffusion_.
 
   - Osmosis is the tendency of water to neutralize concentration gradients, so flavoring the outside of an ingredient will pull water outward to dilute it.
-  - Diffusion is the tendency of molecules to slowly spread out. In this case, spreading out means working their way into food.
+  - Diffusion is the tendency of molecules to slowly spread out. It both moves flavor molecules into food and lets them migrate out of food into the surrounding water.
 ]
 
-#todo[Intro line for this section. Then: diffusion works in both directions (into food for salt and marinades, out of food for stock and boiled vegetables); more surface area and higher temperatures speed it up. Optionally: like heat in @sec-heat-flow, the time grows with thickness squared.]
+Diffusion rate is governed by the _Stokes-Einstein equation_:
+
+$ D = (k_B T) / (6 pi eta r) $
+
+The relevant parameters are:
+
+/ Temperature: $T$ is absolute temperature in Kelvin. Raising water from room temperature to boiling gives a change of $373/294 - 1 = 26.8%$ increase in diffusion rate directly due to temperature.
+  - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further $250%$ increase in diffusion rate.
+  - Overall, the diffusion rate in water (and thus, in almost all foods) increases by about $350%$ (4.5x) from room temperature to boiling.
+
+/ Molecule size: Salt and sugar are tiny and can move a few millimeters per hour. Most other flavor molecules are way too big to move anywhere beyond the surface. This is why marinades only flavor the very outside of meat.
+
+/ Surface area: Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
 
 == Salt <sec-salt>
 
