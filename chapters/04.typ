@@ -58,7 +58,7 @@ Now that you understand the basics, it's time to cover all the ways we can actua
 
   === Pressure Cooking <sec-pressure-cooking>
 
-  The idea with pressure cooking is that by sealing in steam from boiling water, we can increase the pressure and thus temperature by Gay-Lussac's law. Reaction rate increases with temperature via the Arrhenius equation, so even a modest increase in temperature can really speed up braising. For instance, a 15 psi pressure cooker can speed up braising, stock making, or bean cooking by 4x!
+  The idea with pressure cooking is that by sealing in steam from boiling water, we can increase the pressure and thus temperature by Gay-Lussac's law. Reaction rate increases with temperature via the Arrhenius equation, so even a modest increase in temperature can really speed up braising. For instance, a 15 psi pressure cooker can speed up braising, stock making, or bean cooking by 4#sym.times!
 ]
 
 == Boiling
@@ -82,7 +82,7 @@ Pasta boxes instruct you to boil rather than simmer since the introduction of th
   ) <fig-steamed-broccoli>],
   align: left,
 )[
-  Boiling can leech flavor and nutrients from vegetables, so these days I prefer steaming. It keeps vegetables crisp and brightly colored, so there's really no downside. You can get one of those #link("https://www.amazon.com/s?k=adjustable+steamer+basket")[adjustable steamer baskets], but I've been fine without one.
+  Boiling can leech flavor and nutrients from vegetables, so these days I prefer steaming. It keeps vegetables crisp and brightly colored, so there's really no downside. You can get one of those adjustable steamer baskets, but I've been fine without one.
 
   == Frying
 
