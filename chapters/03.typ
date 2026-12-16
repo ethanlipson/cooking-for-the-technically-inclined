@@ -27,27 +27,27 @@ The relevant parameters are:
 
 / Temperature: Temperature both moves particles faster and "lubricates" their interaction, letting them slide past each other. Overall, the diffusion rate in water (and thus, in almost all foods) increases by about $350%$ (4.5x) from room temperature to boiling.
 
-/ Molecule size: There's simply less space for large molecules to move through.
-
 / Concentration: Flavor migration speed grows with concentration gradient strength. If you double the amount of salt in your marinade, you'll double the salt penetration rate.
 
-/ Distance: Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
+/ Distance: Diffusion time grows with thickness squared.#footnote[We can understand this by modeling the behavior of a particle as a random walk. If the probability of moving distance $x$ is $P$, then the probability of doing that twice in a row ($2x$) is $P^2$.] In particular, food cut twice as thick will take four times as long to uniformly season.
 
-/ Solubility: Many flavors more readily dissolve in either water or fat. For example, capsaicin (which creates the spiciness sensation) is fat-soluble and hydrophobic, which is why chili oil is a thing. Further, water-based spicy rubes don't work, but oil-based ones do.
+/ Surface area: Especially since most flavorings only reach the surface, absorption is essentially proportional to surface area. This is why when marinating or velveting, you should thinly slice the marinatee beforehand.
+
+/ Solubility: Many flavors more readily dissolve in either water or fat. For example, capsaicin (which creates the spiciness sensation) is fat-soluble and hydrophobic, which is why chili oil is a thing. Further, water-based spicy rubs don't work as well as oil-based ones do.#footnote[Hot sauce, an aqueous solution of capsaicin, still works because our tongues detect it in low concentrations.]
 
 #note(title: [The Math])[
-  Diffusion rate is governed by the _Stokes-Einstein equation_:
+  Diffusive flux is governed by _Fick's law_:
+
+  $ J = -D (partial c)/(partial x) $
+
+  where $D$ is diffusion rate, $c$ is concentration, and $x$ is distance. Diffusion rate is in turn governed by the _Stokes-Einstein equation_:
 
   $ D = (k_B T) / (6 pi eta r) $
 
-  - $T$ is absolute temperature in Kelvin. Raising water from room temperature to boiling gives a change of $373/294 - 1 = 26.8%$ increase in diffusion rate directly due to temperature.
-  - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further $250%$ increase in diffusion rate.
-  - $r$ is molecule radius in meters.
+  - $T$ is absolute temperature in Kelvin. Raising water from room temperature to boiling gives a change of $373/294$ = 1.27#sym.times change in diffusion rate directly due to temperature.
+  - Heat reduces viscosity $eta$, which accounts for most of the change. Room temperature to boiling reduces water's viscosity from $1.00$ to $0.28$ mPa $dot$ s, leading to a further 3.5#sym.times change in diffusion rate.
+  - $r$ is molecule radius in meters. Large $r$ increases drag.
 ]
-
-=== Why Marinades Stay on the Surface
-
-Most other flavor molecules are way too big to move anywhere beyond the surface. This is why marinades only flavor the very outside of meat.
 
 == Salt <sec-salt>
 
