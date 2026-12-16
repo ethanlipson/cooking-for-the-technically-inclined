@@ -38,7 +38,7 @@
 )
 
 #let doc(body) = {
-  set document(title: "Cooking, for the Technically Inclined")
+  set document(title: "Cooking, for the Technically Inclined", author: "Ethan Lipson")
   set page(paper: "us-letter", margin: (x: 1.1in, y: 1in), numbering: "1")
   set text(font: "Libertinus Serif", size: 11pt)
   set par(justify: true, leading: 0.65em)
