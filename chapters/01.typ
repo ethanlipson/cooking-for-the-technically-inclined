@@ -42,7 +42,7 @@ The primary vector for water to enter your cooking environment is in the food it
   caption: [Ground beef before and after the water is evaporated. It only starts browning once the water is gone.],
 ) <fig-ground-beef>
 
-/ Don't let water accumulate: Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be tricker but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed. This is what's meant by *crowding the pan*.
+/ Don't let water accumulate: Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be trickier but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed. This is what's meant by *crowding the pan*.
 
   To avoid crowding the pan, you may need to cook in batches. It can be tedious, and you'll need to calibrate to the limits of your stove, but it's worth it. It's worth noting that unless you're cooking something like a steak where the meat is the centerpiece, you don't need complete browning. Partial browning is sufficient.
 

@@ -55,7 +55,7 @@ Thinking about balance and contrast might sound like an artisanal culinary schoo
 
 / Temperature: Temperature is often overlooked and the biggest reason why DoorDash meals are lower quality than what you get at the restaurant. It's harder to achieve in home cooking since there are fewer opportunities for it, but things as small as a dollop of refrigerated crème fraîche on soup or tossing a salad in the fridge create variety.
 
-/ Fresh vs. Cooked: Related but distinct from the rich vs. bright dichotomy, long-cooked dishes can lose some freshness. As an example, try fries tomatoes straight from the jar vs after simmering for twenty minutes. Some raw scallions/ginger or fresh herbs can wake up long-simmered stew.
+/ Fresh vs. Cooked: Related but distinct from the rich vs. bright dichotomy, long-cooked dishes can lose some freshness. As an example, try tomatoes straight from the can vs after simmering for twenty minutes. Some raw scallions/ginger or fresh herbs can wake up long-simmered stew.
 
 / Color and Presentation: As tired as I am of hearing "you eat with your eyes first", it really is true. Green lentils in a red tomato sauce look unappetizing, and that has a highly nontrivial effect on your enjoyment of the food. This is related to the freshness point above, since fresh food is typically brighter and higher saturation (in the sense of HSV).
 

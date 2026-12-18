@@ -8,6 +8,7 @@
 When you apply heat to any food, it travels from surface to core. Depending on the scale and temperature, this can create a visible _temperature gradient_:
 
 #figure(
+  placement: none, // Pinned: the sentence above ends in a colon that introduces it.
   image("../images/steak-gradient.jpg", width: 70%),
   caption: [A rare ribeye cut open: a thin grey band under the crust, shading to red at the center.],
 ) <fig-steak-gradient>
