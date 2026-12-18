@@ -5,7 +5,7 @@
 
 These recipes are intentionally imprecise because they're not procedures to follow. Rather, they each illustrate techniques discussed in this text. Every measurement here can and should be eyeballed.
 
-== Post-Service Pasta
+== Post-Service Pasta <sec-recipe-pasta>
 
 #adapted-from("Adam Byatt", "https://www.youtube.com/watch?v=ApSjvI6vFf4")
 
@@ -25,7 +25,7 @@ Form into roughly 30~g balls on a baking sheet, then brown in a $450 degree$F ov
 
 _We use high heat when roasting since the balls are small, so we don't have much time to brown the outside before the inside is cooked (see @sec-heat-flow)_.
 
-== Silky Mac and Cheese
+== Silky Mac and Cheese <sec-recipe-mac>
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=KcM_MZoJWOo")
 
@@ -43,10 +43,10 @@ To achieve a crispy top, you can either toast some breadcrumbs in butter or put 
     ("../images/swedish-meatballs.jpg", [Swedish meatballs]),
     ("../images/mac-and-cheese-citrate.jpg", [Mac and cheese]),
   ),
-  caption: [Sample recipes.],
+  caption: [Sample recipes from Sections #ref(<sec-recipe-pasta>, supplement: none)#sym.dash.en#ref(<sec-recipe-mac>, supplement: none).],
 ) <fig-recipes-1>
 
-== Coq au Vin, Simplified
+== Coq au Vin, Simplified <sec-recipe-coq>
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=Lloo1Ksr3ms")
 
@@ -75,7 +75,7 @@ _Oyster sauce and shaoxing wine are critical for achieving the classic Chinese-A
 
 _When sautéing the beef, let it sit for the first minute so it can develop some crust. Brown in batches to get more browning (see @thm-crowding)._
 
-== Vegetable Soup
+== Vegetable Soup <sec-recipe-soup>
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=21ofoREnXbM")
 
@@ -94,7 +94,7 @@ _We add the wine late since acid slows down the softening of vegetables._
     ("../images/beef-and-broccoli.jpg", [Beef and broccoli]),
     ("../images/vegetable-soup.jpg", [Vegetable soup]),
   ),
-  caption: [Sample recipes.],
+  caption: [Sample recipes from Sections #ref(<sec-recipe-coq>, supplement: none)#sym.dash.en#ref(<sec-recipe-soup>, supplement: none).],
 ) <fig-recipes-2>
 
 == Pressure Cooker Chicken Stock
