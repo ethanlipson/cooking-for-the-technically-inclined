@@ -26,7 +26,7 @@ Here, I present the most typical dish structures. You should understand each com
     ("../images/plate-salmon.jpg", [Protein, vegetable, and starch]),
     ("../images/curry-rice.jpg", [Saucy dish with starch]),
   ),
-  caption: [Two of the most common dish structures.],
+  caption: [Common dish structures.],
 ) <fig-structures-1>
 
 / Stir-Fry: Protein and vegetables cooked over high heat, usually with some kind of sauce. The sauce may be light enough so that you don't immediately notice it, like in Pad Thai, but it's almost always there.
@@ -42,7 +42,7 @@ Here, I present the most typical dish structures. You should understand each com
     ("../images/noodle-soup.jpg", [Soup]),
     ("../images/salad-bowl.jpg", [Salad]),
   ),
-  caption: [More dish structures.],
+  caption: [More common dish structures.],
 ) <fig-structures-2>
 
 == Balance and Contrast <sec-balance>
