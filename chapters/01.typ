@@ -17,9 +17,9 @@ Browning is an essential component of flavor. It separates beautifully crusted s
   caption: [Two steaks: one with no crust to speak of, one deeply browned.],
 ) <fig-steaks>
 
-== The Maillard Reaction <sec-maillard>
+== The Maillard reaction <sec-maillard>
 
-The _Maillard Reaction_ describes a family of chemical reactions between amino acids and sugars found in plenty of foods including vegetables, meat, rice, et cetera; basically, all foods. They occur starting around $250 degree$F, but any kindergarten readers may recall that water boils at $212 degree$F. Thus, _water can't get hotter than $212 degree$F_, which means *water inhibits browning*.
+The _Maillard reaction_ describes a family of chemical reactions between amino acids and sugars found in plenty of foods including vegetables, meat, rice, et cetera; basically, all foods. They occur starting around $250 degree$F, but any kindergarten readers may recall that water boils at $212 degree$F. Thus, _water can't get hotter than $212 degree$F_, which means *water inhibits browning*.
 
 This is extremely important to understand and affects nearly every meal you make. When cooking resources tell you to pat your steaks dry, boil off water, or remove excess marinade, it's because of this concern. If proper care for the above isn't taken, though you may be left with a good meal, it will be substantially less flavorful.
 

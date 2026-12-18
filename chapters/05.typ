@@ -64,11 +64,11 @@ Thinking about balance and contrast might sound like an artisanal culinary schoo
 === Pan sauces <sec-pan-sauces>
 
 A _pan sauce_ is one that comes together quickly while your seared meat is resting after removal from the pan. They almost always follow this procedure:
-- Remove meat and drain off some fat if there's a lot
-- Sauté brunoised shallots, along with any other flavorings like capers or anchovies
-- Deglaze the meat fond with wine or some other alcohol, then reduce to _au sec_ (a glaze)
-- Add broth or some other flavorful liquid, and reduce
-- Finish with butter, fresh herbs, and acidity. The butter should be stirred in off the heat so it doesn't split
+- Remove meat and drain off some fat if there's a lot.
+- Sauté brunoised shallots, along with any other flavorings like capers or anchovies.
+- Deglaze the meat fond with wine or some other alcohol, then reduce to _au sec_ (a glaze).
+- Add broth or some other flavorful liquid, and reduce.
+- Finish with butter, fresh herbs, and acidity. The butter should be stirred in off the heat so it doesn't split.
 
 #figure(
   table(
