@@ -108,7 +108,7 @@ Microwaves (that is, the literal waves) bounce around the inside of the chamber 
 
 === Even Heating
 
-Due to the reflecting boundary conditions, microwaves will form standing waves leading to hot and cold spots in your food. If you want to heat your food without intervention, you'll need to rely on diffusion to even out the heat. You can achieve this by using the _cook power_ setting: by setting it to 50% with a lengthened cook time, it'll alternate between full power and zero cooking with a 50% split. Of course other percentages work, I usually just find 50% is sufficient.
+Due to the reflecting boundary conditions, microwaves will form standing waves leading to hot and cold spots in your food. If you want to heat your food without intervention, you'll need to rely on diffusion to even out the heat. You can achieve this by using the _cook power_ setting: by setting it to 50% with a lengthened cook time, it'll alternate between full power and zero cooking with a 50% split. Of course, other percentages work; I usually just find 50% is sufficient.
 
 Ice also absorbs microwaves much less readily than water, so once a little ice melts you'll get hot spots at those melted points. You should use low power for this too.
 

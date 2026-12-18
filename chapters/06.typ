@@ -50,7 +50,7 @@ To achieve a crispy top, you can either toast some breadcrumbs in butter or put 
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=Lloo1Ksr3ms")
 
-Cut 12~oz slab bacon into lardons and fry on medium heat for about \~20~min or until crispy. Remove the lardons, then dust $6 en 8$ chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, add some chopped dried mushrooms for flavor. Simmer for about 45~min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
+Cut 12~oz slab bacon into lardons and fry on medium heat for about 20~min or until crispy. Remove the lardons, then dust $6 en 8$ chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, and add some chopped dried mushrooms for flavor. Simmer for about 45~min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
 
 _If you can't find slab bacon, use salt pork instead. Don't adjust salt until the end, since tons of salt will diffuse out of the pork (see @sec-flavor-movement). If you can't find salt pork, just use regular bacon._
 
@@ -81,7 +81,7 @@ _When sautéing the beef, let it sit for the first minute so it can develop some
 
 French an onion and medium-dice a carrot, then boil them in a quart of water for maybe 20 minutes. Cut an heirloom tomato or a handful of cherry tomatoes into large chunks, then throw them in for an additional 10 minutes. Pour in a few glugs of white wine (maybe 1 cup), then cut up a leafy green like chard and throw it in. Finish with salt and some fresh herb, and if the white wine didn't contribute enough acidity, some fresh lemon juice too. Serve with olive oil at the table.
 
-_This is an extremely broad recipe archetype. Everything can be changed. The only important constant is the presence of some form of onion, since they create a delicious broth._
+_This is an extremely broad recipe archetype. Everything can be changed. The only important constant is the presence of some form of onion, since it creates a delicious broth._
 
 _We add the wine late since acid slows down the softening of vegetables._
 
@@ -101,7 +101,7 @@ _We add the wine late since acid slows down the softening of vegetables._
 
 #adapted-from("Chris Young", "https://chrisyoungcooks.com/pressure-roast-chicken-stock/")
 
-In a pressure cooker, sauté a carrot and half an onion in oil/schmaltz on medium high until the onion just starts to brown, then toss in two roughly chopped garlic cloves for maybe \~30~s (they shouldn't brown). Make a little well and squeeze in \~1~tbsp tomato paste, stirring constantly in the well until the fond turns brick red. Immediately deglaze with 2 quarts of water (see @sec-fond), then add a shredded rotisserie chicken. Pressure cook on high for 1 hour with a natural release. Strain out the solids, pushing them through a sieve to extract all the broth, then defat after chilling overnight.
+In a pressure cooker, sauté a carrot and half an onion in oil/schmaltz on medium high until the onion just starts to brown, then toss in two roughly chopped garlic cloves for maybe 30~s (they shouldn't brown). Make a little well and squeeze in \~1~tbsp tomato paste, stirring constantly in the well until the fond turns brick red. Immediately deglaze with 2 quarts of water (see @sec-fond), then add a shredded rotisserie chicken. Pressure cook on high for 1 hour with a natural release. Strain out the solids, pushing them through a sieve to extract all the broth, then defat after chilling overnight.
 
 _The pressure cooking speeds up the extraction of chicken and vegetable flavor into the water by 4#sym.times (see @sec-pressure-cooking)._
 

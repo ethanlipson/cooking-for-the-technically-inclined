@@ -55,7 +55,7 @@ Thinking about balance and contrast might sound like an artisanal culinary schoo
 
 / Temperature: Temperature is often overlooked and the biggest reason why DoorDash meals are lower quality than what you get at the restaurant. It's harder to achieve in home cooking since there are fewer opportunities for it, but things as small as a dollop of refrigerated crème fraîche on soup or tossing a salad in the fridge create variety.
 
-/ Fresh vs. Cooked: Related but distinct from the rich vs. bright dichotomy, long-cooked dishes can lose some freshness. As an example, try tomatoes straight from the can vs after simmering for twenty minutes. Some raw scallions/ginger or fresh herbs can wake up long-simmered stew.
+/ Fresh vs. Cooked: Related to but distinct from the rich vs. bright dichotomy, long-cooked dishes can lose some freshness. As an example, try tomatoes straight from the can vs after simmering for twenty minutes. Some raw scallions/ginger or fresh herbs can wake up long-simmered stew.
 
 / Color and Presentation: As tired as I am of hearing "you eat with your eyes first", it really is true. Green lentils in a red tomato sauce look unappetizing, and that has a highly nontrivial effect on your enjoyment of the food. This is related to the freshness point above, since fresh food is typically brighter and higher saturation (in the sense of HSV).
 
@@ -91,7 +91,7 @@ A _pan sauce_ is one that comes together quickly while your seared meat is resti
 
 === Thickening <sec-thickening>
 
-There are a few options for thickening sauces
+There are a few options for thickening sauces:
 
 / Reduction: Just boil out most of the water. If you don't have any other substantial thickeners in your sauce, this gives you a _glaze_. It's commonly used with the strained liquid from a braise. Note that glazes can't support fat, so you'll need to defat first.#footnote[Chill the liquid so the fat solidifies on top and lift/skim it off, or pour it through a fat separator.]
 
@@ -107,7 +107,7 @@ There are a few options for thickening sauces
 
 === Emulsions <sec-emulsions>
 
-An _emulsifier_ is a molecule that can hold onto both fat and water, stopping the fat from forming a layer on top. This creates an _emulsion_, a thick sauce which is usually preferable to the split alternative. Some common emulsifiers include
+An _emulsifier_ is a molecule that can hold onto both fat and water, stopping the fat from forming a layer on top. This creates an _emulsion_, a thick sauce which is usually preferable to the split alternative. Some common emulsifiers include:
 - Egg yolk
 - Mustard
 - Garlic, weakly
@@ -121,7 +121,7 @@ A lot of ingredients contribute physical properties or volatile aromas which are
 
 / Acid and fat: Covered in @sec-balance. Drizzle over some lemon juice, olive oil, or sesame oil.
 
-/ Fresh herbs: Either tear over some fresh leaves or finely chop and stir them in. You can sample an herb by rubbing a leaf between your fingers and then smelling them.
+/ Fresh herbs: Either tear over some fresh leaves or finely chop and stir them in. You can sample an herb by rubbing a leaf between your fingers and then smelling it.
 
 / Crunch: Scatter on some toasted nuts/seeds, breadcrumbs, or crispy shallots.
 
