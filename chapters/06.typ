@@ -15,13 +15,13 @@ _The pasta sheds starch which emulsifies the oil and water to form a creamy sauc
 
 == Swedish Meatballs
 
-Soak 60g bread crumbs in as much milk as they will absorb after 5 minutes, about 150ml. Combine with half a pound each of beef and pork mince, half a tsp each of salt, nutmeg, allspice, white pepper, and ground caraway, and optionally some sautéed onion.
+Soak 60~g bread crumbs in as much milk as they will absorb after 5 minutes, about 150~ml. Combine with half a pound each of beef and pork mince, half a tsp each of salt, nutmeg, allspice, white pepper, and ground caraway, and optionally some sautéed onion.
 
 _I recommend panko bread crumbs for basically everything. They're more absorbent so you need less_.
 
 _You can test the meatball mix for seasoning by microwaving a small piece._
 
-Form into roughly 30g balls on a baking sheet, then brown in a $450 degree$F oven for about 10 minutes or until cooked through and browned outside. Scrape off the fond (this may require adding some water), then pour all the fat, juices, and dissolved fond into a pan and boil off the water. Make a roux, then stir in cream and simmer for a few minutes to thicken. Stir in 1-2tsp each of oyster sauce and soy sauce. Adjust with salt, nutmeg, allspice, and white pepper.
+Form into roughly 30~g balls on a baking sheet, then brown in a $450 degree$F oven for about 10 minutes or until cooked through and browned outside. Scrape off the fond (this may require adding some water), then pour all the fat, juices, and dissolved fond into a pan and boil off the water. Make a roux, then stir in cream and simmer for a few minutes to thicken. Stir in $1 en 2$~tsp each of oyster sauce and soy sauce. Adjust with salt, nutmeg, allspice, and white pepper.
 
 _We use high heat when roasting since the balls are small, so we don't have much time to brown the outside before the inside is cooked (see @sec-heat-flow)_.
 
@@ -29,7 +29,7 @@ _We use high heat when roasting since the balls are small, so we don't have much
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=KcM_MZoJWOo")
 
-Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 1tsp sodium citrate, and about 1 cup of whatever grated cheeses you want (gruyère, smoked gouda, sharp cheddar, and pecorino are all great options) into a saucepan over medium-low heat. Stir constantly so the cheese doesn't split, and it should emulsify. Toss in the finished pasta.
+Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 1~tsp sodium citrate, and about 1 cup of whatever grated cheeses you want (gruyère, smoked gouda, sharp cheddar, and pecorino are all great options) into a saucepan over medium-low heat. Stir constantly so the cheese doesn't split, and it should emulsify. Toss in the finished pasta.
 
 _Once combined, the sodium citrate stops the cheese from splitting (see @sec-emulsions). You can buy it on Amazon for super cheap, and it's also found in Kraft Singles._
 
@@ -50,7 +50,7 @@ To achieve a crispy top, you can either toast some breadcrumbs in butter or put 
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=Lloo1Ksr3ms")
 
-Cut 12oz slab bacon into lardons and fry on medium heat for about \~20min or until crispy. Remove the lardons, then dust 6-8 chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, add some chopped dried mushrooms for flavor. Simmer for about 45min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
+Cut 12~oz slab bacon into lardons and fry on medium heat for about \~20~min or until crispy. Remove the lardons, then dust $6 en 8$ chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, add some chopped dried mushrooms for flavor. Simmer for about 45~min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
 
 _If you can't find slab bacon, use salt pork instead. Don't adjust salt until the end, since tons of salt will diffuse out of the pork (see @sec-flavor-movement). If you can't find salt pork, just use regular bacon._
 
@@ -65,11 +65,11 @@ _Chicken breasts would not work for this recipe, since they would dry out (see @
   "https://www.seriouseats.com/chinese-american-beef-and-broccoli-with-oyster-sauce-recipe",
 )
 
-Thinly slice 1lb lean beef against the grain, then marinate for 30min with 0.25tsp of baking soda and 2tbsp each soy sauce and shaoxing wine (see @sec-tenderness-and-grain).
+Thinly slice 1~lb lean beef against the grain, then marinate for 30~min with 1/4~tsp of baking soda and 2~tbsp each soy sauce and shaoxing wine (see @sec-tenderness-and-grain).
 
-Meanwhile, mix 1/4 cup each soy sauce, oyster sauce, and shaoxing wine, 1/3 cup chicken stock, 1 tbsp sugar, 1 tsp sesame oil, and 2 tsp corn starch. Disperse the corn starch in a bit of the chicken stock before mixing.
+Meanwhile, mix 1/4 cup each soy sauce, oyster sauce, and shaoxing wine, 1/3 cup chicken stock, 1~tbsp sugar, 1~tsp sesame oil, and 2~tsp corn starch. Disperse the corn starch in a bit of the chicken stock before mixing.
 
-Pat beef dry, then sauté on the highest heat for 2 min or until almost all pink is gone and some browning has developed. Sauté 1lb broccoli florets until there's some charring. Fry off 2tsp each finely chopped garlic and ginger for 1min until fragrant, then return the beef and broccoli to the pan. Stir in the sauce and adjust flavorings.
+Pat beef dry, then sauté on the highest heat for 2~min or until almost all pink is gone and some browning has developed. Sauté 1~lb broccoli florets until there's some charring. Fry off 2~tsp each finely chopped garlic and ginger for 1~min until fragrant, then return the beef and broccoli to the pan. Stir in the sauce and adjust flavorings.
 
 _Oyster sauce and shaoxing wine are critical for achieving the classic Chinese-American restaurant flavor._
 
@@ -101,7 +101,7 @@ _We add the wine late since acid slows down the softening of vegetables._
 
 #adapted-from("Chris Young", "https://chrisyoungcooks.com/pressure-roast-chicken-stock/")
 
-In a pressure cooker, sauté a carrot and half an onion in oil/schmaltz on medium high until the onion just starts to brown, then toss in two roughly chopped garlic cloves for maybe \~30s (they shouldn't brown). Make a little well and squeeze in \~1 tbsp tomato paste, stirring constantly in the well until the fond turns brick red. Immediately deglaze with 2 quarts of water (see @sec-fond), then add a shredded rotisserie chicken. Pressure cook on high for 1 hour with a natural release. Strain out the solids, pushing them through a sieve to extract all the broth, then defat after chilling overnight.
+In a pressure cooker, sauté a carrot and half an onion in oil/schmaltz on medium high until the onion just starts to brown, then toss in two roughly chopped garlic cloves for maybe \~30~s (they shouldn't brown). Make a little well and squeeze in \~1~tbsp tomato paste, stirring constantly in the well until the fond turns brick red. Immediately deglaze with 2 quarts of water (see @sec-fond), then add a shredded rotisserie chicken. Pressure cook on high for 1 hour with a natural release. Strain out the solids, pushing them through a sieve to extract all the broth, then defat after chilling overnight.
 
 _The pressure cooking speeds up the extraction of chicken and vegetable flavor into the water by 4#sym.times (see @sec-pressure-cooking)._
 
