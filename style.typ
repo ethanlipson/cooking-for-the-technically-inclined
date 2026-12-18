@@ -5,37 +5,12 @@
 //   typst compile main.typ --input draft=false
 #let draft = sys.inputs.at("draft", default: "true") == "true"
 
-// Theorem-like blocks share one counter, numbered by chapter: 2.1, 2.2, ...
-// Optional name; add a label to cite with @.
-//   #theorem[Water inhibits browning.] <thm-water>
-//   #corollary(name: [Crowding])[Crowded pans don't brown.] <cor-crowding>
-#let thm-counter = counter(figure.where(kind: "theorem"))
-
-#let thm-show(it) = block(width: 100%, above: 1.2em, below: 1.2em)[
-  #set align(left)
-  #set par(justify: true)
-  *#it.supplement #it.counter.display(it.numbering)*#if it.caption != none [ (#it.caption.body)]*.*
-  #emph(it.body)
-]
-
 // Numbers like 2.1 in chapters and B.1 in appendices, following the chapter heading's style.
 #let chapter-numbering(n) = {
   let chapters = query(heading.where(level: 1).before(here()))
   let pattern = if chapters.len() > 0 and chapters.last().numbering != none { chapters.last().numbering } else { "1.1" }
   numbering(pattern, counter(heading).get().first(), n)
 }
-
-#let thm-numbering(n) = chapter-numbering(n)
-
-#let theorem(name: none, body) = figure(
-  kind: "theorem", supplement: [Theorem], numbering: thm-numbering,
-  caption: name, body,
-)
-
-#let corollary(name: none, body) = figure(
-  kind: "theorem", supplement: [Corollary], numbering: thm-numbering,
-  caption: name, body,
-)
 
 #let doc(body) = {
   set document(title: "Cooking, for the Technically Inclined", author: "Ethan Lipson")
@@ -48,11 +23,9 @@
   show heading.where(level: 1): set block(above: 2em, below: 1em)
   show heading.where(level: 2): set block(above: 1.4em, below: 0.8em)
 
-  // Restart theorem numbering at each chapter.
   show heading.where(level: 1): it => {
     // Place any pending floating figures before a new chapter starts.
     place.flush()
-    thm-counter.update(0)
     counter(figure.where(kind: image)).update(0)
     counter(figure.where(kind: table)).update(0)
     it
@@ -67,7 +40,6 @@
   show figure.where(kind: image): set block(above: 1.4em, below: 1.4em)
   // Image figures float to the top or bottom of a page instead of leaving a gap at a page break.
   show figure.where(kind: image): set figure(placement: auto)
-  show figure.where(kind: "theorem"): thm-show
 
   body
 }

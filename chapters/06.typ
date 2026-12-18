@@ -73,7 +73,7 @@ Pat beef dry, then sauté on the highest heat for 2~min or until almost all pink
 
 _Oyster sauce and shaoxing wine are critical for achieving the classic Chinese-American restaurant flavor._
 
-_When sautéing the beef, let it sit for the first minute so it can develop some crust. Brown in batches to get more browning (see @thm-crowding)._
+_When sautéing the beef, let it sit for the first minute so it can develop some crust. Brown in batches to get more browning (see @sec-water)._
 
 == Vegetable Soup <sec-recipe-soup>
 

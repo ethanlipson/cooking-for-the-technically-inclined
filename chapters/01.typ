@@ -17,11 +17,9 @@ Browning is an essential component of flavor. It separates beautifully crusted s
   caption: [Two steaks: one with no crust to speak of, one deeply browned.],
 ) <fig-steaks>
 
-== The Maillard Reaction
+== The Maillard Reaction <sec-maillard>
 
-The _Maillard Reaction_ describes a family of chemical reactions between amino acids and sugars found in plenty of foods including vegetables, meat, rice, et cetera; basically, all foods. They occur starting around $250 degree$F, but any kindergarten readers may recall that water boils at $212 degree$F. Thus, _water can't get hotter than $212 degree$F_, leading to our first theorem:
-
-#theorem[Water inhibits browning.] <thm-water>
+The _Maillard Reaction_ describes a family of chemical reactions between amino acids and sugars found in plenty of foods including vegetables, meat, rice, et cetera; basically, all foods. They occur starting around $250 degree$F, but any kindergarten readers may recall that water boils at $212 degree$F. Thus, _water can't get hotter than $212 degree$F_, which means *water inhibits browning*.
 
 This is extremely important to understand and affects nearly every meal you make. When cooking resources tell you to pat your steaks dry, boil off water, or remove excess marinade, it's because of this concern. If proper care for the above isn't taken, though you may be left with a good meal, it will be substantially less flavorful.
 
@@ -44,9 +42,7 @@ The primary vector for water to enter your cooking environment is in the food it
   caption: [Ground beef before and after the water is evaporated. It only starts browning once the water is gone.],
 ) <fig-ground-beef>
 
-/ Don't let water accumulate: Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be tricker but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed, leading to our next theorem:
-
-  #corollary[Don't Crowd the Pan.] <thm-crowding>
+/ Don't let water accumulate: Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be tricker but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed. This is what's meant by *crowding the pan*.
 
   To avoid crowding the pan, you may need to cook in batches. It can be tedious, and you'll need to calibrate to the limits of your stove, but it's worth it. It's worth noting that unless you're cooking something like a steak where the meat is the centerpiece, you don't need complete browning. Partial browning is sufficient.
 
