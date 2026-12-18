@@ -79,7 +79,7 @@ _When sautéing the beef, let it sit for the first minute so it can develop some
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=21ofoREnXbM")
 
-French an onion and medium-dice a carrot, then boil it in a quart of water for maybe 20 minutes. Cut an heirloom tomato or a handful of cherry tomatoes into large chunks, then throw them in for an additional 10 minutes. Pour in a few glugs of white wine (maybe 1 cup), then cut up a leafy green like chard and throw it in. Finish with salt and some fresh herb, and if the white wine didn't contribute enough acidity, some fresh lemon juice too. Serve with olive oil at the table.
+French an onion and medium-dice a carrot, then boil them in a quart of water for maybe 20 minutes. Cut an heirloom tomato or a handful of cherry tomatoes into large chunks, then throw them in for an additional 10 minutes. Pour in a few glugs of white wine (maybe 1 cup), then cut up a leafy green like chard and throw it in. Finish with salt and some fresh herb, and if the white wine didn't contribute enough acidity, some fresh lemon juice too. Serve with olive oil at the table.
 
 _This is an extremely broad recipe archetype. Everything can be changed. The only important constant is the presence of some form of onion, since they create a delicious broth._
 
