@@ -69,7 +69,7 @@ Boiling is really the classic cooking method, but it doesn't get the respect it 
 
 === Boiling vs. Simmering
 
-You need to take your heat down to simmer water, but this doesn't mean it's much cooler. Simmering water is usually around $200 en 205 degree$F, whereas boiling water is at $212 degree$F. The extra power goes towards converting water into steam, which doesn't affect your cooking at all; in fact, it can hurt it if you don't want to lose water over a several-hours cook, which is why long-cooked stews advise simmering over boiling.
+You need to take your heat down to simmer water, but this doesn't mean it's much cooler. Simmering water is usually around $200 en 205 degree$F, whereas boiling water is at $212 degree$F. The extra power goes towards converting water into steam, which doesn't affect your cooking at all; in fact, it can hurt it if you don't want to lose water over a several-hours cook, which is why recipes for long-cooked stews advise simmering over boiling.
 
 Pasta boxes instruct you to boil rather than simmer since the introduction of the pasta cools the water somewhat, and you want to get back up to temperature quickly.
 
@@ -100,7 +100,7 @@ Pasta boxes instruct you to boil rather than simmer since the introduction of th
   - Deep frying takes the opposite approach by using so much oil that the temperature is stable in the face of new food. The large volume of oil also allows convection created by bubbles to constantly circulate new, hot oil around the food's surface.
 ]
 
-I generally advise against deep frying at home for convenience reasons. Adam Ragusea has a great video on it #link("https://www.youtube.com/watch?v=E9IsNRpZyEc")[here].
+I generally advise against deep frying at home for convenience reasons. Adam Ragusea has #link("https://www.youtube.com/watch?v=E9IsNRpZyEc")[a great video on it].
 
 == Microwaving <sec-microwaving>
 
