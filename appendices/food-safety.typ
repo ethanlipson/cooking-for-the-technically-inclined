@@ -6,7 +6,7 @@ The main risk factor for food spoilage is bacterial growth. They multiply expone
 
 / Water content: Bacteria grow fastest in aqueous, high-protein environments, so foods like soups, stews, and stocks are at the highest risk. On the other hand, dried foods like raisins and jerky can stay in the pantry for months. More generally, most foods in the pantry are just ones without water, like flour and salt. Encasing foods in fat was historically also a method for preservation.
 
-/ Acidity: Under pH 4.2, most bacteria can't reproduce. This is why pickled foods can last longer in the fridge, like pink pickled onions.
+/ Acidity: Under pH 4.6, most bacteria can't reproduce. This is why pickled foods can last longer in the fridge, like pink pickled onions.
 
 / Temperature: Bacteria grow fastest in the $40 en 140 degree$F range. Cooling down a large body of water can take hours since water has a high specific heat, so if you need to be particularly cautious about food safety, you should split it into multiple smaller vessels to increase the surface area available for cooling.
 
