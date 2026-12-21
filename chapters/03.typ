@@ -108,19 +108,19 @@ I strongly encourage all home cooks to get into the habit of repeatedly tasting 
     stroke: none,
     inset: (x: 6pt, y: 4pt),
     table.hline(),
-    table.header([*If it tastes…*], [*Try adding*]),
+    table.header([*If it tastes…*], [*Try*]),
     table.hline(stroke: 0.5pt),
     [Flat, bland], [Salt],
     [Dull, heavy, greasy], [Acid],
     [Too sour or harsh], [Fat, or a little sweetness],
     [Too sweet], [Acid],
     [Bitter], [Sweetness],
-    [Too salty], [More of the base (dilute)],
+    [Too salty], [Dilute or diffuse],
     table.hline(),
   ),
   caption: [Diagnosing a dish.],
 ) <tbl-diagnose>
 
-#note[If you oversalt something, you can either let it sit in, or continue cooking it in, unsalted water. The salt will diffuse out. Useful for pasta and beans!]
+#note[If you oversalt something, you can either let it sit in, or continue cooking it in, unsalted water. The salt will diffuse out (see @sec-flavor-movement). Useful for pasta and beans!]
 
 I can't come up with a rule for when to add umami, because my criterion for whether to add it to savory dishes is essentially "yes".
