@@ -115,9 +115,10 @@ I strongly encourage all home cooks to get into the habit of repeatedly tasting 
     [Too sour or harsh], [Fat, or a little sweetness],
     [Too sweet], [Acid],
     [Bitter], [Sweetness],
-    [Thin, one-note], [Umami (soy sauce, parmesan, tomato paste)],
     [Too salty], [More of the base (dilute)],
     table.hline(),
   ),
   caption: [Diagnosing a dish.],
 ) <tbl-diagnose>
+
+I can't come up with a rule for when to add umami, because my criterion for whether to add it to savory dishes is essentially "yes".
