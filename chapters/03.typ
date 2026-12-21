@@ -86,6 +86,17 @@ The relevant parameters are:
 
 / Herbs and Spices: Herbs and spices can entirely change the profile of a dish. In the words of Adam Ragusea, if you can't travel, cook! Spices will take you there.
 
+== Perception <sec-perception>
+
+Perception of flavor is relative. In a strongly flavored dish, adding a small amount of an ingredient may not make a difference, even if you could clearly taste it alone. More generally, _Weber's law_ tells us that the JND (just-noticeable difference) of some stimulus $I$ is roughly proportional to its current presence:
+
+$ Delta I = k I $
+
+where $k$ is the _Weber fraction_, something small like maybe 0.1. In other words, you can hear a whisper in a silent room, but you need to shout at a rock concert to be understood. Two related effects matter for cooking:
+
+- Strong aromas will mask weak ones. For example, adding a few tbsp of chicken broth to a tomato sauce or coconut curry just isn't going to do anything.
+- After repeatedly tasting your food, you may lose your grip on how others will perceive it. I've absolutely oversalted pasta after tasting it a bunch of times, since I had become accustomed to the existing salt level. To avoid this, try making your corrections big enough to notice, rather than many incremental ones; if you taste after every tiny adjustment, you'll never notice a difference. If your palate feels tired, sip some water or ask someone else to taste.
+
 == Flavoring by Iteration
 
 I strongly encourage all home cooks to get into the habit of repeatedly tasting and adjusting their dishes. A roast is one thing, but there's no excuse for underseasoning a soup or stew when you can easily homogenize by stirring.
@@ -110,15 +121,3 @@ I strongly encourage all home cooks to get into the habit of repeatedly tasting 
   ),
   caption: [Diagnosing a dish.],
 ) <tbl-diagnose>
-
-== Perception
-
-Perception of flavor is relative. In a strongly flavored dish, adding a small amount of an ingredient may not make a difference, even if you could clearly taste it alone. More generally, _Weber's law_ tells us that the JND (just-noticeable difference) of some stimulus $I$ is roughly proportional to its current presence:
-
-$ Delta I = k I $
-
-where $k$ is the _Weber fraction_, something small like maybe 0.1. In other words, you can hear a whisper in a silent room, but you need to shout at a rock concert to be understood. Two related effects matter for cooking:
-
-- Strong aromas will mask weak ones. For example, adding a few tbsp of chicken broth to a tomato sauce or coconut curry just isn't going to do anything.
-- After repeatedly tasting your food, you may lose your grip on how others will perceive it. I've absolutely oversalted pasta after tasting it a bunch of times, since I had become accustomed to the existing salt level. To avoid this, try making your corrections big enough to notice, rather than many incremental ones; if you taste after every tiny adjustment, you'll never notice a difference. If your palate feels tired, sip some water or ask someone else to taste.
-
