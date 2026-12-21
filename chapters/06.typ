@@ -25,6 +25,8 @@ Form into roughly 30~g balls on a baking sheet, then brown in a $450 degree$F ov
 
 _We use high heat when roasting since the balls are small, so we don't have much time to brown the outside before the inside is cooked (see @sec-heat-flow)_.
 
+_This is a roasted protein with a pan sauce (see @sec-pan-sauces)_.
+
 == Silky Mac and Cheese <sec-recipe-mac>
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=KcM_MZoJWOo")
