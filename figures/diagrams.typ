@@ -143,7 +143,7 @@
   }
   let dot((x, y)) = place(dx: x - 2.5pt, dy: y - 2.5pt, circle(radius: 2.5pt, fill: rgb("#b23a48"), stroke: none))
   let (xr, yr) = at(ny(130))
-  let (xm, ym) = at(ny(140))
+  let (xm, ym) = at(ny(145))
   let lead = 0.5pt + luma(110)
 
   block(width: width + 30pt, height: height + 24pt, inset: (left: 30pt), {
