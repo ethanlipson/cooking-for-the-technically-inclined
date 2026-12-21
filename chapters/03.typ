@@ -121,4 +121,6 @@ I strongly encourage all home cooks to get into the habit of repeatedly tasting 
   caption: [Diagnosing a dish.],
 ) <tbl-diagnose>
 
+#note[If you oversalt something, you can either let it sit in, or continue cooking it in, unsalted water. The salt will diffuse out. Useful for pasta and beans!]
+
 I can't come up with a rule for when to add umami, because my criterion for whether to add it to savory dishes is essentially "yes".
