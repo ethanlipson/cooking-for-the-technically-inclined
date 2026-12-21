@@ -142,8 +142,8 @@
     (px(x0 + f * (x1 - x0)), py(y))
   }
   let dot((x, y)) = place(dx: x - 2.5pt, dy: y - 2.5pt, circle(radius: 2.5pt, fill: rgb("#b23a48"), stroke: none))
-  let (xr, yr) = at(ny(120))
-  let (xm, ym) = at(ny(135))
+  let (xr, yr) = at(ny(130))
+  let (xm, ym) = at(ny(140))
   let lead = 0.5pt + luma(110)
 
   block(width: width + 30pt, height: height + 24pt, inset: (left: 30pt), {
@@ -155,9 +155,9 @@
     dot((xr, yr))
     dot((xm, ym))
     place(line(start: (xr + 2pt, yr + 2pt), end: (xr + 16pt, yr + 14pt), stroke: lead))
-    place(dx: xr + 18pt, dy: yr + 10pt, text(9pt)[rare])
+    place(dx: xr + 18pt, dy: yr + 10pt, text(9pt)[medium rare])
     place(line(start: (xm - 2pt, ym - 2pt), end: (xm - 16pt, ym - 14pt), stroke: lead))
-    place(dx: xm - 80pt, dy: ym - 22pt, box(width: 62pt, align(right, text(9pt)[medium rare])))
+    place(dx: xm - 80pt, dy: ym - 22pt, box(width: 62pt, align(right, text(9pt)[medium])))
   })
 }
 
