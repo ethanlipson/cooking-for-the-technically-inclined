@@ -154,4 +154,8 @@
   text(size: 9.5pt, fill: luma(90), style: "italic")[Adapted from #link(url)[#who].])
 
 // Small grey brand recommendation after an equipment item, linked to the product.
-#let pick(brand, url) = text(size: 9pt, fill: luma(90))[(#link(url)[#brand])]
+// Several options: #pick(("ThermoWorks Dash", url1), ("Thermapen Nano", url2)) reads "(ThermoWorks Dash or Thermapen Nano)".
+#let pick(..args) = {
+  let items = if args.pos().len() == 2 and type(args.pos().first()) == str { (args.pos(),) } else { args.pos() }
+  text(size: 9pt, fill: luma(90))[(#items.map(((name, url)) => link(url)[#name]).join[ or ])]
+}

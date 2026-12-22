@@ -28,7 +28,7 @@ The following are essential and universally helpful. I've ordered them roughly b
 - Stainless steel sheet pan
 - Quart Ziploc freezer bags
 - Microplane grater
-- Food thermometer
+- Food thermometer #pick(("ThermoWorks Dash", "https://www.thermoworks.com/products/dash"), ("Thermapen Nano", "https://www.thermoworks.com/products/thermapen-nano"))
 - Fine-mesh strainer
 - Ladle
 - Can opener
