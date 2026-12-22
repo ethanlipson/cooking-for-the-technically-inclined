@@ -19,7 +19,7 @@ Browning is an essential component of flavor. It separates beautifully crusted s
 
 == The Maillard Reaction <sec-maillard>
 
-The _Maillard reaction_ describes a family of chemical reactions between amino acids and sugars found in plenty of foods including vegetables, meat, rice, et cetera; basically, all foods. They occur starting around $250 degree$F, but any kindergarten readers may recall that water boils at $212 degree$F. Thus, _water can't get hotter than $212 degree$F_, which means *water inhibits browning*.
+The _Maillard reaction_ describes a family of chemical reactions between amino acids and sugars found in plenty of foods including vegetables, meat, rice, etc.; basically, all foods. They occur starting around $250 degree$F, but any kindergarten readers may recall that water boils at $212 degree$F. Thus, _water can't get hotter than $212 degree$F_, which means *water inhibits browning*.
 
 This is extremely important to understand and affects nearly every meal you make. When cooking resources tell you to pat your steaks dry, boil off water, or remove excess marinade, it's because of this concern. If proper care for the above isn't taken, though you may be left with a good meal, it will be substantially less flavorful.
 
@@ -47,6 +47,8 @@ The primary vector for water to enter your cooking environment is in the food it
   To avoid crowding the pan, you may need to cook in batches. It can be tedious, and you'll need to calibrate to the limits of your stove, but it's worth it. It's worth noting that unless you're cooking something like a steak where the meat is the centerpiece, you don't need complete browning. Partial browning is sufficient.
 
   #note[When browning in batches, your fond may burn before you finish. You should repeatedly deglaze and store the fond solution on the side, then add it back in later. See the next section for more detail.]
+
+  You may also consider browning under the broiler, which scales much better than browning in batches.
 
 #figure(
   kind: image,
