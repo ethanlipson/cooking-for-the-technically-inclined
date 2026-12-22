@@ -93,7 +93,7 @@ A _pan sauce_ is one that comes together quickly while your seared meat is resti
 
 There are a few options for thickening sauces:
 
-/ Reduction: Just boil out most of the water. If you don't have any other substantial thickeners in your sauce, this gives you a _glaze_. It's commonly used with the strained liquid from a braise. Note that glazes can't support fat, so you'll need to defat first.#footnote[Chill the liquid so the fat solidifies on top and lift/skim it off, or pour it through a fat separator.]
+/ Reduction: Just boil out most of the water. If you don't have any other substantial thickeners in your sauce, this gives you a _glaze_. It's commonly used with the strained liquid from a braise. Note that glazes can't support fat, so you'll need to defat first#footnote[Chill the liquid so the fat solidifies on top and lift/skim it off, or pour it through a fat separator.] (defatting only after reduction makes tasting hard).
 
 / Starch: There are two ways to get starch for thickening. First, you can disperse a starch in fluid and then incorporate it into your sauce.
   - A _slurry_ is a starch, typically flour or cornstarch, dispersed in a roughly equal volume of water. Once you crush any clumps in the slurry with your fingers, you can drizzle it into a soup or sauce to thicken. You need to cook for a few minutes afterwards to get rid of the raw starch taste.
