@@ -3,7 +3,7 @@
 
 = Construction of a Dish
 
-Almost all dishes presented in restaurants, cookbooks, or videos follow some structure, even though they may not be apparent right away. Understanding the structure of dishes you enjoy will give you the freedom to improvise with the ingredients in your refrigerator and take recipes as merely inspiration rather than a set of commandments to be followed.
+Almost all dishes presented in restaurants, cookbooks, or videos follow some structure which may or may not be apparent right away. Understanding the structure of dishes you enjoy will give you the freedom to improvise with the ingredients already in your home and take recipes as merely inspiration rather than a set of commandments to be followed.
 
 To be absolutely clear, I'm not declaring any of these structures as boring or derivative. Nearly everything I cook falls into one of these categories. A chef has tremendous flexibility to design a dish within this framework.
 
@@ -11,7 +11,7 @@ To be absolutely clear, I'm not declaring any of these structures as boring or d
 
 Here, I present the most typical dish structures. You should understand each component individually so that you can mix and match as you like.
 
-/ Protein, Vegetable, and Starch: This one is by far the most common. It's what allows recipe substacks to churn out articles twice a week. It consists of
+/ Protein, Vegetable, and Starch: This one is by far the most common. It's what allows recipe Substacks to churn out articles twice a week. It consists of
   - Some piece(s) of meat or fish, almost always seared, possibly pan roasted
   - Vegetables, usually either roasted, steamed, or sautéed
   - Starch, like rice, potatoes, or pasta
@@ -51,11 +51,11 @@ Thinking about balance and contrast might sound like an artisanal culinary schoo
 
 / Richness vs. Brightness: This is an easy one. Food that's too heavy (fatty or oily) needs some acidity to cut through the richness. I keep a jar of pink pickled onions, possibly my favorite condiment, for this exact purpose. This can go the other way too: I'll drizzle some olive oil over soups with no richness.
 
-/ Texture: As Mitch Hedberg said, rice is great when you want to eat ten thousand of something. Nothing is quite like it, which is why I think it's probably the most common starch. More generally, dishes where everything is soft can feel boring. Adding some croutons to soup, for example, adds crunch to an otherwise uniform meal.
+/ Texture: As Mitch Hedberg said, rice is great when you want to eat ten thousand of something. Nothing is quite like it, which is why I think contributes to its status as the most common starch. More generally, dishes where everything is soft can feel boring. Adding some croutons to soup, for example, adds crunch to an otherwise uniform meal.
 
-/ Temperature: Temperature is often overlooked and the biggest reason why DoorDash meals are lower quality than what you get at the restaurant. It's harder to achieve in home cooking since there are fewer opportunities for it, but things as small as a dollop of refrigerated crème fraîche on soup or tossing a salad in the fridge create variety.
+/ Temperature: Temperature is often overlooked and the biggest reason why DoorDash meals are lower quality than what you get at the restaurant. It's harder to achieve in home cooking since there are fewer opportunities for it, but things as small as a dollop of refrigerated crème fraîche on soup or chilling a salad in the fridge create variety.
 
-/ Fresh vs. Cooked: Related to but distinct from the rich vs. bright dichotomy, long-cooked dishes can lose some freshness. As an example, try tomatoes straight from the can vs after simmering for twenty minutes. Some raw scallions/ginger or fresh herbs can wake up long-simmered stew.
+/ Fresh vs. Cooked: Related to but distinct from the rich vs. bright dichotomy, long-cooked dishes can lose some freshness. As an example, try tomatoes straight from the can vs. after simmering for twenty minutes.#footnote[Canned tomatoes are still cooked, just not much.] Some raw scallions/ginger or fresh herbs can wake up long-simmered stew.
 
 / Color and Presentation: As tired as I am of hearing "you eat with your eyes first", it really is true. Green lentils in a red tomato sauce look unappetizing, and that has a highly nontrivial effect on your enjoyment of the food. This is related to the freshness point above, since fresh food is typically brighter and higher saturation (in the sense of HSV).
 
