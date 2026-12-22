@@ -10,9 +10,9 @@ I recommend buying cooking vessels in the following order. In particular, I try 
 
 / 12-inch stainless steel skillet: For searing and sautéing, it's a lot easier to access and flip things with your spoon or spatula than it is in the Dutch oven.
 
-/ 4-quart saucepan: You can boil rice and potatoes in your Dutch oven, but you might need a lot of water to fully surround everything. It's important that this is small, so you have space to keep your larger vessels on the stove concurrently.
+/ 2-quart saucepan: You can boil rice and potatoes in your Dutch oven, but you might need a lot of water to fully surround everything. It's important that this is small, so you have space to keep your larger vessels on the stove concurrently.
 
-/ 10-inch nonstick skillet OR 10-inch carbon steel: Really useful for eggs, since it's not trivial to do eggs in stainless steel. The tradeoff between the two options here is that nonstick chips when you use metal tools, but carbon steel rusts if you let it sit with water for too long and may require an initial seasoning coat. I personally have carbon steel, but both are great.
+/ 12-inch nonstick skillet OR 12-inch carbon steel: Really useful for eggs, since it's not trivial to do eggs in stainless steel. The tradeoff between the two options here is that nonstick chips when you use metal tools, but carbon steel rusts if you let it sit with water for too long and may require an initial seasoning coat. I personally have carbon steel, but both are great. Whether you choose 10- or 12-inch doesn't matter much; I enjoy the extra space.
 
 / Stovetop pressure cooker: I got a Presto 6-quart stainless steel, which serves me well. I recommend stovetop over electric standalone since the electric ones usually can't sear hot enough, so you have to sear in another pot and dump things in. Best to do it all in one pot, and with the seal disengaged, it doubles as a usual deep pot.
 
