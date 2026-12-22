@@ -152,3 +152,6 @@
 // Credit line under a recipe heading, e.g. #adapted-from("Adam Byatt", "https://...").
 #let adapted-from(who, url) = block(above: 0.4em, below: 0.8em, sticky: true,
   text(size: 9.5pt, fill: luma(90), style: "italic")[Adapted from #link(url)[#who].])
+
+// Small grey brand recommendation after an equipment item, linked to the product.
+#let pick(brand, url) = text(size: 9pt, fill: luma(90))[(#link(url)[#brand])]

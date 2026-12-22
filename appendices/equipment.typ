@@ -20,7 +20,7 @@ I recommend buying cooking vessels in the following order. In particular, I try 
 
 The following are essential and universally helpful. I've ordered them roughly by how often I use them:
 
-- #link("https://www.amazon.com/dp/B008M5U1C2")[8-inch chef's knife]
+- 8-inch chef's knife #pick("Victorinox", "https://www.amazon.com/dp/B008M5U1C2")
 - End-grain wood cutting board
 - Wooden spoon(s)
 - Fish spatula (useful for much more than just fish)
@@ -33,7 +33,7 @@ The following are essential and universally helpful. I've ordered them roughly b
 - Ladle
 - Can opener
 - Aluminum foil
-- #link("https://www.amazon.com/dp/B0019X3I3S")[Paring knife]
+- Paring knife #pick("Victorinox", "https://www.amazon.com/dp/B0019X3I3S")
 - Silicone spatula
 
 There are dozens more, but as you cook dishes and identify friction points, get the tools you need. There are also some convenience purchases which you might not consider unless told:
