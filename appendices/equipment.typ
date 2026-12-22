@@ -58,7 +58,7 @@ I use all of these regularly, with a period of at most 15 meals. They're ordered
   [Spices],
 )[Black pepper][Garlic powder][Onion powder][Cumin][Oregano][Smoked paprika][Italian seasoning][Herbes de Provence][Chili flakes]
 #bullet-group([Liquids])[Chicken/vegetable stock or bouillon][White wine][Shaoxing wine]
-#bullet-group([Thickeners])[Flour][Cornstarch][Sodium citrate]
+#bullet-group([Thickeners])[Flour][Cornstarch]
 #bullet-group(
   [Foods],
 )[Dried pasta][Rice][Canned beans][Eggs][Frozen vegetables, incl. peas and pearl onions][Canned whole tomatoes#footnote[Buy Bianco DiNapoli. Avoid Cento.]]
