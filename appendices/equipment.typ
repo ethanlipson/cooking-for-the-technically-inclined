@@ -26,7 +26,7 @@ The following are essential and universally helpful. I've ordered them roughly b
 - Fish spatula (useful for much more than just fish)
 - Stackable stainless steel prep bowls
 - Stainless steel sheet pan
-- Quart Ziploc freezer bags
+- Quart freezer bags
 - Microplane grater
 - Food thermometer #pick(("ThermoWorks Dash", "https://www.thermoworks.com/products/dash"), ("Thermapen Nano", "https://www.thermoworks.com/products/thermapen-nano"))
 - Fine-mesh strainer
