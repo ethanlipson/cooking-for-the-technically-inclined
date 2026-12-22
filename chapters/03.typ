@@ -61,7 +61,7 @@ The relevant parameters are:
       table.header([*Goal*], [*When to salt*], [*Why*]),
       table.hline(stroke: 0.5pt),
       [Crisp vegetables], [Right before serving], [No time to draw water out],
-      [Drained, pliable vegetables], [Ahead, then drain], [Water leaves before the dish],
+      [Drained, pliable vegetables], [Ahead, then drain], [Water leaves before plating],
       [Softened vegetables], [Early], [Speeds up sweating],
       [Dry-brined meat], [45+ min ahead (overnight is best)], [Seasons inside; surface dries],
       [Unbrined meat], [Right before cooking], [No time for water to reach the surface],
@@ -72,7 +72,7 @@ The relevant parameters are:
 
   Salt will draw moisture out of meat initially, but over hours the saltwater formed by the new surface water will be reabsorbed and loosen the protein structure, holding more water in the interior. This is called _dry brining_ and is a common technique for keeping chicken breast juicy. Since surface water is undesirable for browning meat, this means you should either salt immediately before cooking or at least 45 minutes beforehand, dabbing off any surface water in any case.
 
-  For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be desirable. To undo limpness after sitting in the fridge for a while, place the vegetables in a bowl of unsalted water. Since the interior of the vegetable has some salt, the surrounding water will be absorbed and restore crispness.
+  For vegetables, even a little salt will draw out moisture and make them go limp, which may or may not be intended. To undo limpness after sitting in the fridge for a while, place vegetables in a bowl of unsalted water. Since the interior of each vegetable has some salt, the surrounding water will be absorbed and restore crispness.
 
 / Acid: Acid is criminally underutilized by home cooks. Dishes that taste flat often just need a hit of acid. The best options depend on cuisine, but the most commonly used options are vinegars and citrus. I emphasize that your goal isn't necessarily to add acid until the food literally tastes sour; just add it a few drops at a time until the food feels more "alive".
 
@@ -82,7 +82,7 @@ The relevant parameters are:
 
 / Sweetness: This one is pretty easy to control by just adding sugar. A nutritionally insignificant amount can go a long way, like just a tablespoon in a big pot of tomato sauce. Sweetness can also neutralize bitterness.
 
-/ Umami: Most people haven't tasted isolated umami, so it's tough to identify. Pure MSG itself just tastes like sour salt. The strongest sources of umami I've identified, in order, are chicken fond, Doritos, bottarga, and parmesan cheese. Sample one of these and try to ignore any distinct chickeny/cheesy/fishy notes, and in particular focus on the tingling sensation on your tongue. It really is a sensation distinct from aroma or the other flavors, best described in English as "savory".
+/ Umami: Most people haven't tasted isolated umami, so it's tough to identify. Pure MSG itself just tastes like sour salt. The strongest sources of umami I've identified, in descending order, are chicken fond, Doritos, bottarga, and parmesan cheese. Sample one of these and try to ignore any distinct chickeny/cheesy/fishy notes, and in particular focus on the tingling sensation on your tongue. It really is a sensation distinct from aroma or the other flavors, best described in English as "savory".
 
 / Herbs and Spices: Herbs and spices can entirely change the profile of a dish. In the words of Adam Ragusea, if you can't travel, cook! Spices will take you there.
 
