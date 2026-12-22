@@ -96,7 +96,9 @@ Fond can get really dark and still not be burnt. Use your nose to identify burni
 
 Exposed fond can blacken quickly on high heat and will develop an acrid bitter flavor that pollutes your entire dish.
 
+You can manage fond in danger of burning:
 - Browning can be slowed by covering the patch with whatever you're searing, since the food is cool relative to the burner.
 - If your fond is going to burn but you want more browning, you can deglaze and store the solution to the side for later use.
-- If some fond has already burnt but the rest is ok, you can wield a wet paper towel ball between tongs and rub it on the patch.
 - Consider physically moving the pan so that at-risk areas are away from the burner.
+
+#note[If some fond has already burnt but the rest is fine, you can wield a wet paper towel ball between tongs and rub it on the patch.]
