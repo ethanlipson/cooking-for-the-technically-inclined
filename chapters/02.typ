@@ -30,7 +30,7 @@ The upshot is that if you're aiming for a given target temperature, you'll need 
 
 === Monitoring Internal Temperature
 
-For cooks of all levels, I strongly recommend getting an instant read thermometer. The offerings from Thermoworks can't be beat, and their support is excellent. If a food thermometer is unavailable, a few manual techniques can work:
+For cooks of all levels, I strongly recommend getting an instant read thermometer. The offerings from ThermoWorks can't be beat, and their support is excellent. If a food thermometer is unavailable, a few manual techniques can work:
 
 - Poke the meat before any cooking to get a baseline feel for squishiness. Rare feels mostly similar to baseline and medium rare is still squishy but bounces back, with firmness increasing with doneness.
 - Steak will begin pushing out juices as it approaches medium rare. See the guidance on medium rare burgers in @app-food-safety.
