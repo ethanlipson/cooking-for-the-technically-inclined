@@ -42,7 +42,7 @@ The relevant parameters are:
     caption: [Salted cucumbers sitting in water that salt drew out of them.],
   ) <fig-cucumbers-brine>],
 )[
-  === Osmosis
+  === Osmosis <sec-osmosis>
 
   Most water in foods is inside cells, but their membranes don't let dissolved particles past, so water instead migrates out of the cells to neutralize the concentration gradient. For the purposes of cooking, only salt and sugar induce osmosis, and salt much more strongly. Note that osmosis can occur both into and out of cells, since they're very slightly salty by default.
 ]
