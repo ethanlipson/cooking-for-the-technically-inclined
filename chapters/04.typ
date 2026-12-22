@@ -18,7 +18,7 @@ Now that you understand the basics, it's time to cover all the ways we can actua
 
   == Roasting
 
-  Roasting keeps the oven at a high temperature, typically $375 en 450 degree$F depending on thickness and desired doneness. For a large bird like a turkey, you would want $375 degree$F so the inside can cook thoroughly before the outside is overcooked. For Brussels sprouts or sliced carrots, $425 degree$F might make more sense.
+  Roasting keeps the oven at a high temperature, typically $375 en 450 degree$F depending on thickness and desired doneness. For a large bird like a turkey, you would want $375 degree$F so the inside can cook thoroughly before the outside is overcooked (see @sec-heat-flow). For Brussels sprouts or sliced carrots, $425 degree$F might make more sense.
 ]
 
 === Pan Roasting and Reverse Searing <sec-pan-roasting>
