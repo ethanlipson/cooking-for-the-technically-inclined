@@ -150,5 +150,5 @@
 #let en = math.class("normal", sym.dash.en)
 
 // Credit line under a recipe heading, e.g. #adapted-from("Adam Byatt", "https://...").
-#let adapted-from(who, url) = block(above: 0.4em, below: 0.8em,
+#let adapted-from(who, url) = block(above: 0.4em, below: 0.8em, sticky: true,
   text(size: 9.5pt, fill: luma(90), style: "italic")[Adapted from #link(url)[#who].])
