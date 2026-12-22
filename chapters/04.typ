@@ -18,7 +18,7 @@ Now that you understand the basics, it's time to cover all the ways we can actua
 
   == Roasting
 
-  Roasting keeps the oven at a high temperature, typically $375 en 450 degree$F depending on thickness and desired doneness. For a large bird like a turkey, you would want $375 degree$F so the inside can cook thoroughly before the outside is overcooked (see @sec-heat-flow). For Brussels sprouts or sliced carrots, $425 degree$F might make more sense.
+  Roasting keeps the oven at a high temperature, typically $375 en 450 degree$F depending on thickness and desired doneness. For a large bird like a turkey, you would want around $375 degree$F so the inside can cook thoroughly before the outside is overcooked (see @sec-heat-flow). For Brussels sprouts or sliced carrots, $425 degree$F might make more sense.
 ]
 
 === Pan Roasting and Reverse Searing <sec-pan-roasting>
@@ -42,7 +42,7 @@ Now that you understand the basics, it's time to cover all the ways we can actua
   ) <fig-mac-and-cheese>],
   align: right,
 )[
-  The broiler is the top heating element of your oven. It can get hotter than the rest ($550 en 600 degree$F) and heats from the top down, so you can get a crunchy browned top on food like lasagna. It also works for browning lots of meat if you can't be bothered to sear in batches.
+  The broiler is the top heating element of your oven. It can get really hot ($550 en 600 degree$F) and heats from the top down, so you can get a crunchy browned top on food like lasagna. It also works for browning lots of meat if you can't be bothered to sear in batches.
 ]
 
 == Braising and Stewing
@@ -54,11 +54,14 @@ Now that you understand the basics, it's time to cover all the ways we can actua
   ) <fig-stew>],
   align: left,
 )[
-  These are the "low and slow" techniques used to soften tough cuts of meat as discussed in @sec-collagen. They're dead simple to pull off with basically no timing required, but they can take 4+ hours. The meat is usually seared or broiled first to develop flavor, but this is optional if you can't be bothered. Recall that water inhibits browning (see @sec-maillard).
+  These are the "low and slow" techniques used to soften tough cuts of meat as discussed in @sec-collagen. They both involve keeping the food in an environment of simmering/boling water for a few hours.
+  - Stews are fully or nearly fully surrounded by water.
+  - Braises only have water coming partly up the sides, with steam keeping everything wet and preventing burning.
+  They're dead simple to pull off with basically no timing required, but they can take 4+ hours. The meat is usually seared or broiled first to develop flavor, but this is optional if you can't be bothered. Recall that water inhibits browning (see @sec-maillard), but leaving the top exposed for an oven braise can let the top brown a bit.
 
   === Pressure Cooking <sec-pressure-cooking>
 
-  The idea with pressure cooking is that by sealing in steam from boiling water, we can increase the pressure and thus temperature by Gay-Lussac's law. Reaction rate increases with temperature via the Arrhenius equation, so even a modest increase in temperature can really speed up braising. For instance, a 15 psi pressure cooker can speed up braising, stock making, or bean cooking by 4#sym.times!
+  The idea with pressure cooking is that by sealing in steam from boiling water, we can increase the pressure and thus temperature by Gay-Lussac's law. Reaction rate increases with temperature via the Arrhenius equation, so even a modest increase in temperature can really speed up braising. For instance, a 15 psi pressure cooker can speed up braising, stock making, or bean cooking by 4#sym.times! This is in many cases preferable to stewing, but you don't get any surface browning and you may need to separately reduce the liquid afterwards.
 ]
 
 == Boiling
@@ -96,7 +99,7 @@ Pasta boxes instruct you to boil rather than simmer since the introduction of th
   ) <fig-shallow-fry>],
   align: right,
 )[
-  - Pan frying and shallow frying use a small amount of oil before dropping in the food, leveraging displacement to bring the oil up the side. This saves oil and space, but can drop oil temperature and slow frying. That's not only inconvenient, but will lead to oilier, soggier food.
+  - Pan frying and shallow frying use a small amount of oil before dropping in the food, leveraging displacement to bring the oil up the side. This saves oil and space, but can drop oil temperature and slow frying, leading to oilier, soggier food.
   - Deep frying takes the opposite approach by using so much oil that the temperature is stable in the face of new food. The large volume of oil also allows convection created by bubbles to constantly circulate new, hot oil around the food's surface.
 ]
 
@@ -108,9 +111,9 @@ Microwaves (that is, the literal waves) bounce around the inside of the chamber 
 
 === Even Heating
 
-Due to the reflecting boundary conditions, microwaves will form standing waves leading to hot and cold spots in your food. If you want to heat your food without intervention, you'll need to rely on diffusion to even out the heat. You can achieve this by using the _cook power_ setting: by setting it to 50% with a lengthened cook time, it'll alternate between full power and zero cooking with a 50% split. Of course, other percentages work; I usually just find 50% is sufficient.
+Due to the reflecting boundary conditions, microwaves will form standing waves leading to hot and cold spots in your food. If you want to heat your food without intervention, you'll need to rely on diffusion to even out the heat. You can achieve this by using the _cook power_ setting: by setting it to 50% with a lengthened cook time, it'll alternate between full power and zero cooking with a 50% split. Of course, other percentages work; I usually just find 50% sufficient.
 
-Ice also absorbs microwaves much less readily than water, so once a little ice melts you'll get hot spots at those melted points. You should use low power for this too.
+Ice also absorbs microwaves much less readily than water, so be careful thawing frozen leftovers. Once a little ice melts you'll get hot spots at those melted points. You should use low power for this too.
 
 === Superheating
 
