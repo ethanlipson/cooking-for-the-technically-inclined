@@ -50,7 +50,7 @@ Muscle proteins tighten when cooked, squeezing out water as mentioned in @sec-wa
 
 === Collagen <sec-collagen>
 
-Collagen is the protein responsible for making cheap cuts of meat tough (specific cuts can be found in @app-cuts). Starting around $160 degree$F, collagen begins denaturing into gelatin, which is not at all tough and instead gives a glossy appearance and sticky, lip-smacking texture to sauces.
+Collagen is the protein responsible for making cheap cuts of meat tough (specific cuts can be found in @app-cuts). Starting around $160 degree$F, collagen begins converting into gelatin, which is not at all tough and instead gives a glossy appearance and sticky, lip-smacking texture to sauces.
 
 Collagen takes hours to turn into gelatin, so steak cuts are chosen to have relatively little present. Cuts with lots of collagen are called _stewing cuts_.
 
