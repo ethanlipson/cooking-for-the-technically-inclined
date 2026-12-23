@@ -108,12 +108,12 @@ There are a few options for thickening sauces:
 === Emulsions <sec-emulsions>
 
 An _emulsifier_ is a molecule that can hold onto both fat and water, stopping the fat from forming a layer on top. This creates an _emulsion_, a thick sauce which is usually preferable to the split alternative. Some common emulsifiers include:
-- Egg yolk
+- Butter and cream#footnote[The active ingredient is the milk protein _casein_. Whole milk doesn't have enough of it to be useful. Cheese does have casein which can be released using sodium citrate, say.]
+- Egg yolk#footnote[The active ingredient is _lecithin_. Soy lecithin is a common food additive.]
 - Mustard
 - Garlic, weakly
-- Sodium citrate
 
-Instead of chemically emulsifying sauces, you can mechanically emulsify them using the thickeners listed in @sec-thickening. Even a small amount of roux will keep a sauce stable by just stopping the oil and water from slipping past each other.
+Instead of chemically emulsifying sauces, you can mechanically emulsify _(stabilize)_ them using the thickeners listed in @sec-thickening. Even a small amount of roux will keep a sauce stable by physically stopping the oil and water from slipping past each other.
 
 == Finishing
 

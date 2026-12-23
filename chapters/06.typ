@@ -31,7 +31,7 @@ _We use high heat when roasting since the balls are small, so we don't have much
 
 Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 2 tbsp butter, 1~tsp sodium citrate, and about 1 cup of whatever grated cheeses you want (gruyère, smoked gouda, sharp cheddar, and pecorino are all great options) into a saucepan over medium-low heat. Stir constantly so the cheese doesn't split, and it should emulsify. Toss in the finished pasta.
 
-_Once combined, the sodium citrate stops the cheese from splitting (see @sec-emulsions). You can buy it on Amazon for super cheap, and it's also found in Kraft Singles._
+_Once combined, the sodium citrate frees up casein which stops the cheese from splitting (see @sec-emulsions). You can buy it on Amazon for super cheap, and it's also found in Kraft Singles._
 
 To achieve a crispy top, you can either toast some breadcrumbs in butter or put the mac and cheese under the broiler.
 
