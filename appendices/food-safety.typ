@@ -12,7 +12,9 @@ The main risk factor for food spoilage is bacterial growth. They multiply expone
 
 / Salt or sugar: High concentrations of either cause water to move by osmosis across bacteria's membranes, killing them. This is why cured meat and jams are shelf-stable.
 
-/ Canning: After sealing, canning plants boil the contents for long enough to guarantee a $10^(-12)$ reduction in botulism spores. This process is accelerated by the high pressure environment in the sealed container, just like a home pressure cooker (@sec-pressure-cooking). All canned food has been cooked and can safely be eaten from the can. Some danger signs of spoiled canned food include, but are not limited to:
+/ Canning: After sealing, canning plants heat the contents for long enough to guarantee a 12-log reduction in botulism spores. They reduce cooking time by placing the cans in a high-pressure cooking environment, just like a home pressure cooker (@sec-pressure-cooking). Note that acidic foods like tomatoes and pickles don't need as much heat and time since the acidic environment already inhibits bacterial growth, so their fresh flavor and texture are better preserved.
+
+  All canned food has been cooked and can safely be eaten from the can. Some danger signs of spoiled canned food include, but are not limited to:
   - Dents around the seam
   - Bulging due to gas buildup from bacteria
   - Holes in the can
