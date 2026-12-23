@@ -54,7 +54,7 @@ Now that you understand the basics, it's time to cover all the ways we can actua
   ) <fig-stew>],
   align: left,
 )[
-  These are the "low and slow" techniques used to soften tough cuts of meat as discussed in @sec-collagen. They both involve keeping the food in an environment of simmering/boling water for a few hours.
+  These are the "low and slow" techniques used to soften tough cuts of meat as discussed in @sec-collagen. They both involve keeping the food in an environment of simmering/boiling water for a few hours.
   - Stews are fully or nearly fully surrounded by water.
   - Braises only have water coming partly up the sides, with steam keeping everything wet and preventing burning.
   They're dead simple to pull off with basically no timing required, but they can take 4+ hours. The meat is usually seared or broiled first to develop flavor, but this is optional if you can't be bothered. Recall that water inhibits browning (see @sec-maillard), but leaving the top exposed for an oven braise can let the top brown a bit.

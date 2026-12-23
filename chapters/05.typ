@@ -51,7 +51,7 @@ Thinking about balance and contrast might sound like an artisanal culinary schoo
 
 / Richness vs. Brightness: This is an easy one. Food that's too heavy (fatty or oily) needs some acidity to cut through the richness. I keep a jar of pink pickled onions, possibly my favorite condiment, for this exact purpose. This can go the other way too: I'll drizzle some olive oil over soups with no richness.
 
-/ Texture: As Mitch Hedberg said, rice is great when you want to eat ten thousand of something. Nothing is quite like it, which is why I think contributes to its status as the most common starch. More generally, dishes where everything is soft can feel boring. Adding some croutons to soup, for example, adds crunch to an otherwise uniform meal.
+/ Texture: As Mitch Hedberg said, rice is great when you want to eat ten thousand of something. Nothing is quite like it, which is why I think it contributes to its status as the most common starch. More generally, dishes where everything is soft can feel boring. Adding some croutons to soup, for example, adds crunch to an otherwise uniform meal.
 
 / Temperature: Temperature is often overlooked and the biggest reason why DoorDash meals are lower quality than what you get at the restaurant. It's harder to achieve in home cooking since there are fewer opportunities for it, but things as small as a dollop of refrigerated crème fraîche on soup or chilling a salad in the fridge create variety.
 

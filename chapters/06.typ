@@ -15,7 +15,7 @@ _The pasta sheds starch which emulsifies the oil and water to form a creamy sauc
 
 == Swedish Meatballs
 
-Soak \~60~g bread crumbs in as much milk as they will absorb after 5 minutes, about \~150~ml. Combine with half a pound each of beef and pork mince, half a tsp each of salt, nutmeg, allspice, white pepper, and ground caraway, and optionally some sautéed onion.
+Soak \~60~g bread crumbs in as much milk as they will absorb after 5 minutes, \~150~ml. Combine with half a pound each of beef and pork mince, half a tsp each of salt, nutmeg, allspice, white pepper, and ground caraway, and optionally some sautéed onion.
 
 _I recommend panko bread crumbs for basically everything. They're more absorbent so you need less_.
 
@@ -29,7 +29,7 @@ _We use high heat when roasting since the balls are small, so we don't have much
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=KcM_MZoJWOo")
 
-Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 2 tbsp butter, 1~tsp sodium citrate, and about 1 cup of whatever grated cheeses you want (gruyère, smoked gouda, sharp cheddar, and pecorino are all great options) into a saucepan over medium-low heat. Stir constantly so the cheese doesn't split, and it should emulsify. Toss in the finished pasta.
+Boil pasta to your desired doneness. Meanwhile, combine a quarter cup milk, 2~tbsp butter, 1~tsp sodium citrate, and about 1 cup of whatever grated cheeses you want (gruyère, smoked gouda, sharp cheddar, and pecorino are all great options) into a saucepan over medium-low heat. Stir constantly so the cheese doesn't split, and it should emulsify. Toss in the finished pasta.
 
 _Once combined, the sodium citrate frees up casein which stops the cheese from splitting (see @sec-emulsions). You can buy it on Amazon for super cheap, and it's also found in Kraft Singles._
 
@@ -50,7 +50,7 @@ To achieve a crispy top, you can either toast some breadcrumbs in butter or put 
 
 #adapted-from("Adam Ragusea", "https://www.youtube.com/watch?v=Lloo1Ksr3ms")
 
-Cut 12~oz slab bacon into lardons and fry on medium heat for about 20~min or until crispy. Remove the lardons, then dust $6 en 8$ chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, and add some chopped dried mushrooms and 1-2 tsp herbes de Provence. Simmer for about 45~min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
+Cut 12~oz slab bacon into lardons and fry on medium heat for about 20~min or until crispy. Remove the lardons, then dust $6 en 8$ chicken thighs with flour and fry in the bacon fat until golden brown. Deglaze with equal parts red wine and broth, return lardons, and add some chopped dried mushrooms and $1 en 2$~tsp herbes de Provence. Simmer for about 45~min or until the chicken is tender. Toss in some frozen pre-peeled pearl onions maybe 10 minutes before you're done so they can thaw and soften. Optionally tear over some tarragon or marjoram, then serve with egg noodles.
 
 _If you can't find slab bacon, use salt pork instead. Don't adjust salt until the end, since tons of salt will diffuse out of the pork (see @sec-flavor-movement). If you can't find salt pork, just use regular bacon._
 
