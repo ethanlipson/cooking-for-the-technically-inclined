@@ -15,12 +15,17 @@ When you apply heat to any food, it travels from surface to core. Depending on t
 
 A medium rare steak is nontrivial to achieve because we have two competing objectives, a seared crust and a pink center. Luckily, we also have two free variables, burner level and time, so we can reliably achieve the desired doneness with proper technique.
 
-- To achieve a *rare* steak, use *high heat*. This will quickly form a crust before there's time for the center to cook much.
-- To achieve a *well-done* steak, use *lower heat* (maybe medium). This will allow time for the center to cook before the outer crust burns.
+Given some desired level of browning on the exterior of any food:
+- To achieve a *rarer* interior, use *high heat*. This will quickly form a crust before there's time for the center to cook much.
+- To achieve a more *well-done* interior, use *lower heat* (maybe medium). This will allow time for the center to cook before the outer crust burns.
 
-For intermediate donenesses, adjust the temperature as needed. Flipping regularly also makes heat flow more even and predictable, so it's strongly encouraged.
+For intermediate donenesses, adjust the temperature as needed. Flipping/rotating regularly also makes heat flow more even and predictable, so it's strongly encouraged.
 
-#note[Thin steaks ($<= 2$ cm) require very high heat to get a crust while keeping the center medium rare, which may not be possible for a weak stove. Conversely, thick steaks ($>= 5$ cm) require more even heat than a pan can provide, so you're better off pan-roasting, reverse searing, or sous viding (see @sec-pan-roasting).]
+=== Thickness
+
+Thickness also enters the equation. Greater thickness gives us more time to brown the outside before the interior is done to our liking, so we're free to use lower heat. Conversely, achieving a medium-rare interior on a thin ($<= 2$ cm) steak requires really high heat, which many stoves simply can't output.
+
+In general, heat diffusion time is proportional to thickness squared (see @sec-flavor-movement for more details), so for thick steaks or roasts ($>= 5$ cm) you might want to go for a more controlled cooking method, like pan-roasting under @sec-pan-roasting.
 
 === Carryover Cooking
 
