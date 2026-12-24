@@ -5,7 +5,15 @@
 
 == Heat Flow <sec-heat-flow>
 
-When you apply heat to any food, it travels from surface to core. Depending on the scale and temperature, this can create a visible _temperature gradient_:
+When you apply heat to any food, it travels from surface to core. Depending on the scale and temperature, this can create a visible _temperature gradient_ (see @fig-steak-gradient).
+
+A medium rare steak is nontrivial to achieve because we have two competing objectives, a seared crust and a pink center. Luckily, we also have two free variables, burner level and time, so we can reliably achieve the desired doneness with proper technique.
+
+Given some desired level of browning on the exterior of any food:
+- To achieve a *rarer* interior, use *high heat*. This will quickly form a crust before there's time for the center to cook much.
+- To achieve a more *well-done* interior, use *lower heat* (maybe medium). This will allow time for the center to cook before the outer crust burns.
+
+For intermediate donenesses, adjust the temperature as needed. Flipping/rotating regularly also makes heat flow more even and predictable, so it's strongly encouraged.
 
 #wrap-fig(
   [#figure(
@@ -14,20 +22,12 @@ When you apply heat to any food, it travels from surface to core. Depending on t
   ) <fig-steak-gradient>],
   width: 3.3in,
 )[
-  A medium rare steak is nontrivial to achieve because we have two competing objectives, a seared crust and a pink center. Luckily, we also have two free variables, burner level and time, so we can reliably achieve the desired doneness with proper technique.
+  === Thickness
 
-  Given some desired level of browning on the exterior of any food:
-  - To achieve a *rarer* interior, use *high heat*. This will quickly form a crust before there's time for the center to cook much.
-  - To achieve a more *well-done* interior, use *lower heat* (maybe medium). This will allow time for the center to cook before the outer crust burns.
+  Thickness also enters the equation. Greater thickness gives us more time to brown the outside before the interior is done to our liking, so we need to use lower heat. Conversely, achieving a medium-rare interior on a thin ($<= 2$ cm) steak requires really high heat, which many stoves simply can't output.
+
+  In general, heat diffusion time is proportional to thickness squared (see @sec-flavor-movement for more details), so for thick steaks or roasts ($>= 5$ cm) you might want to go for a more controlled cooking method like pan-roasting (see @sec-pan-roasting). In particular, a steak twice as thick takes four times as long to cook.
 ]
-
-For intermediate donenesses, adjust the temperature as needed. Flipping/rotating regularly also makes heat flow more even and predictable, so it's strongly encouraged.
-
-=== Thickness
-
-Thickness also enters the equation. Greater thickness gives us more time to brown the outside before the interior is done to our liking, so we need to use lower heat. Conversely, achieving a medium-rare interior on a thin ($<= 2$ cm) steak requires really high heat, which many stoves simply can't output.
-
-In general, heat diffusion time is proportional to thickness squared (see @sec-flavor-movement for more details), so for thick steaks or roasts ($>= 5$ cm) you might want to go for a more controlled cooking method like pan-roasting (see @sec-pan-roasting). In particular, a steak twice as thick takes four times as long to cook.
 
 === Carryover Cooking
 
