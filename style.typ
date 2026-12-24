@@ -5,6 +5,13 @@
 //   typst compile main.typ --input draft=false
 #let draft = sys.inputs.at("draft", default: "true") == "true"
 
+// The website build swaps page layout for web elements (see scripts/build-web.sh):
+//   typst compile --features html --format html --input web=true main.typ
+// `web` is a function so HTML-only elements are only built in the HTML build.
+//   #web-or(() => html.elem("aside", body), block(body))
+#let is-web = sys.inputs.at("web", default: "false") == "true"
+#let web-or(web, print) = if is-web { web() } else { print }
+
 // Numbers like 2.1 in chapters and B.1 in appendices, following the chapter heading's style.
 #let chapter-numbering(n) = {
   let chapters = query(heading.where(level: 1).before(here()))
@@ -41,6 +48,11 @@
   // Image figures float to the top or bottom of a page instead of leaving a gap at a page break.
   show figure.where(kind: image): set figure(placement: auto)
 
+  // HTML has no native math, so equations are embedded as SVG.
+  show math.equation: it => if is-web {
+    html.elem(if it.block { "div" } else { "span" }, attrs: (class: if it.block { "math-block" } else { "math-inline" }), html.frame(it))
+  } else { it }
+
   body
 }
 
@@ -69,7 +81,9 @@
 //   #note[When browning in batches, ...]
 //   #note(title: [Tip])[...]
 // Pass breakable: false to keep a note (e.g. one holding a figure) on one page.
-#let note(title: [Note], breakable: true, body) = block(
+#let note(title: [Note], breakable: true, body) = web-or(
+  () => html.elem("aside", attrs: (class: "note"))[#html.elem("div", attrs: (class: "note-title"), title)#body],
+  block(
   width: 100%,
   breakable: breakable,
   fill: luma(245),
@@ -81,7 +95,8 @@
   #text(weight: "bold", size: 9.5pt, upper(title))
   #v(-0.4em)
   #body
-]
+],
+)
 
 // A small note spanning a table row, placed right after the row it explains.
 //   [Tenderloin], [Tender], ..., row-note(4)[Pan roast since it's so large.],
@@ -104,16 +119,25 @@
 
 // A labeled group of short bulleted items that flow and wrap like text.
 //   #bullet-group([Acids])[Lemons][Limes][Red wine vinegar]
-#let bullet-group(label, ..items) = block(above: 0.9em, below: 0.6em, breakable: false, {
+#let bullet-group(label, ..items) = web-or(
+  () => html.elem("div", attrs: (class: "bullet-group"))[
+    #html.elem("div", attrs: (class: "bullet-group-label"), strong(label))
+    #html.elem("ul", items.pos().map(it => html.elem("li", it)).join())
+  ],
+  block(above: 0.9em, below: 0.6em, breakable: false, {
   set par(justify: false, leading: 0.75em)
   block(below: 0.4em)[*#label*]
   // Items flow left to right and wrap like text, so the reading order is unambiguous.
   items.pos().map(it => box[#sym.bullet#h(0.35em)#it]).join(h(1.5em, weak: true))
-})
+}))
 
 // A figure beside the text it illustrates; the text wraps around and continues below it.
 //   #wrap-fig(figure(image(...), caption: [...]) <fig-x>, align: left)[Text...]
-#let wrap-fig(fig, align: right, width: 2.2in, body) = {
+#let wrap-fig(fig, align: right, width: 2.2in, body) = if is-web {
+  // On the web the photo floats beside the text with CSS (narrow screens stack it above).
+  html.elem("div", attrs: (class: "wrap-fig wrap-" + repr(align)), fig)
+  body
+} else {
   // A show-set, to override the global float rule (a plain set rule would lose to it).
   show figure: set figure(placement: none)
   // Fixed width so a long caption wraps under the image instead of widening the figure.
@@ -150,12 +174,16 @@
 #let en = math.class("normal", sym.dash.en)
 
 // Credit line under a recipe heading, e.g. #adapted-from("Adam Byatt", "https://...").
-#let adapted-from(who, url) = block(above: 0.4em, below: 0.8em, sticky: true,
-  text(size: 9.5pt, fill: luma(90), style: "italic")[Adapted from #link(url)[#who].])
+#let adapted-from(who, url) = web-or(
+  () => html.elem("p", attrs: (class: "adapted-from"))[Adapted from #link(url)[#who].],
+  block(above: 0.4em, below: 0.8em, sticky: true,
+    text(size: 9.5pt, fill: luma(90), style: "italic")[Adapted from #link(url)[#who].]),
+)
 
 // Small grey brand recommendation after an equipment item, linked to the product.
 // Several options: #pick(("ThermoWorks Dash", url1), ("Thermapen Nano", url2)) reads "(ThermoWorks Dash or Thermapen Nano)".
 #let pick(..args) = {
   let items = if args.pos().len() == 2 and type(args.pos().first()) == str { (args.pos(),) } else { args.pos() }
-  text(size: 9pt, fill: luma(90))[(#items.map(((name, url)) => link(url)[#name]).join[ or ])]
+  let body = [(#items.map(((name, url)) => link(url)[#name]).join[ or ])]
+  web-or(() => html.elem("span", attrs: (class: "pick"), body), text(size: 9pt, fill: luma(90), body))
 }

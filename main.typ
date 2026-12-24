@@ -1,9 +1,12 @@
 #import "style.typ": *
 #show: doc
 
-#align(center)[
-  #text(size: 22pt)[Cooking, for the Technically Inclined]
-  #v(0.5em)
+// On the website the page template shows the title, so the web build skips it.
+#if not is-web [
+  #align(center)[
+    #text(size: 22pt)[Cooking, for the Technically Inclined]
+    #v(0.5em)
+  ]
 ]
 
 #[
@@ -15,7 +18,7 @@
   #show outline.entry.where(level: 1): strong
   #outline(title: "Contents", depth: 3, indent: auto)
 ]
-#pagebreak()
+#if not is-web { pagebreak() }
 
 #include "chapters/00.typ"
 #include "chapters/01.typ"
