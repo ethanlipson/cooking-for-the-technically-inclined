@@ -9,18 +9,19 @@ When you apply heat to any food, it travels from surface to core. Depending on t
 
 #wrap-fig(
   [#figure(
-    image("../images/steak-gradient.jpg", width: 2.2in),
+    image("../images/steak-gradient.jpg", width: 3.3in),
     caption: [A rare steak cut open: a thin grey band under the crust, shading to red at the center.],
   ) <fig-steak-gradient>],
+  width: 3.3in,
 )[
   A medium rare steak is nontrivial to achieve because we have two competing objectives, a seared crust and a pink center. Luckily, we also have two free variables, burner level and time, so we can reliably achieve the desired doneness with proper technique.
 
   Given some desired level of browning on the exterior of any food:
   - To achieve a *rarer* interior, use *high heat*. This will quickly form a crust before there's time for the center to cook much.
   - To achieve a more *well-done* interior, use *lower heat* (maybe medium). This will allow time for the center to cook before the outer crust burns.
-
-  For intermediate donenesses, adjust the temperature as needed. Flipping/rotating regularly also makes heat flow more even and predictable, so it's strongly encouraged.
 ]
+
+For intermediate donenesses, adjust the temperature as needed. Flipping/rotating regularly also makes heat flow more even and predictable, so it's strongly encouraged.
 
 === Thickness
 
