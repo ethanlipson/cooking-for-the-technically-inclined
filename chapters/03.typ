@@ -47,7 +47,7 @@ The relevant parameters are:
   Most water in foods is inside cells, but their membranes don't let dissolved particles past, so water instead migrates out of the cells to neutralize the concentration gradient. For the purposes of cooking, only salt and sugar induce osmosis, and salt much more strongly. Note that osmosis can occur both into and out of cells, since they're very slightly salty by default.
 ]
 
-== The Controls <sec-controls>
+== Flavor Controls <sec-controls>
 
 / Salt: Salt is widely misunderstood; it doesn't just make food salty, it makes it taste more intense. In fact, the primary deficiency of most home-cooked food is undersalting, which is great because it's easy to remedy!
 

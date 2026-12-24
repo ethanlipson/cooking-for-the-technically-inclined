@@ -63,15 +63,13 @@ The primary vector for water to enter your cooking environment is in the food it
 
 / Preheat the pan: Preheating for a couple minutes ensures your food starts getting a good sear right away, even on a strong stove. It can boil off enough extra water and create enough extra browning to make a substantial difference. For weak stoves, it's absolutely necessary for getting a good crust.
 
-  #note(breakable: false)[
-    The equilibrium temperature for an empty pan on heat is way higher than that of one with food in it. Don't preheat your pan for too long.
+  #note[The equilibrium temperature for an empty pan on heat is way higher than that of one with food in it (see @fig-pan-temp). Don't preheat your pan for too long.]
 
-    #figure(
-      pan-temp(),
-      placement: none, // Stay inside the note, under its text.
-      caption: [Pan temperature over time. The equilibrium with food in the pan is lower than without.],
-    ) <fig-pan-temp>
-  ]
+#figure(
+  pan-temp(),
+  placement: bottom, // Bottom of the page, so it doesn't stack under the crowding photos at the top.
+  caption: [Pan temperature over time. The equilibrium with food in the pan is lower than without.],
+) <fig-pan-temp>
 
 / Water on the food: Your ingredients may also be watery before even being introduced to the pan, so you should always pat down with paper towels just before searing. Salt draws out moisture through osmosis (see @sec-osmosis), so you should also only salt just before searing lest a coating of water develop (after a few hours, the saltwater will be reabsorbed; see @tbl-when-to-salt).
 
