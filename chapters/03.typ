@@ -108,14 +108,14 @@ I strongly encourage all home cooks to get into the habit of repeatedly tasting 
     stroke: none,
     inset: (x: 6pt, y: 4pt),
     table.hline(),
-    table.header([*If it tastes…*], [*Try*], [*e.g.*]),
+    table.header([*If it tastes…*], [*Try*], [*Example remedy*]),
     table.hline(stroke: 0.5pt),
     [Flat, bland], [Salt], [Salt, soy sauce, fish sauce, parmesan],
     [Dull, heavy, greasy], [Acid], [Lemon or lime, vinegar, wine, pickles],
     [Too sour or harsh], [Fat, or a little sweetness], [Butter, cream, olive oil; sugar, honey],
     [Too sweet], [Acid], [As above],
     [Bitter], [Sweetness], [Sugar, honey, mirin, maple syrup],
-    [Too salty], [Dilute or diffuse], [Water, unsalted stock, more of the base ingredients],
+    [Too salty], [Dilute or diffuse], [Water, low-sodium stock, more of other unsalted ingredients (e.g. vegetables)],
     table.hline(),
   ),
   caption: [Diagnosing a dish.],
@@ -123,4 +123,4 @@ I strongly encourage all home cooks to get into the habit of repeatedly tasting 
 
 #note[If you oversalt something, you can either let it sit in, or continue cooking it in, unsalted water. The salt will diffuse out (see @sec-flavor-movement). Useful for pasta and beans!]
 
-I can't come up with a rule for when to add umami, because my criterion for whether to add it to savory dishes is essentially "yes".
+I can't come up with a rule for when to add umami, because my criterion for whether to add it to savory dishes is essentially "yes". Also, though the flavor profile of salty/sour/sweet/rich is universal, the ingredients embodying these characteristics vary widely across cultures, so the example remedies in @tbl-diagnose aren't even close to hard rules.
