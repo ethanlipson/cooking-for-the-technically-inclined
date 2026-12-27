@@ -114,7 +114,7 @@ I strongly encourage all home cooks to get into the habit of repeatedly tasting 
     [Dull, heavy, greasy], [Acid], [Lemon or lime, vinegar, wine, pickles],
     [Too sour or harsh], [Fat, or a little sweetness], [Butter, cream, olive oil; sugar, honey],
     [Too sweet], [Acid], [As above],
-    [Bitter], [Sweetness], [Sugar, honey, caramelized onions],
+    [Bitter], [Sweetness], [Sugar, honey, mirin, maple syrup],
     [Too salty], [Dilute or diffuse], [Water, unsalted stock, more of the base ingredients],
     table.hline(),
   ),
