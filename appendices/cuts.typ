@@ -2,7 +2,7 @@
 
 = Cuts of Meat <app-cuts>
 
-In addition to understanding the cuts of meat on each animal, it's helpful to know the mapping between the red meat cuts, since they cook similarly. The cooking recommendations in Tables #ref(<tbl-beef-cuts>, supplement: none)#sym.dash.en#ref(<tbl-duck-cuts>, supplement: none) are *not* rules, but rather indications of which techniques are commonly seen. With enough skill, you can probably successfully do anything to anything, accounting for the constraints in @sec-collagen.
+In addition to understanding the cuts of meat on each animal, it's helpful to know the mapping between the red meat cuts, since they cook similarly. The cooking recommendations in Tables #ref(<tbl-beef-cuts>, supplement: none)#sym.dash.en#ref(<tbl-duck-cuts>, supplement: none) are *not* rules, but rather indications of which techniques are commonly seen. With enough skill, you can probably successfully do anything to anything, accounting for the constraints in @sec-proteins.
 
 #figure(
   table(

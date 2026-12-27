@@ -51,7 +51,7 @@ Internal temperature follows an S-curve with a steep gradient around the usual t
 
 Food safety guidance around temperature can be found in @app-food-safety.
 
-== Proteins and Toughness
+== Proteins and Toughness <sec-proteins>
 
 Muscle proteins tighten when cooked, squeezing out water as mentioned in @sec-water. This is the main concern of doneness: overcooking a steak squeezes out all the water, leading to a dry meal.
 
