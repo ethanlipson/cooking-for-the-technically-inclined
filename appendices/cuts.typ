@@ -52,7 +52,7 @@ In addition to understanding the cuts of meat on each animal, it's helpful to kn
       [Shank], [No], [], [], [#sym.checkmark],
       table.hline(),
     )
-    table-notes[Pan roasting is recommended since a whole tenderloin is huge.][Very lean; slice thin against the grain.]
+    table-notes[Searing without roasting or sous vide is not recommended since a whole beef tenderloin is huge.][Very lean; slice thin against the grain.]
   }),
   kind: table,
   caption: [Beef cuts.],
