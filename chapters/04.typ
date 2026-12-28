@@ -35,15 +35,18 @@ Now that you understand the basics, it's time to cover all the ways we can actua
 
 === Broiling
 
-#wrap-fig(
-  [#figure(
-    image("../images/mac-and-cheese-broiled.jpg", width: 2.2in, height: 1.47in, fit: "cover"),
-    caption: [Mac and cheese browned under the broiler.],
-  ) <fig-mac-and-cheese>],
-  align: right,
-)[
-  The broiler is the top heating element of your oven. It can get really hot ($550 en 600 degree$F) and heats from the top down, so you can get a crunchy browned top on food like lasagna. It also works for browning lots of meat if you can't be bothered to sear in batches.
-]
+#figure(
+  kind: image,
+  photo-pair(
+    "../images/mac-and-cheese-broiled.jpg",
+    [Mac and cheese],
+    "../images/ground-beef-broiled.jpg",
+    [Ground beef],
+  ),
+  caption: [Browning under the broiler.],
+) <fig-broiling>
+
+The broiler is the top heating element of your oven. It can get really hot ($550 en 600 degree$F) and heats from the top down, so you can get a crunchy browned top on food like lasagna. It also works for browning lots of meat if you can't be bothered to sear in batches.
 
 == Braising and Stewing
 

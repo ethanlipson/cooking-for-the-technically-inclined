@@ -161,8 +161,8 @@ used:
     notes: Reverse seared, per the photographer.
 
   - file: mac-and-cheese-broiled.jpg
-    figure: fig-mac-and-cheese
-    position: ""
+    figure: fig-broiling
+    position: left
     title: "Lighter Mac & Cheese"
     author: Kendall's Entertaining Life
     license: CC BY 2.0
@@ -269,6 +269,16 @@ used:
     source: Flickr
     url: https://www.flickr.com/photos/10559879@N00/2695730538
     modified: none (cropped to fit at display time)
+    status: ok
+
+  - file: ground-beef-broiled.jpg
+    figure: fig-broiling
+    position: right
+    title: "Ground beef browned under the broiler"
+    author: Ethan Lipson
+    license: All rights reserved
+    source: Author's own photo
+    modified: converted from HEIC, resized, metadata stripped
     status: ok
 
 # Vetted alternatives, not currently in the document.
