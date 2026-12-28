@@ -42,6 +42,8 @@ The primary vector for water to enter your cooking environment is in the food it
   caption: [Ground beef before and after the water is evaporated. It only starts browning once the water is gone.],
 ) <fig-ground-beef>
 
+The beef in @fig-oven-browning was 4 pounds raw, baked at $325 degree$F convection#footnote[Convection ensures even browning, so we can get more everywhere before the darkest parts burn.] for about an hour, though instead of timing I just checked on it every 15-20 min. The low temperature allowed boiling off the water so more surface area could be browned.
+
 / Don't let water accumulate: Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be trickier but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed. This is what's meant by *crowding the pan*.
 
   #wrap-fig(
