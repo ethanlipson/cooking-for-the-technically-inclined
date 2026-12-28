@@ -309,7 +309,7 @@
     let smoke = 0.8
     let ts = -tau * calc.ln(1 - smoke / hi)
     place(dx: px(ts) - 2.5pt, dy: py(smoke) - 2.5pt, circle(radius: 2.5pt, fill: rgb("#b23a48"), stroke: none))
-    place(dx: px(ts) - 34pt, dy: py(smoke) - 15pt, box(width: 60pt, align(center, text(8.5pt)[oil smokes])))
+    place(dx: px(ts) - 49pt, dy: py(smoke) - 15pt, box(width: 90pt, align(center, text(8.5pt)[oil starts smoking])))
     // Food added: a dot at the kink, labelled.
     place(dx: px(t1) - 2.5pt, dy: py(T1) - 2.5pt, circle(radius: 2.5pt, fill: rgb("#b23a48"), stroke: none))
     place(dx: px(t1) - 70pt, dy: py(T1) - 12pt, box(width: 64pt, align(right, text(8.5pt)[food added])))
