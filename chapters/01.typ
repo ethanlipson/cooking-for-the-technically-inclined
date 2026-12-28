@@ -48,7 +48,7 @@ The primary vector for water to enter your cooking environment is in the food it
 )[
   / Boil off the water: The first option is to cook for long enough that the food stops releasing water and the remainder boils off. This is usually fine when you have a lot of particulate matter to brown, like diced vegetables or ground meat.
 
-    The beef in @fig-oven-browning was 4~lb raw, baked at $325 degree$F convection#footnote[Convection ensures even browning, so we can get more everywhere before the darkest parts burn.] for about an hour, though instead of timing I just checked on it every $15 en 20$~min. The low temperature allowed boiling off the water so more surface area could be browned.
+    The beef in @fig-oven-browning was 4~lb raw, baked at $325 degree$F convection#footnote[Convection encourages even browning, so we can get more everywhere before the darkest parts burn.] for about an hour, though instead of timing I just checked on it every $15 en 20$~min. The low temperature allowed boiling off the water so more surface area could be browned.
 ]
 
 / Don't let water accumulate: Here, the strategy is to cook hot enough that water can't accumulate and browning never stops. This can be trickier but is necessary for foods which shouldn't be overcooked, like chicken breast. Each burner on your stove can output some maximum power, and there's some maximum amount of water that burner can boil away per unit time. If the outpour from your food is too fast, the pan will become overwhelmed. This is what's meant by *crowding the pan*.
@@ -57,7 +57,7 @@ The primary vector for water to enter your cooking environment is in the food it
 
   #note[When browning in batches, your fond may burn before you finish. You should repeatedly deglaze and store the fond solution on the side, then add it back in later. See the next section for more detail.]
 
-  You may also consider browning under the broiler, which scales much better than browning in batches.
+  You may also consider browning under the broiler, which scales much better than browning in batches. It's best-suited for large pieces since, with less surface area, they'll release less water early on. That lack of water allows early browning.
 
 #figure(
   kind: image,
